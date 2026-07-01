@@ -45,217 +45,12 @@
       }
     }
   </script>
-
-  <style>
-    * {
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    body {
-      font-family: "Manrope", sans-serif;
-      background: #ffffff;
-      color: #102A43;
-      overflow-x: hidden;
-    }
-
-    body.loading-active {
-      overflow: hidden;
-    }
-
-    .logo-img {
-      object-fit: contain;
-    }
-
-    .logo-fallback {
-      background: linear-gradient(135deg, #0B3D2E 0%, #145A43 48%, #B8892D 100%);
-    }
-
-    .section-title-line {
-      width: 72px;
-      height: 3px;
-      background: linear-gradient(90deg, #0B3D2E, #B8892D);
-      border-radius: 999px;
-    }
-
-    .fade-up {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.8s ease, transform 0.8s ease;
-    }
-
-    .fade-up.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .soft-hover {
-      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-    }
-
-    .soft-hover:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 18px 45px rgba(11, 61, 46, 0.12);
-      border-color: rgba(184, 137, 45, 0.45);
-    }
-
-    .nav-link {
-      position: relative;
-    }
-
-    .nav-link::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: -6px;
-      width: 0;
-      height: 2px;
-      background: #B8892D;
-      transition: width 0.25s ease;
-    }
-
-    .nav-link:hover::after {
-      width: 100%;
-    }
-
-    .page-hero-bg {
-      background:
-        radial-gradient(circle at top left, rgba(184, 137, 45, 0.10), transparent 28%),
-        radial-gradient(circle at bottom right, rgba(11, 61, 46, 0.08), transparent 30%),
-        linear-gradient(180deg, #ffffff 0%, #FAF7EF 100%);
-    }
-
-    .hero-bg-pattern {
-      background-image:
-        linear-gradient(90deg, rgba(11, 61, 46, 0.035) 1px, transparent 1px),
-        linear-gradient(rgba(11, 61, 46, 0.035) 1px, transparent 1px);
-      background-size: 34px 34px;
-    }
-
-    .mobile-safe-bottom {
-      padding-bottom: env(safe-area-inset-bottom);
-    }
-
-    /* Logo Opening Loader */
-    .loader-screen {
-      background:
-        radial-gradient(circle at 30% 20%, rgba(217, 170, 69, 0.18), transparent 32%),
-        radial-gradient(circle at 70% 80%, rgba(11, 61, 46, 0.15), transparent 35%),
-        linear-gradient(180deg, #ffffff 0%, #FAF7EF 100%);
-    }
-
-    .loader-logo-wrap {
-      animation: loaderLogoReveal 1.35s ease forwards;
-    }
-
-    .loader-logo-glow {
-      animation: loaderGlow 1.8s ease-in-out infinite;
-    }
-
-    .loader-shine {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(120deg, transparent 0%, transparent 35%, rgba(255,255,255,.75) 50%, transparent 65%, transparent 100%);
-      transform: translateX(-140%);
-      animation: loaderShine 1.6s ease-in-out infinite;
-    }
-
-    .loader-line-fill {
-      animation: loaderLine 1.3s ease forwards;
-    }
-
-    @keyframes loaderLogoReveal {
-      0% {
-        opacity: 0;
-        transform: scale(0.72) translateY(18px);
-        filter: blur(8px);
-      }
-
-      55% {
-        opacity: 1;
-        transform: scale(1.04) translateY(0);
-        filter: blur(0);
-      }
-
-      100% {
-        opacity: 1;
-        transform: scale(1) translateY(0);
-        filter: blur(0);
-      }
-    }
-
-    @keyframes loaderGlow {
-      0%, 100% {
-        box-shadow: 0 18px 45px rgba(184, 137, 45, 0.18);
-      }
-
-      50% {
-        box-shadow: 0 25px 70px rgba(11, 61, 46, 0.20);
-      }
-    }
-
-    @keyframes loaderShine {
-      0% {
-        transform: translateX(-140%);
-      }
-
-      70%, 100% {
-        transform: translateX(140%);
-      }
-    }
-
-    @keyframes loaderLine {
-      from {
-        width: 0%;
-      }
-
-      to {
-        width: 100%;
-      }
-    }
-
-    @media (max-width: 1023px) {
-      body {
-        padding-bottom: 82px;
-      }
-    }
-  </style>
 </head>
 
-<body class="loading-active">
+<body class="font-manrope bg-white text-peNavy overflow-x-hidden pb-[82px] lg:pb-0">
 
-  <!-- Premium Logo Opening Loader -->
-  <div id="loader" class="loader-screen fixed inset-0 z-[9999] flex items-center justify-center">
-    <div class="text-center px-6">
-      <div class="loader-logo-wrap">
-        <div class="loader-logo-glow relative mx-auto h-32 w-44 sm:h-40 sm:w-56 rounded-[2rem] bg-white border border-peLine shadow-gold flex items-center justify-center overflow-hidden">
-          <div class="loader-shine"></div>
-
-          <img
-            src="prime_explorium_logo_enhanced_transparent.png"
-            alt="Prime Explorium Logo"
-            class="relative z-10 w-32 sm:w-44 h-auto logo-img"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-
-          <div class="hidden relative z-10 h-20 w-20 rounded-3xl logo-fallback items-center justify-center">
-            <span class="text-white text-2xl font-black">PE</span>
-          </div>
-        </div>
-
-        <h1 class="mt-6 text-peGreen text-xl sm:text-2xl font-black tracking-wide">
-          PRIME EXPLORIUM
-        </h1>
-
-        <p class="mt-2 text-peGold text-xs font-black tracking-[0.35em]">
-          ABOUT PESC
-        </p>
-
-        <div class="mt-6 mx-auto w-56 h-1.5 rounded-full bg-peLine overflow-hidden">
-          <div class="loader-line-fill h-full bg-gradient-to-r from-peGreen via-peGold to-peGreen rounded-full"></div>
-        </div>
-      </div>
-    </div>
-  </div>
+  <!-- Tailwind-only 2-second logo opening loader -->
+ 
 
   <!-- Top Bar -->
   <div class="hidden lg:block bg-peGreen text-white text-sm">
@@ -286,10 +81,10 @@
             <img
               src="prime_explorium_logo_enhanced_transparent.png"
               alt="Prime Explorium Logo"
-              class="w-14 h-auto logo-img"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              class="w-14 h-auto object-contain"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');"
             />
-            <div class="hidden h-11 w-11 rounded-2xl logo-fallback items-center justify-center">
+            <div class="hidden h-11 w-11 rounded-2xl bg-gradient-to-br from-peGreen via-peGreen2 to-peGold items-center justify-center">
               <span class="text-white font-black">PE</span>
             </div>
           </div>
@@ -303,16 +98,16 @@
         </a>
 
         <div class="flex items-center gap-5 text-sm font-bold text-peNavy">
-          <a href="index.html" class="nav-link hover:text-peGold transition">Home</a>
+          <a href="index.html" class="relative after:content-[''] after:absolute after:left-0 after:-bottom-1.5 after:h-[2px] after:w-0 after:bg-peGold after:transition-all hover:after:w-full hover:text-peGold transition">Home</a>
           <a href="about.html" class="text-peGold">About</a>
-          <a href="exam-details.html" class="nav-link hover:text-peGold transition">Exam Details</a>
-          <a href="syllabus.html" class="nav-link hover:text-peGold transition">Syllabus</a>
-          <a href="registration.html" class="nav-link hover:text-peGold transition">Registration</a>
-          <a href="demo-test.html" class="nav-link hover:text-peGold transition">Demo Test</a>
-          <a href="results.html" class="nav-link hover:text-peGold transition">Results</a>
-          <a href="awards.html" class="nav-link hover:text-peGold transition">Awards</a>
-          <a href="faqs.html" class="nav-link hover:text-peGold transition">FAQs</a>
-          <a href="contact.html" class="nav-link hover:text-peGold transition">Contact</a>
+          <a href="exam-details.html" class="relative after:content-[''] after:absolute after:left-0 after:-bottom-1.5 after:h-[2px] after:w-0 after:bg-peGold after:transition-all hover:after:w-full hover:text-peGold transition">Exam Details</a>
+          <a href="syllabus.html" class="relative after:content-[''] after:absolute after:left-0 after:-bottom-1.5 after:h-[2px] after:w-0 after:bg-peGold after:transition-all hover:after:w-full hover:text-peGold transition">Syllabus</a>
+          <a href="registration.html" class="relative after:content-[''] after:absolute after:left-0 after:-bottom-1.5 after:h-[2px] after:w-0 after:bg-peGold after:transition-all hover:after:w-full hover:text-peGold transition">Registration</a>
+          <a href="demo-test.html" class="relative after:content-[''] after:absolute after:left-0 after:-bottom-1.5 after:h-[2px] after:w-0 after:bg-peGold after:transition-all hover:after:w-full hover:text-peGold transition">Demo Test</a>
+          <a href="results.html" class="relative after:content-[''] after:absolute after:left-0 after:-bottom-1.5 after:h-[2px] after:w-0 after:bg-peGold after:transition-all hover:after:w-full hover:text-peGold transition">Results</a>
+          <a href="awards.html" class="relative after:content-[''] after:absolute after:left-0 after:-bottom-1.5 after:h-[2px] after:w-0 after:bg-peGold after:transition-all hover:after:w-full hover:text-peGold transition">Awards</a>
+          <a href="faqs.html" class="relative after:content-[''] after:absolute after:left-0 after:-bottom-1.5 after:h-[2px] after:w-0 after:bg-peGold after:transition-all hover:after:w-full hover:text-peGold transition">FAQs</a>
+          <a href="contact.html" class="relative after:content-[''] after:absolute after:left-0 after:-bottom-1.5 after:h-[2px] after:w-0 after:bg-peGold after:transition-all hover:after:w-full hover:text-peGold transition">Contact</a>
         </div>
 
         <a href="registration.html" class="px-6 py-3 rounded-full bg-peGreen text-white font-black hover:bg-peGold transition shadow-card">
@@ -330,10 +125,10 @@
           <img
             src="prime_explorium_logo_enhanced_transparent.png"
             alt="Prime Explorium Logo"
-            class="w-12 h-auto logo-img"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            class="w-12 h-auto object-contain"
+            onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');"
           />
-          <div class="hidden h-10 w-10 rounded-2xl logo-fallback items-center justify-center">
+          <div class="hidden h-10 w-10 rounded-2xl bg-gradient-to-br from-peGreen via-peGreen2 to-peGold items-center justify-center">
             <span class="text-white font-black text-sm">PE</span>
           </div>
         </div>
@@ -358,7 +153,7 @@
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-3">
           <div class="h-11 w-14 rounded-2xl bg-white border border-peLine flex items-center justify-center overflow-hidden">
-            <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-12 h-auto logo-img">
+            <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-12 h-auto object-contain">
           </div>
           <div>
             <h2 class="font-black text-peGreen leading-none">PESC 2026</h2>
@@ -389,15 +184,15 @@
   <main>
 
     <!-- About Hero -->
-    <section class="relative page-hero-bg pt-32 lg:pt-24 pb-16 lg:pb-20 overflow-hidden">
-      <div class="absolute inset-0 hero-bg-pattern opacity-50"></div>
+    <section class="relative bg-[radial-gradient(circle_at_top_left,rgba(184,137,45,0.10),transparent_28%),radial-gradient(circle_at_bottom_right,rgba(11,61,46,0.08),transparent_30%),linear-gradient(180deg,#ffffff_0%,#FAF7EF_100%)] pt-32 lg:pt-24 pb-16 lg:pb-20 overflow-hidden">
+      <div class="absolute inset-0 [background-image:linear-gradient(90deg,rgba(11,61,46,0.035)_1px,transparent_1px),linear-gradient(rgba(11,61,46,0.035)_1px,transparent_1px)] bg-[length:34px_34px] opacity-50"></div>
       <div class="absolute top-20 left-0 h-72 w-72 bg-peGold/10 rounded-full blur-3xl"></div>
       <div class="absolute bottom-8 right-0 h-80 w-80 bg-peGreen/10 rounded-full blur-3xl"></div>
 
       <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
         <div class="grid lg:grid-cols-2 gap-12 items-center">
 
-          <div class="fade-up text-center lg:text-left">
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700 text-center lg:text-left">
             <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-peLine text-peGreen text-xs sm:text-sm font-black shadow-soft">
               <i data-lucide="school" class="w-4 h-4 text-peGold"></i>
               About Prime Explorium Scholastic Challenge
@@ -426,28 +221,28 @@
             </div>
           </div>
 
-          <div class="fade-up">
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700">
             <div class="bg-white border border-peLine rounded-[2rem] shadow-soft p-5 sm:p-7">
               <div class="grid grid-cols-2 gap-4">
-                <div class="rounded-3xl bg-peSoft border border-peLine p-5 soft-hover">
+                <div class="rounded-3xl bg-peSoft border border-peLine p-5 transition duration-300 hover:-translate-y-1.5 hover:shadow-lg hover:border-peGold/40">
                   <i data-lucide="brain" class="w-8 h-8 text-peGold"></i>
                   <h3 class="mt-4 font-black text-peGreen text-lg">Concept Clarity</h3>
                   <p class="mt-2 text-sm text-slate-500 leading-6">Checks student understanding, not only memory.</p>
                 </div>
 
-                <div class="rounded-3xl bg-peSoft border border-peLine p-5 soft-hover">
+                <div class="rounded-3xl bg-peSoft border border-peLine p-5 transition duration-300 hover:-translate-y-1.5 hover:shadow-lg hover:border-peGold/40">
                   <i data-lucide="target" class="w-8 h-8 text-peGold"></i>
                   <h3 class="mt-4 font-black text-peGreen text-lg">Application</h3>
                   <p class="mt-2 text-sm text-slate-500 leading-6">Focuses on real-life usage of school learning.</p>
                 </div>
 
-                <div class="rounded-3xl bg-peSoft border border-peLine p-5 soft-hover">
+                <div class="rounded-3xl bg-peSoft border border-peLine p-5 transition duration-300 hover:-translate-y-1.5 hover:shadow-lg hover:border-peGold/40">
                   <i data-lucide="bar-chart-3" class="w-8 h-8 text-peGold"></i>
                   <h3 class="mt-4 font-black text-peGreen text-lg">Benchmarking</h3>
                   <p class="mt-2 text-sm text-slate-500 leading-6">Helps compare academic performance clearly.</p>
                 </div>
 
-                <div class="rounded-3xl bg-peSoft border border-peLine p-5 soft-hover">
+                <div class="rounded-3xl bg-peSoft border border-peLine p-5 transition duration-300 hover:-translate-y-1.5 hover:shadow-lg hover:border-peGold/40">
                   <i data-lucide="trophy" class="w-8 h-8 text-peGold"></i>
                   <h3 class="mt-4 font-black text-peGreen text-lg">Recognition</h3>
                   <p class="mt-2 text-sm text-slate-500 leading-6">Motivates students through achievement.</p>
@@ -470,16 +265,16 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
         <div class="grid lg:grid-cols-2 gap-12 items-start">
 
-          <div class="fade-up">
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700">
             <p class="text-peGold font-black tracking-[0.18em] text-sm">WHAT IS PESC?</p>
-            <div class="section-title-line mt-3"></div>
+            <div class="h-[3px] w-[72px] rounded-full bg-gradient-to-r from-peGreen to-peGold mt-3"></div>
 
             <h2 class="mt-6 text-3xl sm:text-5xl font-black text-peGreen leading-tight">
               A structured assessment beyond rote learning.
             </h2>
           </div>
 
-          <div class="fade-up">
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700">
             <p class="text-slate-600 leading-8 text-base sm:text-lg">
               PESC stands for <strong class="text-peGreen">Prime Explorium Scholastic Challenge</strong>.
               It is a professional academic assessment program for students from
@@ -504,9 +299,9 @@
     <!-- Purpose Section -->
     <section class="py-16 lg:py-24 bg-peSoft">
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="text-center max-w-3xl mx-auto fade-up">
+        <div class="text-center max-w-3xl mx-auto reveal opacity-0 translate-y-7 transition-all duration-700">
           <p class="text-peGold font-black tracking-[0.18em] text-sm">PURPOSE OF PESC</p>
-          <div class="section-title-line mt-3 mx-auto"></div>
+          <div class="h-[3px] w-[72px] rounded-full bg-gradient-to-r from-peGreen to-peGold mt-3 mx-auto"></div>
 
           <h2 class="mt-6 text-3xl sm:text-5xl font-black text-peGreen leading-tight">
             Why this assessment is important
@@ -518,7 +313,7 @@
         </div>
 
         <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          <div class="fade-up bg-white border border-peLine rounded-3xl p-6 soft-hover">
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700 bg-white border border-peLine rounded-3xl p-6 transition duration-300 hover:-translate-y-1.5 hover:shadow-lg hover:border-peGold/40">
             <div class="h-14 w-14 rounded-2xl bg-peGreen text-white flex items-center justify-center">
               <i data-lucide="search-check" class="w-7 h-7"></i>
             </div>
@@ -528,7 +323,7 @@
             </p>
           </div>
 
-          <div class="fade-up bg-white border border-peLine rounded-3xl p-6 soft-hover">
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700 bg-white border border-peLine rounded-3xl p-6 transition duration-300 hover:-translate-y-1.5 hover:shadow-lg hover:border-peGold/40">
             <div class="h-14 w-14 rounded-2xl bg-peGold text-white flex items-center justify-center">
               <i data-lucide="alert-circle" class="w-7 h-7"></i>
             </div>
@@ -538,7 +333,7 @@
             </p>
           </div>
 
-          <div class="fade-up bg-white border border-peLine rounded-3xl p-6 soft-hover">
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700 bg-white border border-peLine rounded-3xl p-6 transition duration-300 hover:-translate-y-1.5 hover:shadow-lg hover:border-peGold/40">
             <div class="h-14 w-14 rounded-2xl bg-peNavy text-white flex items-center justify-center">
               <i data-lucide="line-chart" class="w-7 h-7"></i>
             </div>
@@ -548,7 +343,7 @@
             </p>
           </div>
 
-          <div class="fade-up bg-white border border-peLine rounded-3xl p-6 soft-hover">
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700 bg-white border border-peLine rounded-3xl p-6 transition duration-300 hover:-translate-y-1.5 hover:shadow-lg hover:border-peGold/40">
             <div class="h-14 w-14 rounded-2xl bg-peGreen text-white flex items-center justify-center">
               <i data-lucide="brain-circuit" class="w-7 h-7"></i>
             </div>
@@ -558,7 +353,7 @@
             </p>
           </div>
 
-          <div class="fade-up bg-white border border-peLine rounded-3xl p-6 soft-hover">
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700 bg-white border border-peLine rounded-3xl p-6 transition duration-300 hover:-translate-y-1.5 hover:shadow-lg hover:border-peGold/40">
             <div class="h-14 w-14 rounded-2xl bg-peGold text-white flex items-center justify-center">
               <i data-lucide="school" class="w-7 h-7"></i>
             </div>
@@ -568,7 +363,7 @@
             </p>
           </div>
 
-          <div class="fade-up bg-white border border-peLine rounded-3xl p-6 soft-hover">
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700 bg-white border border-peLine rounded-3xl p-6 transition duration-300 hover:-translate-y-1.5 hover:shadow-lg hover:border-peGold/40">
             <div class="h-14 w-14 rounded-2xl bg-peNavy text-white flex items-center justify-center">
               <i data-lucide="award" class="w-7 h-7"></i>
             </div>
@@ -586,7 +381,7 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
         <div class="grid lg:grid-cols-2 gap-6">
 
-          <div class="fade-up bg-peGreen text-white rounded-[2rem] p-7 sm:p-10 shadow-card">
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700 bg-peGreen text-white rounded-[2rem] p-7 sm:p-10 shadow-card">
             <div class="h-14 w-14 rounded-2xl bg-white/10 text-peGold2 flex items-center justify-center">
               <i data-lucide="eye" class="w-7 h-7"></i>
             </div>
@@ -599,7 +394,7 @@
             </p>
           </div>
 
-          <div class="fade-up bg-peSoft border border-peLine rounded-[2rem] p-7 sm:p-10 shadow-soft">
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700 bg-peSoft border border-peLine rounded-[2rem] p-7 sm:p-10 shadow-soft">
             <div class="h-14 w-14 rounded-2xl bg-white border border-peLine text-peGold flex items-center justify-center">
               <i data-lucide="flag" class="w-7 h-7"></i>
             </div>
@@ -616,69 +411,128 @@
       </div>
     </section>
 
-    <!-- Assessment Philosophy -->
-    <section class="py-16 lg:py-24 bg-peSoft">
+    <!-- Program Overview + Assessment Structure -->
+    <section class="py-12 lg:py-16 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="grid lg:grid-cols-5 gap-10 items-center">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
 
-          <div class="lg:col-span-2 fade-up">
-            <p class="text-peGold font-black tracking-[0.18em] text-sm">ASSESSMENT PHILOSOPHY</p>
-            <div class="section-title-line mt-3"></div>
+          <!-- Left Column: Program Overview -->
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700">
+            <p class="text-peGold font-black tracking-[0.15em] text-xs uppercase">PROGRAM OVERVIEW</p>
+            <div class="mt-2 h-[2px] w-[40px] rounded-full bg-peGold"></div>
 
-            <h2 class="mt-6 text-3xl sm:text-5xl font-black text-peGreen leading-tight">
-              Five-part balanced evaluation model.
+            <h2 class="mt-6 text-3xl sm:text-4xl lg:text-[42px] font-black text-peGreen leading-[1.15]">
+              A professional academic assessment system for schools.
             </h2>
 
-            <p class="mt-5 text-slate-600 leading-8">
-              PESC follows a balanced assessment structure to check different types of learning skills.
+            <p class="mt-4 text-slate-600 leading-relaxed text-sm sm:text-base pr-4">
+              PESC helps schools, students, and parents understand learning performance in a clear way.
+              It is designed to assess knowledge, application, analytical thinking, and problem-solving skills.
             </p>
+
+            <div class="mt-8 grid sm:grid-cols-2 gap-4">
+              <div class="bg-white border border-peLine rounded-2xl p-5 transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-peGold/40">
+                <i data-lucide="bar-chart-3" class="w-6 h-6 text-peGold"></i>
+                <h3 class="mt-3 font-black text-peGreen text-base">Performance Analytics</h3>
+                <p class="mt-1.5 text-xs text-slate-500 leading-relaxed">Clear academic insights for continuous improvement.</p>
+              </div>
+
+              <div class="bg-white border border-peLine rounded-2xl p-5 transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-peGold/40">
+                <i data-lucide="lightbulb" class="w-6 h-6 text-peGold"></i>
+                <h3 class="mt-3 font-black text-peGreen text-base">Higher Order Thinking</h3>
+                <p class="mt-1.5 text-xs text-slate-500 leading-relaxed">Encourages reasoning, logic, and smart thinking.</p>
+              </div>
+
+              <div class="bg-white border border-peLine rounded-2xl p-5 transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-peGold/40">
+                <i data-lucide="target" class="w-6 h-6 text-peGold"></i>
+                <h3 class="mt-3 font-black text-peGreen text-base">Concept & Application</h3>
+                <p class="mt-1.5 text-xs text-slate-500 leading-relaxed">Focus on clarity and real-world usage.</p>
+              </div>
+
+              <div class="bg-white border border-peLine rounded-2xl p-5 transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-peGold/40">
+                <i data-lucide="trophy" class="w-6 h-6 text-peGold"></i>
+                <h3 class="mt-3 font-black text-peGreen text-base">Academic Benchmarking</h3>
+                <p class="mt-1.5 text-xs text-slate-500 leading-relaxed">Benchmark student performance with clear standards.</p>
+              </div>
+            </div>
           </div>
 
-          <div class="lg:col-span-3 fade-up">
-            <div class="bg-white border border-peLine rounded-[2rem] p-5 sm:p-7 shadow-soft">
-              <div class="space-y-4">
+          <!-- Right Column: Assessment Structure -->
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700">
+            <div class="overflow-hidden rounded-[2rem] border border-peLine p-6 sm:p-8 shadow-xl bg-[linear-gradient(180deg,#0a3a2d_0%,#05231b_100%)]">
 
-                <div class="bg-peSoft border border-peLine rounded-2xl p-4">
-                  <div class="flex justify-between">
-                    <h3 class="font-black text-peGreen">Basic</h3>
-                    <p class="font-black text-peGold">25%</p>
-                  </div>
-                  <p class="mt-2 text-sm text-slate-500">Direct knowledge, facts, and recall based questions.</p>
+              <div class="text-center">
+                <h3 class="text-xl sm:text-2xl font-black text-peGold tracking-wide uppercase">
+                  ASSESSMENT STRUCTURE
+                </h3>
+
+                <div class="mt-3 flex items-center justify-center gap-2">
+                  <span class="h-1 w-1 rounded-full bg-peGold"></span>
+                  <span class="h-[1px] w-full max-w-[200px] bg-peGold/50"></span>
+                  <span class="h-1 w-1 rounded-full bg-peGold"></span>
                 </div>
 
-                <div class="bg-peSoft border border-peLine rounded-2xl p-4">
-                  <div class="flex justify-between">
-                    <h3 class="font-black text-peGreen">Concept</h3>
-                    <p class="font-black text-peGold">20%</p>
-                  </div>
-                  <p class="mt-2 text-sm text-slate-500">Understanding of concepts and explanations.</p>
-                </div>
-
-                <div class="bg-peSoft border border-peLine rounded-2xl p-4">
-                  <div class="flex justify-between">
-                    <h3 class="font-black text-peGreen">Application</h3>
-                    <p class="font-black text-peGold">20%</p>
-                  </div>
-                  <p class="mt-2 text-sm text-slate-500">Real-life usage and problem-solving questions.</p>
-                </div>
-
-                <div class="bg-peSoft border border-peLine rounded-2xl p-4">
-                  <div class="flex justify-between">
-                    <h3 class="font-black text-peGreen">Thinking</h3>
-                    <p class="font-black text-peGold">20%</p>
-                  </div>
-                  <p class="mt-2 text-sm text-slate-500">Logical reasoning and analytical thinking questions.</p>
-                </div>
-
-                <div class="bg-peSoft border border-peLine rounded-2xl p-4">
-                  <div class="flex justify-between">
-                    <h3 class="font-black text-peGreen">Challenge</h3>
-                    <p class="font-black text-peGold">15%</p>
-                  </div>
-                  <p class="mt-2 text-sm text-slate-500">Higher-order thinking and advanced questions.</p>
-                </div>
-
+                <p class="mt-3 text-white/80 text-xs sm:text-sm">
+                  Balanced five-part question design for all subjects.
+                </p>
               </div>
+
+              <!-- Pie Chart Container -->
+              <div class="relative mx-auto mt-8 aspect-square w-full max-w-[420px] overflow-hidden rounded-full border-[3px] border-white/20 shadow-2xl bg-[conic-gradient(from_-45deg,#C8952F_0deg_89deg,#ffffff_89deg_91deg,#73847F_91deg_161deg,#ffffff_161deg_163deg,#D39A28_163deg_233deg,#ffffff_233deg_235deg,#0B4A38_235deg_305deg,#ffffff_305deg_307deg,#052E24_307deg_358deg,#ffffff_358deg_360deg)]">
+
+                <div class="absolute inset-[3px] rounded-full border border-white/10"></div>
+
+                <!-- Basic -->
+                <div class="absolute left-1/2 top-[19%] z-10 flex -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center text-center text-white drop-shadow-md">
+                  <i data-lucide="book-open" class="mb-1 h-6 w-6 sm:h-8 sm:w-8"></i>
+                  <span class="text-2xl sm:text-3xl font-black leading-none tracking-tight">25%</span>
+                  <span class="mt-1 text-[0.65rem] sm:text-xs font-bold leading-none tracking-wider uppercase">BASIC</span>
+                </div>
+
+                <!-- Concept -->
+                <div class="absolute left-[80.5%] top-[45%] z-10 flex -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center text-center text-white drop-shadow-md">
+                  <i data-lucide="brain" class="mb-1 h-6 w-6 sm:h-8 sm:w-8"></i>
+                  <span class="text-2xl sm:text-3xl font-black leading-none tracking-tight">20%</span>
+                  <span class="mt-1 text-[0.65rem] sm:text-xs font-bold leading-none tracking-wider uppercase">CONCEPT</span>
+                </div>
+
+                <!-- Application -->
+                <div class="absolute left-[64%] top-[77.5%] z-10 flex -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center text-center text-white drop-shadow-md">
+                  <i data-lucide="target" class="mb-1 h-6 w-6 sm:h-8 sm:w-8"></i>
+                  <span class="text-2xl sm:text-3xl font-black leading-none tracking-tight">20%</span>
+                  <span class="mt-1 text-[0.65rem] sm:text-xs font-bold leading-none tracking-wider uppercase">APPLICATION</span>
+                </div>
+
+                <!-- Thinking -->
+                <div class="absolute left-[28%] top-[72%] z-10 flex -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center text-center text-white drop-shadow-md">
+                  <i data-lucide="lightbulb" class="mb-1 h-6 w-6 sm:h-8 sm:w-8"></i>
+                  <span class="text-2xl sm:text-3xl font-black leading-none tracking-tight">20%</span>
+                  <span class="mt-1 text-[0.65rem] sm:text-xs font-bold leading-none tracking-wider uppercase">THINKING</span>
+                </div>
+
+                <!-- Challenge -->
+                <div class="absolute left-[20.5%] top-[40.5%] z-10 flex -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center text-center text-white drop-shadow-md">
+                  <i data-lucide="trophy" class="mb-1 h-6 w-6 sm:h-8 sm:w-8"></i>
+                  <span class="text-2xl sm:text-3xl font-black leading-none tracking-tight">15%</span>
+                  <span class="mt-1 text-[0.65rem] sm:text-xs font-bold leading-none tracking-wider uppercase">CHALLENGE</span>
+                </div>
+
+                <!-- Center Logo -->
+                <div class="absolute left-1/2 top-1/2 z-20 flex aspect-square w-[35%] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow-xl border-[3px] border-white/50">
+                  <img
+                    src="prime_explorium_logo_enhanced_transparent.png"
+                    alt="Prime Explorium Logo"
+                    class="w-[70%] object-contain"
+                  />
+                </div>
+              </div>
+
+              <a href="exam-details.html"
+                 class="mt-8 inline-flex w-full items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-peGold text-white text-sm font-bold hover:bg-peGold2 transition shadow-lg">
+                View Complete Exam Details
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+
             </div>
           </div>
 
@@ -689,7 +543,7 @@
     <!-- CTA -->
     <section class="py-16 lg:py-24 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="fade-up bg-peSoft border border-peLine rounded-[2rem] p-6 sm:p-10 lg:p-14 text-center shadow-soft">
+        <div class="reveal opacity-0 translate-y-7 transition-all duration-700 bg-peSoft border border-peLine rounded-[2rem] p-6 sm:p-10 lg:p-14 text-center shadow-soft">
           <p class="text-peGold font-black tracking-[0.18em] text-sm">READY TO KNOW MORE?</p>
 
           <h2 class="mt-5 text-3xl sm:text-5xl font-black text-peGreen leading-tight">
@@ -716,25 +570,29 @@
   </main>
 
   <!-- Footer -->
-  <footer class="bg-peNavy text-white pt-14 pb-8">
+  <footer class="bg-white border-t border-peLine pt-14 pb-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6">
       <div class="grid lg:grid-cols-4 gap-10">
 
         <div class="lg:col-span-2">
           <div class="flex items-center gap-3">
-            <div class="h-14 w-16 rounded-2xl bg-white border border-white/10 flex items-center justify-center overflow-hidden">
-              <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-14 h-auto logo-img">
+            <div class="flex h-14 w-16 items-center justify-center overflow-hidden rounded-2xl border border-peLine bg-white shadow-gold">
+              <img
+                src="prime_explorium_logo_enhanced_transparent.png"
+                alt="Prime Explorium Logo"
+                class="w-14 h-auto object-contain"
+              />
             </div>
 
             <div>
-              <h2 class="text-2xl font-black">PRIME EXPLORIUM</h2>
-              <p class="text-peGold2 text-xs font-black tracking-[0.18em] mt-1">
+              <h2 class="text-2xl font-black text-peGreen">PRIME EXPLORIUM</h2>
+              <p class="text-peGold text-xs font-black tracking-[0.18em] mt-1">
                 SCHOLASTIC CHALLENGE
               </p>
             </div>
           </div>
 
-          <p class="mt-5 text-white/65 leading-8 max-w-xl">
+          <p class="mt-5 text-slate-600 leading-8 max-w-xl">
             PESC is a professional academic assessment initiative for Classes 1 to 10,
             focused on conceptual understanding, application skills, analytical thinking,
             and academic benchmarking.
@@ -742,30 +600,30 @@
         </div>
 
         <div>
-          <h3 class="font-black text-peGold2 text-lg">Quick Links</h3>
-          <div class="mt-5 grid gap-3 text-white/70 font-semibold">
-            <a href="about.html" class="hover:text-peGold2 transition">About PESC</a>
-            <a href="exam-details.html" class="hover:text-peGold2 transition">Exam Details</a>
-            <a href="syllabus.html" class="hover:text-peGold2 transition">Syllabus</a>
-            <a href="registration.html" class="hover:text-peGold2 transition">Registration</a>
-            <a href="contact.html" class="hover:text-peGold2 transition">Contact Us</a>
+          <h3 class="font-black text-peGreen text-lg">Quick Links</h3>
+          <div class="mt-5 grid gap-3 text-slate-600 font-semibold">
+            <a href="about.html" class="hover:text-peGold transition">About PESC</a>
+            <a href="exam-details.html" class="hover:text-peGold transition">Exam Details</a>
+            <a href="syllabus.html" class="hover:text-peGold transition">Syllabus</a>
+            <a href="registration.html" class="hover:text-peGold transition">Registration</a>
+            <a href="contact.html" class="hover:text-peGold transition">Contact Us</a>
           </div>
         </div>
 
         <div>
-          <h3 class="font-black text-peGold2 text-lg">Contact</h3>
-          <div class="mt-5 grid gap-3 text-white/70 font-semibold">
-            <a href="tel:+919441700214" class="hover:text-peGold2 transition">+91 94417 00214</a>
-            <a href="mailto:info@primeexplorium.org" class="hover:text-peGold2 transition">info@primeexplorium.org</a>
+          <h3 class="font-black text-peGreen text-lg">Contact</h3>
+          <div class="mt-5 grid gap-3 text-slate-600 font-semibold">
+            <a href="tel:+919441700214" class="hover:text-peGold transition">+91 94417 00214</a>
+            <a href="mailto:info@primeexplorium.org" class="hover:text-peGold transition break-all">info@primeexplorium.org</a>
             <p>www.primeexplorium.org</p>
           </div>
         </div>
 
       </div>
 
-      <div class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between text-sm text-white/55">
+      <div class="mt-10 pt-6 border-t border-peLine flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between text-sm text-slate-500">
         <p>© 2026 Prime Explorium. All rights reserved.</p>
-        <p>Explore • Excel • Achieve</p>
+        <p class="font-bold text-peGreen">Explore • Excel • Achieve</p>
       </div>
     </div>
   </footer>
@@ -778,7 +636,7 @@
   </a>
 
   <!-- Mobile Bottom Navigation -->
-  <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-50 mobile-safe-bottom">
+  <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-50 pb-[env(safe-area-inset-bottom)]">
     <div class="mx-3 mb-3 bg-white border border-peLine shadow-soft rounded-[2rem] px-2 py-2">
       <div class="grid grid-cols-5 gap-1 text-[10px] font-black text-slate-500">
 
@@ -814,54 +672,47 @@
   </nav>
 
   <script>
-    lucide.createIcons();
+    // Loader closes in 2 seconds. It does not wait for slow images/fonts.
+  
 
-    window.addEventListener("load", () => {
-      const loader = document.getElementById("loader");
-
-      setTimeout(() => {
-        loader.style.opacity = "0";
-        loader.style.pointerEvents = "none";
-        loader.style.transition = "0.65s ease";
-        document.body.classList.remove("loading-active");
-      }, 1250);
-
-      setTimeout(() => {
-        loader.style.display = "none";
-      }, 2000);
-    });
+    if (window.lucide) {
+      lucide.createIcons();
+    }
 
     const openMenu = document.getElementById("openMenu");
     const closeMenu = document.getElementById("closeMenu");
     const mobileMenu = document.getElementById("mobileMenu");
     const menuOverlay = document.getElementById("menuOverlay");
 
-    openMenu.addEventListener("click", () => {
-      mobileMenu.classList.remove("hidden");
-      document.body.style.overflow = "hidden";
-    });
+    if (openMenu && closeMenu && mobileMenu && menuOverlay) {
+      openMenu.addEventListener("click", () => {
+        mobileMenu.classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+      });
 
-    function closeMobileMenu() {
-      mobileMenu.classList.add("hidden");
-      document.body.style.overflow = "";
+      function closeMobileMenu() {
+        mobileMenu.classList.add("hidden");
+        document.body.style.overflow = "";
+      }
+
+      closeMenu.addEventListener("click", closeMobileMenu);
+      menuOverlay.addEventListener("click", closeMobileMenu);
     }
 
-    closeMenu.addEventListener("click", closeMobileMenu);
-    menuOverlay.addEventListener("click", closeMobileMenu);
-
-    const fadeItems = document.querySelectorAll(".fade-up");
+    const revealItems = document.querySelectorAll(".reveal");
 
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add("show");
+          entry.target.classList.remove("opacity-0", "translate-y-7");
+          entry.target.classList.add("opacity-100", "translate-y-0");
         }
       });
     }, {
       threshold: 0.12
     });
 
-    fadeItems.forEach((item) => observer.observe(item));
+    revealItems.forEach((item) => observer.observe(item));
   </script>
 
 </body>

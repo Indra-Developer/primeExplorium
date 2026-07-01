@@ -9,9 +9,9 @@
   <meta name="description" content="Contact Prime Explorium for PESC 2026 student registration interest, school enquiry, demo test details, results and awards information." />
   <meta name="keywords" content="PESC Contact, Prime Explorium Contact, Scholastic Challenge Enquiry, PESC 2026 Contact" />
 
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/png" href="prime_explorium_logo_enhanced_transparent.png" />
 
-   <link rel="icon" type="image/png" href="prime_explorium_logo_enhanced_transparent.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,7 +25,7 @@
         extend: {
           fontFamily: {
             manrope: ["Manrope", "sans-serif"],
-            playfair: ["Playfair Display", "serif"],
+            playfair: ["Playfair Display", "serif"]
           },
           colors: {
             peGreen: "#0B3D2E",
@@ -35,460 +35,266 @@
             peNavy: "#102A43",
             peCream: "#FAF7EF",
             peLine: "#E8E2D5",
-            peSoft: "#F7F3EA",
+            peSoft: "#F7F3EA"
           },
           boxShadow: {
             soft: "0 18px 45px rgba(16, 42, 67, 0.08)",
             card: "0 18px 40px rgba(11, 61, 46, 0.10)",
-            gold: "0 16px 35px rgba(184, 137, 45, 0.18)",
+            gold: "0 16px 35px rgba(184, 137, 45, 0.18)"
           }
         }
       }
     }
   </script>
-
-  <style>
-    * {
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    body {
-      font-family: "Manrope", sans-serif;
-      background: #ffffff;
-      color: #102A43;
-      overflow-x: hidden;
-    }
-
-    body.loading-active {
-      overflow: hidden;
-    }
-
-    .logo-img {
-      object-fit: contain;
-    }
-
-    .logo-fallback {
-      background: linear-gradient(135deg, #0B3D2E 0%, #145A43 48%, #B8892D 100%);
-    }
-
-    .section-title-line {
-      width: 72px;
-      height: 3px;
-      background: linear-gradient(90deg, #0B3D2E, #B8892D);
-      border-radius: 999px;
-    }
-
-    .fade-up {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.8s ease, transform 0.8s ease;
-    }
-
-    .fade-up.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .soft-hover {
-      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-    }
-
-    .soft-hover:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 18px 45px rgba(11, 61, 46, 0.12);
-      border-color: rgba(184, 137, 45, 0.45);
-    }
-
-    .nav-link {
-      position: relative;
-    }
-
-    .nav-link::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: -6px;
-      width: 0;
-      height: 2px;
-      background: #B8892D;
-      transition: width 0.25s ease;
-    }
-
-    .nav-link:hover::after {
-      width: 100%;
-    }
-
-    .page-hero-bg {
-      background:
-        radial-gradient(circle at top left, rgba(184, 137, 45, 0.10), transparent 28%),
-        radial-gradient(circle at bottom right, rgba(11, 61, 46, 0.08), transparent 30%),
-        linear-gradient(180deg, #ffffff 0%, #FAF7EF 100%);
-    }
-
-    .hero-bg-pattern {
-      background-image:
-        linear-gradient(90deg, rgba(11, 61, 46, 0.035) 1px, transparent 1px),
-        linear-gradient(rgba(11, 61, 46, 0.035) 1px, transparent 1px);
-      background-size: 34px 34px;
-    }
-
-    .form-input {
-      width: 100%;
-      border: 1px solid #E8E2D5;
-      background: #ffffff;
-      border-radius: 18px;
-      padding: 14px 16px;
-      outline: none;
-      font-weight: 700;
-      color: #102A43;
-      transition: border-color 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    .form-input:focus {
-      border-color: #B8892D;
-      box-shadow: 0 0 0 4px rgba(184, 137, 45, 0.10);
-    }
-
-    .form-label {
-      display: block;
-      margin-bottom: 8px;
-      font-size: 13px;
-      font-weight: 900;
-      color: #0B3D2E;
-    }
-
-    .mobile-safe-bottom {
-      padding-bottom: env(safe-area-inset-bottom);
-    }
-
-    .loader-screen {
-      background:
-        radial-gradient(circle at 30% 20%, rgba(217, 170, 69, 0.18), transparent 32%),
-        radial-gradient(circle at 70% 80%, rgba(11, 61, 46, 0.15), transparent 35%),
-        linear-gradient(180deg, #ffffff 0%, #FAF7EF 100%);
-    }
-
-    .loader-logo-wrap {
-      animation: loaderLogoReveal 1.35s ease forwards;
-    }
-
-    .loader-logo-glow {
-      animation: loaderGlow 1.8s ease-in-out infinite;
-    }
-
-    .loader-shine {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(120deg, transparent 0%, transparent 35%, rgba(255,255,255,.75) 50%, transparent 65%, transparent 100%);
-      transform: translateX(-140%);
-      animation: loaderShine 1.6s ease-in-out infinite;
-    }
-
-    .loader-line-fill {
-      animation: loaderLine 1.3s ease forwards;
-    }
-
-    @keyframes loaderLogoReveal {
-      0% {
-        opacity: 0;
-        transform: scale(0.72) translateY(18px);
-        filter: blur(8px);
-      }
-
-      55% {
-        opacity: 1;
-        transform: scale(1.04) translateY(0);
-        filter: blur(0);
-      }
-
-      100% {
-        opacity: 1;
-        transform: scale(1) translateY(0);
-        filter: blur(0);
-      }
-    }
-
-    @keyframes loaderGlow {
-      0%, 100% {
-        box-shadow: 0 18px 45px rgba(184, 137, 45, 0.18);
-      }
-
-      50% {
-        box-shadow: 0 25px 70px rgba(11, 61, 46, 0.20);
-      }
-    }
-
-    @keyframes loaderShine {
-      0% {
-        transform: translateX(-140%);
-      }
-
-      70%, 100% {
-        transform: translateX(140%);
-      }
-    }
-
-    @keyframes loaderLine {
-      from {
-        width: 0%;
-      }
-
-      to {
-        width: 100%;
-      }
-    }
-
-    @media (max-width: 1023px) {
-      body {
-        padding-bottom: 82px;
-      }
-    }
-  </style>
 </head>
 
-<body class="loading-active">
-
-  <!-- Premium Logo Opening Loader -->
-  <div id="loader" class="loader-screen fixed inset-0 z-[9999] flex items-center justify-center">
-    <div class="text-center px-6">
-      <div class="loader-logo-wrap">
-        <div class="loader-logo-glow relative mx-auto h-32 w-44 sm:h-40 sm:w-56 rounded-[2rem] bg-white border border-peLine shadow-gold flex items-center justify-center overflow-hidden">
-          <div class="loader-shine"></div>
-
-          <img
-            src="prime_explorium_logo_enhanced_transparent.png"
-            alt="Prime Explorium Logo"
-            class="relative z-10 w-32 sm:w-44 h-auto logo-img"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-
-          <div class="hidden relative z-10 h-20 w-20 rounded-3xl logo-fallback items-center justify-center">
-            <span class="text-white text-2xl font-black">PE</span>
-          </div>
-        </div>
-
-        <h1 class="mt-6 text-peGreen text-xl sm:text-2xl font-black tracking-wide">
-          PRIME EXPLORIUM
-        </h1>
-
-        <p class="mt-2 text-peGold text-xs font-black tracking-[0.35em]">
-          CONTACT
-        </p>
-
-        <div class="mt-6 mx-auto w-56 h-1.5 rounded-full bg-peLine overflow-hidden">
-          <div class="loader-line-fill h-full bg-gradient-to-r from-peGreen via-peGold to-peGreen rounded-full"></div>
-        </div>
-      </div>
-    </div>
-  </div>
+<body id="top" class="font-manrope bg-white text-peNavy antialiased overflow-x-hidden pb-24 lg:pb-0">
 
   <!-- Top Bar -->
-  <div class="hidden lg:block bg-peGreen text-white text-sm">
-    <div class="max-w-7xl mx-auto px-6 py-2 flex items-center justify-between">
+  <div class="hidden bg-peGreen text-sm text-white lg:block">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-2">
       <p class="font-semibold">Prime Explorium Scholastic Challenge 2026</p>
 
-      <div class="flex items-center gap-6 text-white/85">
-        <a href="tel:+919441700214" class="flex items-center gap-2 hover:text-peGold2 transition">
-          <i data-lucide="phone" class="w-4 h-4"></i>
-          +91 94417 00214
+      <div class="flex items-center gap-3">
+        <a href="tel:+919441700214" class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 font-black text-white transition hover:bg-peGold2 hover:text-peGreen">
+          <i data-lucide="phone-call" class="h-4 w-4"></i>
+          Call Support
         </a>
 
-        <a href="mailto:info@primeexplorium.org" class="flex items-center gap-2 hover:text-peGold2 transition">
-          <i data-lucide="mail" class="w-4 h-4"></i>
-          info@primeexplorium.org
+        <a href="mailto:info@primeexplorium.org" class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 font-black text-white transition hover:bg-peGold2 hover:text-peGreen">
+          <i data-lucide="mail" class="h-4 w-4"></i>
+          Email Support
+        </a>
+
+        <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026." target="_blank" class="inline-flex items-center gap-2 rounded-full bg-peGold2 px-4 py-1.5 font-black text-peGreen transition hover:bg-white">
+          <i data-lucide="message-circle" class="h-4 w-4"></i>
+          WhatsApp
         </a>
       </div>
     </div>
   </div>
 
   <!-- Desktop Header -->
-  <header class="hidden lg:block sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-peLine">
-    <div class="max-w-7xl mx-auto px-6">
-      <nav class="h-20 flex items-center justify-between">
+  <header class="sticky top-0 z-50 hidden border-b border-peLine bg-white/95 backdrop-blur-xl lg:block">
+    <div class="mx-auto max-w-7xl px-6">
+      <nav class="flex h-20 items-center justify-between">
 
         <a href="index.html" class="flex items-center gap-3">
-          <div class="h-14 w-16 rounded-2xl bg-white border border-peLine flex items-center justify-center shadow-gold overflow-hidden">
-            <img
-              src="prime_explorium_logo_enhanced_transparent.png"
-              alt="Prime Explorium Logo"
-              class="w-14 h-auto logo-img"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-            />
-            <div class="hidden h-11 w-11 rounded-2xl logo-fallback items-center justify-center">
-              <span class="text-white font-black">PE</span>
-            </div>
-          </div>
+          <span class="flex h-14 w-16 items-center justify-center overflow-hidden rounded-2xl border border-peLine bg-white shadow-gold">
+            <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-14 object-contain" />
+          </span>
 
           <div>
-            <h1 class="text-peGreen font-black leading-none text-lg">PRIME EXPLORIUM</h1>
-            <p class="text-[11px] text-peGold font-black tracking-[0.18em] mt-1">
-              SCHOLASTIC CHALLENGE
-            </p>
+            <h1 class="text-lg font-black leading-none text-peGreen">PRIME EXPLORIUM</h1>
+            <p class="mt-1 text-[11px] font-black tracking-[0.18em] text-peGold">SCHOLASTIC CHALLENGE</p>
           </div>
         </a>
 
         <div class="flex items-center gap-5 text-sm font-bold text-peNavy">
-          <a href="index.html" class="nav-link hover:text-peGold transition">Home</a>
-          <a href="about.html" class="nav-link hover:text-peGold transition">About</a>
-          <a href="exam-details.html" class="nav-link hover:text-peGold transition">Exam Details</a>
-          <a href="syllabus.html" class="nav-link hover:text-peGold transition">Syllabus</a>
-          <a href="registration.html" class="nav-link hover:text-peGold transition">Registration</a>
-          <a href="demo-test.html" class="nav-link hover:text-peGold transition">Demo Test</a>
-          <a href="results.html" class="nav-link hover:text-peGold transition">Results</a>
-          <a href="awards.html" class="nav-link hover:text-peGold transition">Awards</a>
-          <a href="faqs.html" class="nav-link hover:text-peGold transition">FAQs</a>
+          <a href="index.html" class="group relative transition hover:text-peGold">Home<span class="absolute -bottom-1.5 left-0 h-0.5 w-0 bg-peGold transition-all group-hover:w-full"></span></a>
+          <a href="about.html" class="group relative transition hover:text-peGold">About<span class="absolute -bottom-1.5 left-0 h-0.5 w-0 bg-peGold transition-all group-hover:w-full"></span></a>
+          <a href="exam-details.html" class="group relative transition hover:text-peGold">Exam Details<span class="absolute -bottom-1.5 left-0 h-0.5 w-0 bg-peGold transition-all group-hover:w-full"></span></a>
+          <a href="syllabus.html" class="group relative transition hover:text-peGold">Syllabus<span class="absolute -bottom-1.5 left-0 h-0.5 w-0 bg-peGold transition-all group-hover:w-full"></span></a>
+          <a href="registration.html" class="group relative transition hover:text-peGold">Registration<span class="absolute -bottom-1.5 left-0 h-0.5 w-0 bg-peGold transition-all group-hover:w-full"></span></a>
+          <a href="demo-test.html" class="group relative transition hover:text-peGold">Demo Test<span class="absolute -bottom-1.5 left-0 h-0.5 w-0 bg-peGold transition-all group-hover:w-full"></span></a>
+          <a href="results.html" class="group relative transition hover:text-peGold">Results<span class="absolute -bottom-1.5 left-0 h-0.5 w-0 bg-peGold transition-all group-hover:w-full"></span></a>
+          <a href="awards.html" class="group relative transition hover:text-peGold">Awards<span class="absolute -bottom-1.5 left-0 h-0.5 w-0 bg-peGold transition-all group-hover:w-full"></span></a>
+          <a href="faqs.html" class="group relative transition hover:text-peGold">FAQs<span class="absolute -bottom-1.5 left-0 h-0.5 w-0 bg-peGold transition-all group-hover:w-full"></span></a>
           <a href="contact.html" class="text-peGold">Contact</a>
         </div>
 
-        <a href="registration.html" class="px-6 py-3 rounded-full bg-peGreen text-white font-black hover:bg-peGold transition shadow-card">
-          Register Interest
+        <a href="#contactFormSection" class="rounded-full bg-peGreen px-6 py-3 font-black text-white shadow-card transition hover:bg-peGold">
+          Send Enquiry
         </a>
       </nav>
     </div>
   </header>
 
   <!-- Mobile Header -->
-  <header class="lg:hidden fixed top-0 left-0 right-0 z-50 px-4 pt-3">
-    <nav class="bg-white/95 backdrop-blur-xl border border-peLine rounded-3xl shadow-soft px-4 py-3 flex items-center justify-between">
+  <header class="fixed left-0 right-0 top-0 z-50 px-4 pt-3 lg:hidden">
+    <nav class="flex items-center justify-between rounded-3xl border border-peLine bg-white/95 px-4 py-3 shadow-soft backdrop-blur-xl">
       <a href="index.html" class="flex items-center gap-3">
-        <div class="h-11 w-14 rounded-2xl bg-white border border-peLine flex items-center justify-center overflow-hidden">
-          <img
-            src="prime_explorium_logo_enhanced_transparent.png"
-            alt="Prime Explorium Logo"
-            class="w-12 h-auto logo-img"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-          <div class="hidden h-10 w-10 rounded-2xl logo-fallback items-center justify-center">
-            <span class="text-white font-black text-sm">PE</span>
-          </div>
-        </div>
+        <span class="flex h-11 w-14 items-center justify-center overflow-hidden rounded-2xl border border-peLine bg-white shadow-card">
+          <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-12 object-contain" />
+        </span>
 
         <div>
-          <h1 class="text-peGreen font-black text-sm leading-none">PRIME EXPLORIUM</h1>
-          <p class="text-[10px] text-peGold font-black tracking-[0.15em] mt-1">PESC 2026</p>
+          <h1 class="text-sm font-black leading-none text-peGreen">PRIME EXPLORIUM</h1>
+          <p class="mt-1 text-[10px] font-black tracking-[0.15em] text-peGold">PESC 2026</p>
         </div>
       </a>
 
-      <button id="openMenu" class="h-11 w-11 rounded-2xl bg-peSoft text-peGreen flex items-center justify-center">
-        <i data-lucide="menu" class="w-6 h-6"></i>
+      <button id="openMenu" class="flex h-11 w-11 items-center justify-center rounded-2xl bg-peSoft text-peGreen">
+        <i data-lucide="menu" class="h-6 w-6"></i>
       </button>
     </nav>
   </header>
 
   <!-- Mobile Menu Drawer -->
   <div id="mobileMenu" class="fixed inset-0 z-[100] hidden">
-    <div id="menuOverlay" class="absolute inset-0 bg-peNavy/45"></div>
+    <button id="menuOverlay" class="absolute inset-0 bg-peNavy/45" aria-label="Close menu"></button>
 
-    <div class="absolute right-0 top-0 bottom-0 w-[82%] max-w-sm bg-white shadow-soft p-5">
+    <div class="absolute bottom-0 right-0 top-0 w-[82%] max-w-sm bg-white p-5 shadow-soft">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-3">
-          <div class="h-11 w-14 rounded-2xl bg-white border border-peLine flex items-center justify-center overflow-hidden">
-            <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-12 h-auto logo-img">
-          </div>
+          <span class="flex h-11 w-14 items-center justify-center overflow-hidden rounded-2xl border border-peLine bg-white shadow-card">
+            <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-12 object-contain" />
+          </span>
           <div>
-            <h2 class="font-black text-peGreen leading-none">PESC 2026</h2>
-            <p class="text-xs text-peGold font-bold mt-1">Prime Explorium</p>
+            <h2 class="font-black leading-none text-peGreen">PESC 2026</h2>
+            <p class="mt-1 text-xs font-bold text-peGold">Prime Explorium</p>
           </div>
         </div>
 
-        <button id="closeMenu" class="h-10 w-10 rounded-xl bg-peSoft text-peGreen flex items-center justify-center">
-          <i data-lucide="x" class="w-5 h-5"></i>
+        <button id="closeMenu" class="flex h-10 w-10 items-center justify-center rounded-xl bg-peSoft text-peGreen">
+          <i data-lucide="x" class="h-5 w-5"></i>
         </button>
       </div>
 
-      <div class="mt-8 grid gap-3 text-peNavy font-bold">
-        <a href="index.html" class="p-4 rounded-2xl bg-peSoft">Home</a>
-        <a href="about.html" class="p-4 rounded-2xl bg-peSoft">About PESC</a>
-        <a href="exam-details.html" class="p-4 rounded-2xl bg-peSoft">Exam Details</a>
-        <a href="syllabus.html" class="p-4 rounded-2xl bg-peSoft">Syllabus</a>
-        <a href="registration.html" class="p-4 rounded-2xl bg-peSoft">Registration</a>
-        <a href="demo-test.html" class="p-4 rounded-2xl bg-peSoft">Demo Test</a>
-        <a href="results.html" class="p-4 rounded-2xl bg-peSoft">Results</a>
-        <a href="awards.html" class="p-4 rounded-2xl bg-peSoft">Awards & Recognition</a>
-        <a href="faqs.html" class="p-4 rounded-2xl bg-peSoft">FAQs</a>
-        <a href="contact.html" class="p-4 rounded-2xl bg-peSoft text-peGold">Contact Us</a>
+      <div class="mt-8 grid gap-3 font-bold text-peNavy">
+        <a href="index.html" class="rounded-2xl bg-peSoft p-4">Home</a>
+        <a href="about.html" class="rounded-2xl bg-peSoft p-4">About PESC</a>
+        <a href="exam-details.html" class="rounded-2xl bg-peSoft p-4">Exam Details</a>
+        <a href="syllabus.html" class="rounded-2xl bg-peSoft p-4">Syllabus</a>
+        <a href="registration.html" class="rounded-2xl bg-peSoft p-4">Registration</a>
+        <a href="demo-test.html" class="rounded-2xl bg-peSoft p-4">Demo Test</a>
+        <a href="results.html" class="rounded-2xl bg-peSoft p-4">Results</a>
+        <a href="awards.html" class="rounded-2xl bg-peSoft p-4">Awards & Recognition</a>
+        <a href="faqs.html" class="rounded-2xl bg-peSoft p-4">FAQs</a>
+        <a href="contact.html" class="rounded-2xl bg-peSoft p-4 text-peGold">Contact Us</a>
+      </div>
+
+      <div class="mt-6 grid grid-cols-3 gap-2">
+        <a href="tel:+919441700214" aria-label="Call support" class="flex h-14 items-center justify-center rounded-2xl bg-peGreen text-white shadow-card">
+          <i data-lucide="phone-call" class="h-6 w-6"></i>
+        </a>
+        <a href="mailto:info@primeexplorium.org" aria-label="Email support" class="flex h-14 items-center justify-center rounded-2xl bg-peGold text-white shadow-gold">
+          <i data-lucide="mail" class="h-6 w-6"></i>
+        </a>
+        <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026." target="_blank" aria-label="WhatsApp support" class="flex h-14 items-center justify-center rounded-2xl bg-[#25D366] text-white shadow-card">
+          <i data-lucide="message-circle" class="h-6 w-6"></i>
+        </a>
       </div>
     </div>
   </div>
 
   <main>
 
-    <!-- Contact Hero -->
-    <section class="relative page-hero-bg pt-32 lg:pt-24 pb-16 lg:pb-20 overflow-hidden">
-      <div class="absolute inset-0 hero-bg-pattern opacity-50"></div>
-      <div class="absolute top-20 left-0 h-72 w-72 bg-peGold/10 rounded-full blur-3xl"></div>
-      <div class="absolute bottom-8 right-0 h-80 w-80 bg-peGreen/10 rounded-full blur-3xl"></div>
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-[radial-gradient(circle_at_top_left,rgba(184,137,45,0.14),transparent_28%),radial-gradient(circle_at_bottom_right,rgba(11,61,46,0.11),transparent_30%),linear-gradient(180deg,#ffffff_0%,#FAF7EF_100%)] pb-16 pt-32 lg:pb-24 lg:pt-24">
+      <div class="absolute inset-0 bg-[linear-gradient(90deg,rgba(11,61,46,0.04)_1px,transparent_1px),linear-gradient(rgba(11,61,46,0.04)_1px,transparent_1px)] bg-[length:34px_34px] opacity-60"></div>
+      <div class="absolute left-0 top-20 h-72 w-72 rounded-full bg-peGold/15 blur-3xl"></div>
+      <div class="absolute bottom-8 right-0 h-80 w-80 rounded-full bg-peGreen/15 blur-3xl"></div>
 
-      <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
 
-          <div class="fade-up text-center lg:text-left">
-            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-peLine text-peGreen text-xs sm:text-sm font-black shadow-soft">
-              <i data-lucide="phone-call" class="w-4 h-4 text-peGold"></i>
-              Contact Prime Explorium
+          <div class="reveal text-center opacity-0 translate-y-7 transition-all duration-700 lg:text-left">
+            <div class="inline-flex items-center gap-2 rounded-full border border-peLine bg-white px-4 py-2 text-xs font-black text-peGreen shadow-soft sm:text-sm">
+              <i data-lucide="headphones" class="h-4 w-4 text-peGold"></i>
+              Prime Explorium Support Desk
             </div>
 
-            <h1 class="mt-7 text-4xl sm:text-6xl lg:text-7xl font-black text-peGreen leading-tight">
+            <h1 class="mt-7 text-4xl font-black leading-tight text-peGreen sm:text-6xl lg:text-7xl">
               Contact
               <span class="block text-peGold">PESC Team</span>
             </h1>
 
-            <p class="mt-6 max-w-2xl mx-auto lg:mx-0 text-slate-600 text-base sm:text-lg leading-8">
-              For student registration interest, school enquiry, demo test details,
-              result updates, or awards information, connect with the Prime Explorium team.
+            <p class="mx-auto mt-6 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg lg:mx-0">
+              Connect for student interest, school participation, demo test details, syllabus guidance, results support, and awards information.
             </p>
 
-            <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-              <a href="tel:+919441700214" class="px-7 py-4 rounded-full bg-peGreen text-white font-black hover:bg-peGold transition shadow-card flex items-center justify-center gap-2">
+            <div class="mt-8 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:justify-center lg:justify-start">
+              <a href="tel:+919441700214" class="inline-flex items-center justify-center gap-2 rounded-full bg-peGreen px-5 py-4 text-sm font-black text-white shadow-card transition hover:-translate-y-1 hover:bg-peGold sm:px-7">
+                <i data-lucide="phone-call" class="h-5 w-5"></i>
                 Call Now
-                <i data-lucide="phone-call" class="w-5 h-5"></i>
               </a>
 
-              <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026."
-                 target="_blank"
-                 class="px-7 py-4 rounded-full bg-white border border-peLine text-peGreen font-black hover:border-peGold hover:text-peGold transition shadow-soft flex items-center justify-center gap-2">
-                WhatsApp
-                <i data-lucide="message-circle" class="w-5 h-5"></i>
+              <a href="mailto:info@primeexplorium.org" class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-white px-5 py-4 text-sm font-black text-peGreen shadow-soft transition hover:-translate-y-1 hover:border-peGold hover:text-peGold sm:px-7">
+                <i data-lucide="mail" class="h-5 w-5"></i>
+                Email Us
               </a>
+
+              <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026." target="_blank" class="col-span-2 inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-5 py-4 text-sm font-black text-white shadow-card transition hover:-translate-y-1 hover:shadow-xl sm:px-7">
+                <i data-lucide="message-circle" class="h-5 w-5"></i>
+                WhatsApp Enquiry
+              </a>
+            </div>
+
+            <div class="mt-8 grid grid-cols-3 gap-3">
+              <div class="rounded-3xl border border-peLine bg-white p-4 text-center shadow-soft">
+                <div class="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-peGreen text-white">
+                  <i data-lucide="users" class="h-5 w-5"></i>
+                </div>
+                <p class="mt-2 text-xs font-black text-peGreen sm:text-sm">Students</p>
+              </div>
+
+              <div class="rounded-3xl border border-peLine bg-white p-4 text-center shadow-soft">
+                <div class="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-peGold text-white">
+                  <i data-lucide="school" class="h-5 w-5"></i>
+                </div>
+                <p class="mt-2 text-xs font-black text-peGreen sm:text-sm">Schools</p>
+              </div>
+
+              <div class="rounded-3xl border border-peLine bg-white p-4 text-center shadow-soft">
+                <div class="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-peNavy text-white">
+                  <i data-lucide="award" class="h-5 w-5"></i>
+                </div>
+                <p class="mt-2 text-xs font-black text-peGreen sm:text-sm">Awards</p>
+              </div>
             </div>
           </div>
 
-          <div class="fade-up">
-            <div class="bg-white border border-peLine rounded-[2rem] p-5 sm:p-7 shadow-soft">
-              <div class="grid grid-cols-2 gap-4">
+          <!-- Hero Action Orbit -->
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700">
+            <div class="relative mx-auto rounded-[2rem] border border-peLine bg-white p-4 shadow-soft sm:p-6 lg:aspect-square lg:max-w-[540px] lg:rounded-full">
 
-                <a href="tel:+919441700214" class="rounded-3xl bg-peSoft border border-peLine p-5 soft-hover">
-                  <i data-lucide="phone-call" class="w-8 h-8 text-peGold"></i>
-                  <h3 class="mt-4 font-black text-peGreen text-lg">Phone</h3>
-                  <p class="mt-2 text-sm text-slate-500 leading-6">+91 94417 00214</p>
-                </a>
+              <div class="relative mx-auto flex aspect-square max-w-[290px] items-center justify-center rounded-full border border-peLine bg-peSoft shadow-card sm:max-w-[360px] lg:max-w-none lg:h-full lg:w-full">
+                <div class="absolute inset-4 rounded-full border border-peGold/40 animate-[spin_26s_linear_infinite]"></div>
+                <div class="absolute inset-10 rounded-full border border-dashed border-peGreen/30 animate-[spin_18s_linear_infinite_reverse]"></div>
+                <div class="absolute h-[58%] w-[58%] rounded-full bg-[conic-gradient(from_-45deg,#B8892D_0deg_110deg,#0B3D2E_110deg_235deg,#D9AA45_235deg_360deg)] opacity-20 animate-[spin_22s_linear_infinite]"></div>
 
-                <a href="mailto:info@primeexplorium.org" class="rounded-3xl bg-peSoft border border-peLine p-5 soft-hover">
-                  <i data-lucide="mail" class="w-8 h-8 text-peGold"></i>
-                  <h3 class="mt-4 font-black text-peGreen text-lg">Email</h3>
-                  <p class="mt-2 text-sm text-slate-500 leading-6 break-all">info@primeexplorium.org</p>
-                </a>
-
-                <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026."
-                   target="_blank"
-                   class="rounded-3xl bg-peSoft border border-peLine p-5 soft-hover">
-                  <i data-lucide="message-circle" class="w-8 h-8 text-peGold"></i>
-                  <h3 class="mt-4 font-black text-peGreen text-lg">WhatsApp</h3>
-                  <p class="mt-2 text-sm text-slate-500 leading-6">Send enquiry directly.</p>
-                </a>
-
-                <div class="rounded-3xl bg-peSoft border border-peLine p-5 soft-hover">
-                  <i data-lucide="globe" class="w-8 h-8 text-peGold"></i>
-                  <h3 class="mt-4 font-black text-peGreen text-lg">Website</h3>
-                  <p class="mt-2 text-sm text-slate-500 leading-6">www.primeexplorium.org</p>
+                <div class="relative z-10 flex aspect-square w-[48%] flex-col items-center justify-center rounded-full border-[8px] border-white bg-peGreen text-center text-white shadow-card">
+                  <i data-lucide="messages-square" class="h-8 w-8 text-peGold2 sm:h-10 sm:w-10"></i>
+                  <h3 class="mt-2 text-sm font-black sm:text-xl">Support</h3>
+                  <p class="mt-1 text-[10px] font-bold text-white/70 sm:text-xs">Quick actions</p>
                 </div>
-
               </div>
 
-              <div class="mt-5 bg-peGreen rounded-3xl p-5 text-white">
-                <p class="text-peGold2 text-xs font-black tracking-[0.18em]">SUPPORT</p>
-                <h3 class="mt-2 text-2xl font-black">Student, Parent & School Enquiry</h3>
+              <div class="mt-5 grid grid-cols-2 gap-3 lg:absolute lg:inset-0 lg:mt-0 lg:block">
+                <a href="tel:+919441700214" class="flex flex-col items-center rounded-2xl border border-peLine bg-white p-3 text-center shadow-card transition hover:-translate-y-1 hover:border-peGold lg:absolute lg:left-5 lg:top-10 lg:w-32 lg:p-4">
+                  <span class="flex h-10 w-10 items-center justify-center rounded-full bg-peGreen text-white lg:h-12 lg:w-12">
+                    <i data-lucide="phone-call" class="h-5 w-5"></i>
+                  </span>
+                  <p class="mt-2 text-xs font-black text-peGreen sm:text-sm">Call</p>
+                  <span class="mt-2 rounded-full bg-peSoft px-3 py-1 text-[10px] font-black text-peGold">Button</span>
+                </a>
+
+                <a href="mailto:info@primeexplorium.org" class="flex flex-col items-center rounded-2xl border border-peLine bg-white p-3 text-center shadow-card transition hover:-translate-y-1 hover:border-peGold lg:absolute lg:right-5 lg:top-16 lg:w-32 lg:p-4">
+                  <span class="flex h-10 w-10 items-center justify-center rounded-full bg-peGold text-white lg:h-12 lg:w-12">
+                    <i data-lucide="mail" class="h-5 w-5"></i>
+                  </span>
+                  <p class="mt-2 text-xs font-black text-peGreen sm:text-sm">Email</p>
+                  <span class="mt-2 rounded-full bg-peSoft px-3 py-1 text-[10px] font-black text-peGold">Button</span>
+                </a>
+
+                <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026." target="_blank" class="flex flex-col items-center rounded-2xl border border-peLine bg-white p-3 text-center shadow-card transition hover:-translate-y-1 hover:border-peGold lg:absolute lg:bottom-12 lg:left-8 lg:w-32 lg:p-4">
+                  <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#25D366] text-white lg:h-12 lg:w-12">
+                    <i data-lucide="message-circle" class="h-5 w-5"></i>
+                  </span>
+                  <p class="mt-2 text-xs font-black text-peGreen sm:text-sm">WhatsApp</p>
+                  <span class="mt-2 rounded-full bg-peSoft px-3 py-1 text-[10px] font-black text-peGold">Button</span>
+                </a>
+
+                <a href="#contactFormSection" class="flex flex-col items-center rounded-2xl border border-peLine bg-white p-3 text-center shadow-card transition hover:-translate-y-1 hover:border-peGold lg:absolute lg:bottom-14 lg:right-8 lg:w-32 lg:p-4">
+                  <span class="flex h-10 w-10 items-center justify-center rounded-full bg-peNavy text-white lg:h-12 lg:w-12">
+                    <i data-lucide="send" class="h-5 w-5"></i>
+                  </span>
+                  <p class="mt-2 text-xs font-black text-peGreen sm:text-sm">Enquiry</p>
+                  <span class="mt-2 rounded-full bg-peSoft px-3 py-1 text-[10px] font-black text-peGold">Form</span>
+                </a>
               </div>
+
             </div>
           </div>
 
@@ -496,181 +302,267 @@
       </div>
     </section>
 
-    <!-- Contact Cards -->
-    <section class="py-16 lg:py-20 bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+    <!-- Quick Action Cards -->
+    <section class="bg-white py-16 lg:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
 
-          <a href="tel:+919441700214" class="fade-up bg-white border border-peLine rounded-3xl p-6 shadow-soft soft-hover">
-            <div class="h-14 w-14 rounded-2xl bg-peGreen text-white flex items-center justify-center">
-              <i data-lucide="phone-call" class="w-7 h-7"></i>
+        <div class="reveal mx-auto max-w-3xl text-center opacity-0 translate-y-7 transition-all duration-700">
+          <p class="text-sm font-black uppercase tracking-[0.18em] text-peGold">Quick Contact</p>
+          <div class="mx-auto mt-3 h-[3px] w-20 rounded-full bg-gradient-to-r from-peGreen to-peGold"></div>
+          <h2 class="mt-6 text-3xl font-black leading-tight text-peGreen sm:text-5xl">
+            Choose any contact action.
+          </h2>
+          <p class="mt-5 leading-8 text-slate-600">
+            No phone numbers are displayed on the page. Users can connect through clean buttons and icons.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4 lg:gap-6">
+          <a href="tel:+919441700214" class="reveal group rounded-[2rem] border border-peLine bg-white p-5 text-center shadow-soft opacity-0 translate-y-7 transition-all duration-700 hover:-translate-y-2 hover:border-peGold hover:shadow-card sm:p-6">
+            <div class="mx-auto flex aspect-square w-20 items-center justify-center rounded-full bg-[conic-gradient(#0B3D2E_0deg_300deg,#F7F3EA_300deg_360deg)] p-2 sm:w-28">
+              <div class="flex h-full w-full items-center justify-center rounded-full bg-white text-peGreen">
+                <i data-lucide="phone-call" class="h-8 w-8 sm:h-10 sm:w-10"></i>
+              </div>
             </div>
-            <h3 class="mt-5 text-xl font-black text-peGreen">Call Support</h3>
-            <p class="mt-3 text-slate-500 font-bold">+91 94417 00214</p>
+            <h3 class="mt-4 text-base font-black text-peGreen sm:text-xl">Call Support</h3>
+            <span class="mt-3 inline-flex items-center justify-center rounded-full bg-peGreen px-4 py-2 text-xs font-black text-white transition group-hover:bg-peGold sm:text-sm">
+              Call Now
+            </span>
           </a>
 
-          <a href="mailto:info@primeexplorium.org" class="fade-up bg-white border border-peLine rounded-3xl p-6 shadow-soft soft-hover">
-            <div class="h-14 w-14 rounded-2xl bg-peGold text-white flex items-center justify-center">
-              <i data-lucide="mail" class="w-7 h-7"></i>
+          <a href="mailto:info@primeexplorium.org" class="reveal group rounded-[2rem] border border-peLine bg-white p-5 text-center shadow-soft opacity-0 translate-y-7 transition-all duration-700 hover:-translate-y-2 hover:border-peGold hover:shadow-card sm:p-6">
+            <div class="mx-auto flex aspect-square w-20 items-center justify-center rounded-full bg-[conic-gradient(#B8892D_0deg_300deg,#F7F3EA_300deg_360deg)] p-2 sm:w-28">
+              <div class="flex h-full w-full items-center justify-center rounded-full bg-white text-peGold">
+                <i data-lucide="mail" class="h-8 w-8 sm:h-10 sm:w-10"></i>
+              </div>
             </div>
-            <h3 class="mt-5 text-xl font-black text-peGreen">Email Support</h3>
-            <p class="mt-3 text-slate-500 font-bold break-all">info@primeexplorium.org</p>
+            <h3 class="mt-4 text-base font-black text-peGreen sm:text-xl">Email Support</h3>
+            <span class="mt-3 inline-flex items-center justify-center rounded-full bg-peGold px-4 py-2 text-xs font-black text-white sm:text-sm">
+              Email Us
+            </span>
           </a>
 
-          <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026."
-             target="_blank"
-             class="fade-up bg-white border border-peLine rounded-3xl p-6 shadow-soft soft-hover">
-            <div class="h-14 w-14 rounded-2xl bg-peGreen text-white flex items-center justify-center">
-              <i data-lucide="message-circle" class="w-7 h-7"></i>
+          <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026." target="_blank" class="reveal group rounded-[2rem] border border-peLine bg-white p-5 text-center shadow-soft opacity-0 translate-y-7 transition-all duration-700 hover:-translate-y-2 hover:border-peGold hover:shadow-card sm:p-6">
+            <div class="mx-auto flex aspect-square w-20 items-center justify-center rounded-full bg-[conic-gradient(#25D366_0deg_300deg,#F7F3EA_300deg_360deg)] p-2 sm:w-28">
+              <div class="flex h-full w-full items-center justify-center rounded-full bg-white text-[#25D366]">
+                <i data-lucide="message-circle" class="h-8 w-8 sm:h-10 sm:w-10"></i>
+              </div>
             </div>
-            <h3 class="mt-5 text-xl font-black text-peGreen">WhatsApp</h3>
-            <p class="mt-3 text-slate-500 font-bold">Send quick enquiry</p>
+            <h3 class="mt-4 text-base font-black text-peGreen sm:text-xl">WhatsApp</h3>
+            <span class="mt-3 inline-flex items-center justify-center rounded-full bg-[#25D366] px-4 py-2 text-xs font-black text-white sm:text-sm">
+              Chat Now
+            </span>
           </a>
 
-          <div class="fade-up bg-white border border-peLine rounded-3xl p-6 shadow-soft soft-hover">
-            <div class="h-14 w-14 rounded-2xl bg-peGold text-white flex items-center justify-center">
-              <i data-lucide="clock-3" class="w-7 h-7"></i>
+          <a href="#contactFormSection" class="reveal group rounded-[2rem] border border-peLine bg-white p-5 text-center shadow-soft opacity-0 translate-y-7 transition-all duration-700 hover:-translate-y-2 hover:border-peGold hover:shadow-card sm:p-6">
+            <div class="mx-auto flex aspect-square w-20 items-center justify-center rounded-full bg-[conic-gradient(#102A43_0deg_300deg,#F7F3EA_300deg_360deg)] p-2 sm:w-28">
+              <div class="flex h-full w-full items-center justify-center rounded-full bg-white text-peNavy">
+                <i data-lucide="send" class="h-8 w-8 sm:h-10 sm:w-10"></i>
+              </div>
             </div>
-            <h3 class="mt-5 text-xl font-black text-peGreen">Response</h3>
-            <p class="mt-3 text-slate-500 font-bold">Team will contact you</p>
-          </div>
-
+            <h3 class="mt-4 text-base font-black text-peGreen sm:text-xl">Send Form</h3>
+            <span class="mt-3 inline-flex items-center justify-center rounded-full bg-peNavy px-4 py-2 text-xs font-black text-white sm:text-sm">
+              Open Form
+            </span>
+          </a>
         </div>
       </div>
     </section>
 
     <!-- Enquiry Form -->
-    <section class="py-16 lg:py-24 bg-peSoft">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <section id="contactFormSection" class="relative overflow-hidden bg-peSoft py-16 lg:py-24">
+      <div class="absolute -left-20 top-20 h-64 w-64 rounded-full bg-peGold/15 blur-3xl"></div>
+      <div class="absolute -right-20 bottom-20 h-72 w-72 rounded-full bg-peGreen/15 blur-3xl"></div>
 
-        <div class="text-center max-w-3xl mx-auto fade-up">
-          <p class="text-peGold font-black tracking-[0.18em] text-sm">SEND ENQUIRY</p>
-          <div class="section-title-line mt-3 mx-auto"></div>
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6">
 
-          <h2 class="mt-6 text-3xl sm:text-5xl font-black text-peGreen leading-tight">
-            Submit your enquiry through WhatsApp.
+        <div class="reveal mx-auto max-w-3xl text-center opacity-0 translate-y-7 transition-all duration-700">
+          <p class="text-sm font-black uppercase tracking-[0.18em] text-peGold">Send Enquiry</p>
+          <div class="mx-auto mt-3 h-[3px] w-20 rounded-full bg-gradient-to-r from-peGreen to-peGold"></div>
+
+          <h2 class="mt-6 text-3xl font-black leading-tight text-peGreen sm:text-5xl">
+            Premium contact form with icon fields.
           </h2>
 
-          <p class="mt-5 text-slate-600 leading-8">
-            Fill the form below. Your details will open in WhatsApp. You can review and send them to the PESC team.
+          <p class="mt-5 leading-8 text-slate-600">
+            Fill the form below. Your message opens in WhatsApp for review before sending.
           </p>
         </div>
 
-        <div class="mt-12 grid lg:grid-cols-3 gap-8 items-start">
+        <div class="mt-12 grid gap-8 lg:grid-cols-3 lg:items-start">
 
           <!-- Help Info -->
-          <div class="fade-up lg:col-span-1">
-            <div class="bg-white border border-peLine rounded-[2rem] p-6 shadow-soft">
-              <div class="h-14 w-14 rounded-2xl bg-peGreen text-white flex items-center justify-center">
-                <i data-lucide="headphones" class="w-7 h-7"></i>
-              </div>
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700 lg:col-span-1">
+            <div class="sticky top-28 overflow-hidden rounded-[2rem] border border-peLine bg-white p-6 shadow-soft">
+              <div class="absolute -right-20 -top-20 h-44 w-44 rounded-full bg-peGold/10 blur-2xl"></div>
+              <div class="relative">
+                <div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-peGreen text-white shadow-card">
+                  <i data-lucide="headphones" class="h-8 w-8"></i>
+                </div>
 
-              <h3 class="mt-5 text-2xl font-black text-peGreen">
-                We can help with
-              </h3>
+                <h3 class="mt-5 text-2xl font-black text-peGreen">Support Topics</h3>
+                <p class="mt-3 leading-7 text-slate-600">Select the right enquiry type and our team can guide you clearly.</p>
 
-              <div class="mt-5 space-y-4 text-slate-600">
-                <p class="flex gap-3">
-                  <i data-lucide="check-circle-2" class="w-5 h-5 text-peGold shrink-0 mt-1"></i>
-                  Student registration interest
-                </p>
+                <div class="mt-6 grid gap-3">
+                  <div class="flex items-center gap-3 rounded-2xl border border-peLine bg-peSoft p-4">
+                    <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-peGold">
+                      <i data-lucide="user-plus" class="h-5 w-5"></i>
+                    </span>
+                    <p class="font-bold text-slate-600">Student registration interest</p>
+                  </div>
 
-                <p class="flex gap-3">
-                  <i data-lucide="check-circle-2" class="w-5 h-5 text-peGold shrink-0 mt-1"></i>
-                  School participation enquiry
-                </p>
+                  <div class="flex items-center gap-3 rounded-2xl border border-peLine bg-peSoft p-4">
+                    <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-peGold">
+                      <i data-lucide="school" class="h-5 w-5"></i>
+                    </span>
+                    <p class="font-bold text-slate-600">School participation enquiry</p>
+                  </div>
 
-                <p class="flex gap-3">
-                  <i data-lucide="check-circle-2" class="w-5 h-5 text-peGold shrink-0 mt-1"></i>
-                  Demo test explanation
-                </p>
+                  <div class="flex items-center gap-3 rounded-2xl border border-peLine bg-peSoft p-4">
+                    <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-peGold">
+                      <i data-lucide="file-question" class="h-5 w-5"></i>
+                    </span>
+                    <p class="font-bold text-slate-600">Demo test explanation</p>
+                  </div>
 
-                <p class="flex gap-3">
-                  <i data-lucide="check-circle-2" class="w-5 h-5 text-peGold shrink-0 mt-1"></i>
-                  Results and awards updates
-                </p>
-              </div>
+                  <div class="flex items-center gap-3 rounded-2xl border border-peLine bg-peSoft p-4">
+                    <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-peGold">
+                      <i data-lucide="trophy" class="h-5 w-5"></i>
+                    </span>
+                    <p class="font-bold text-slate-600">Results and awards updates</p>
+                  </div>
+                </div>
 
-              <div class="mt-6 rounded-3xl bg-peSoft border border-peLine p-5">
-                <p class="text-xs text-peGold font-black tracking-[0.18em]">DIRECT CALL</p>
-                <a href="tel:+919441700214" class="block mt-2 text-peGreen font-black text-xl">
-                  +91 94417 00214
-                </a>
+                <div class="mt-6 grid grid-cols-3 gap-3">
+                  <a href="tel:+919441700214" aria-label="Call support" class="flex h-14 items-center justify-center rounded-2xl bg-peGreen text-white shadow-card transition hover:-translate-y-1 hover:bg-peGold">
+                    <i data-lucide="phone-call" class="h-6 w-6"></i>
+                  </a>
+                  <a href="mailto:info@primeexplorium.org" aria-label="Email support" class="flex h-14 items-center justify-center rounded-2xl bg-peGold text-white shadow-gold transition hover:-translate-y-1 hover:bg-peGreen">
+                    <i data-lucide="mail" class="h-6 w-6"></i>
+                  </a>
+                  <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026." target="_blank" aria-label="WhatsApp support" class="flex h-14 items-center justify-center rounded-2xl bg-[#25D366] text-white shadow-card transition hover:-translate-y-1">
+                    <i data-lucide="message-circle" class="h-6 w-6"></i>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
 
           <!-- Form -->
-          <div class="fade-up lg:col-span-2">
-            <form id="contactEnquiryForm" class="bg-white border border-peLine rounded-[2rem] p-5 sm:p-8 shadow-soft">
-              <div class="flex items-center gap-4 mb-8">
-                <div class="h-14 w-14 rounded-2xl bg-peGold text-white flex items-center justify-center">
-                  <i data-lucide="send" class="w-7 h-7"></i>
-                </div>
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700 lg:col-span-2">
+            <form id="contactEnquiryForm" class="overflow-hidden rounded-[2rem] border border-peLine bg-white shadow-soft">
 
-                <div>
-                  <h3 class="text-2xl sm:text-3xl font-black text-peGreen">
-                    Contact Enquiry Form
-                  </h3>
-                  <p class="mt-1 text-slate-500">
-                    This form sends enquiry details to WhatsApp.
-                  </p>
-                </div>
-              </div>
+              <div class="relative overflow-hidden bg-[linear-gradient(135deg,#0B3D2E_0%,#145A43_58%,#B8892D_100%)] p-6 text-white sm:p-8">
+                <div class="absolute -right-16 -top-16 h-44 w-44 rounded-full bg-white/10"></div>
+                <div class="absolute -bottom-20 left-10 h-44 w-44 rounded-full bg-peGold2/20"></div>
 
-              <div class="grid sm:grid-cols-2 gap-5">
-                <div>
-                  <label class="form-label">Full Name *</label>
-                  <input name="fullName" required class="form-input" type="text" placeholder="Enter your full name">
-                </div>
+                <div class="relative flex items-start gap-4">
+                  <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white/15 text-peGold2 backdrop-blur">
+                    <i data-lucide="send" class="h-7 w-7"></i>
+                  </div>
 
-                <div>
-                  <label class="form-label">Mobile Number *</label>
-                  <input name="mobileNumber" required class="form-input" type="tel" placeholder="Enter mobile number">
-                </div>
-
-                <div>
-                  <label class="form-label">Email Optional</label>
-                  <input name="email" class="form-input" type="email" placeholder="Enter email address">
-                </div>
-
-                <div>
-                  <label class="form-label">Enquiry Type *</label>
-                  <select name="enquiryType" required class="form-input">
-                    <option value="">Select enquiry type</option>
-                    <option>Student Registration Interest</option>
-                    <option>School Enquiry</option>
-                    <option>Demo Test Details</option>
-                    <option>Exam Details</option>
-                    <option>Syllabus Details</option>
-                    <option>Results Update</option>
-                    <option>Awards Information</option>
-                    <option>General Enquiry</option>
-                  </select>
-                </div>
-
-                <div class="sm:col-span-2">
-                  <label class="form-label">School / Institution Name Optional</label>
-                  <input name="schoolName" class="form-input" type="text" placeholder="Enter school or institution name">
-                </div>
-
-                <div class="sm:col-span-2">
-                  <label class="form-label">Message *</label>
-                  <textarea name="message" required rows="5" class="form-input resize-none" placeholder="Type your enquiry message"></textarea>
+                  <div>
+                    <h3 class="text-2xl font-black sm:text-3xl">Contact Enquiry Form</h3>
+                    <p class="mt-2 max-w-xl text-sm leading-7 text-white/75">
+                      This form prepares your message and opens it in WhatsApp.
+                    </p>
+                  </div>
                 </div>
               </div>
 
-              <div class="mt-7 bg-peSoft border border-peLine rounded-3xl p-5">
-                <p class="text-sm text-slate-600 leading-7">
-                  <strong class="text-peGreen">Note:</strong> This website does not collect payment.
-                  It only sends enquiry details to the Prime Explorium team through WhatsApp.
-                </p>
-              </div>
+              <div class="p-5 sm:p-8">
+                <div class="grid gap-5 sm:grid-cols-2">
 
-              <button type="submit" class="mt-7 w-full px-8 py-4 rounded-full bg-peGreen text-white font-black hover:bg-peGold transition shadow-card flex items-center justify-center gap-2">
-                Send Enquiry on WhatsApp
-                <i data-lucide="message-circle" class="w-5 h-5"></i>
-              </button>
+                  <div>
+                    <label class="mb-2 block text-xs font-black uppercase tracking-wide text-peGreen">Full Name *</label>
+                    <div class="relative">
+                      <span class="pointer-events-none absolute left-4 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center text-peGold">
+                        <i data-lucide="user" class="h-5 w-5"></i>
+                      </span>
+                      <input name="fullName" required type="text" placeholder="Enter your full name" class="w-full rounded-[1.25rem] border border-peLine bg-white py-4 pl-12 pr-4 font-bold text-peNavy outline-none transition placeholder:text-slate-400 focus:border-peGold focus:ring-4 focus:ring-peGold/10" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label class="mb-2 block text-xs font-black uppercase tracking-wide text-peGreen">Mobile Number *</label>
+                    <div class="relative">
+                      <span class="pointer-events-none absolute left-4 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center text-peGold">
+                        <i data-lucide="smartphone" class="h-5 w-5"></i>
+                      </span>
+                      <input name="mobileNumber" required type="tel" placeholder="Enter your mobile number" class="w-full rounded-[1.25rem] border border-peLine bg-white py-4 pl-12 pr-4 font-bold text-peNavy outline-none transition placeholder:text-slate-400 focus:border-peGold focus:ring-4 focus:ring-peGold/10" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label class="mb-2 block text-xs font-black uppercase tracking-wide text-peGreen">Email Optional</label>
+                    <div class="relative">
+                      <span class="pointer-events-none absolute left-4 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center text-peGold">
+                        <i data-lucide="mail" class="h-5 w-5"></i>
+                      </span>
+                      <input name="email" type="email" placeholder="Enter your email address" class="w-full rounded-[1.25rem] border border-peLine bg-white py-4 pl-12 pr-4 font-bold text-peNavy outline-none transition placeholder:text-slate-400 focus:border-peGold focus:ring-4 focus:ring-peGold/10" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label class="mb-2 block text-xs font-black uppercase tracking-wide text-peGreen">Enquiry Type *</label>
+                    <div class="relative">
+                      <span class="pointer-events-none absolute left-4 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center text-peGold">
+                        <i data-lucide="list-checks" class="h-5 w-5"></i>
+                      </span>
+                      <select name="enquiryType" required class="w-full appearance-none rounded-[1.25rem] border border-peLine bg-white py-4 pl-12 pr-11 font-bold text-peNavy outline-none transition focus:border-peGold focus:ring-4 focus:ring-peGold/10">
+                        <option value="">Select enquiry type</option>
+                        <option>Student Registration Interest</option>
+                        <option>School Enquiry</option>
+                        <option>Demo Test Details</option>
+                        <option>Exam Details</option>
+                        <option>Syllabus Details</option>
+                        <option>Results Update</option>
+                        <option>Awards Information</option>
+                        <option>General Enquiry</option>
+                      </select>
+                      <span class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-peGreen">
+                        <i data-lucide="chevron-down" class="h-5 w-5"></i>
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="sm:col-span-2">
+                    <label class="mb-2 block text-xs font-black uppercase tracking-wide text-peGreen">School / Institution Name Optional</label>
+                    <div class="relative">
+                      <span class="pointer-events-none absolute left-4 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center text-peGold">
+                        <i data-lucide="school" class="h-5 w-5"></i>
+                      </span>
+                      <input name="schoolName" type="text" placeholder="Enter school or institution name" class="w-full rounded-[1.25rem] border border-peLine bg-white py-4 pl-12 pr-4 font-bold text-peNavy outline-none transition placeholder:text-slate-400 focus:border-peGold focus:ring-4 focus:ring-peGold/10" />
+                    </div>
+                  </div>
+
+                  <div class="sm:col-span-2">
+                    <label class="mb-2 block text-xs font-black uppercase tracking-wide text-peGreen">Message *</label>
+                    <div class="relative">
+                      <span class="pointer-events-none absolute left-4 top-5 flex h-6 w-6 items-center justify-center text-peGold">
+                        <i data-lucide="message-square-text" class="h-5 w-5"></i>
+                      </span>
+                      <textarea name="message" required rows="5" placeholder="Type your enquiry message" class="w-full resize-none rounded-[1.25rem] border border-peLine bg-white py-4 pl-12 pr-4 font-bold text-peNavy outline-none transition placeholder:text-slate-400 focus:border-peGold focus:ring-4 focus:ring-peGold/10"></textarea>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-7 rounded-3xl border border-peLine bg-peSoft p-5">
+                  <div class="flex gap-3">
+                    <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-peGold">
+                      <i data-lucide="shield-check" class="h-5 w-5"></i>
+                    </div>
+                    <p class="text-sm leading-7 text-slate-600">
+                      <strong class="text-peGreen">Note:</strong> This website does not collect payment. It only prepares enquiry details for WhatsApp submission.
+                    </p>
+                  </div>
+                </div>
+
+                <button type="submit" class="mt-7 flex w-full items-center justify-center gap-2 rounded-full bg-peGreen px-8 py-4 font-black text-white shadow-card transition hover:-translate-y-1 hover:bg-peGold hover:shadow-xl">
+                  Send Enquiry on WhatsApp
+                  <i data-lucide="message-circle" class="h-5 w-5"></i>
+                </button>
+              </div>
             </form>
           </div>
 
@@ -678,91 +570,95 @@
       </div>
     </section>
 
-    <!-- Office / Location Info -->
-    <section class="py-16 lg:py-24 bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="grid lg:grid-cols-2 gap-12 items-center">
+    <!-- Contact Information -->
+    <section class="bg-white py-16 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
 
-          <div class="fade-up">
-            <p class="text-peGold font-black tracking-[0.18em] text-sm">CONTACT INFORMATION</p>
-            <div class="section-title-line mt-3"></div>
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700">
+            <p class="text-sm font-black uppercase tracking-[0.18em] text-peGold">Contact Information</p>
+            <div class="mt-3 h-[3px] w-20 rounded-full bg-gradient-to-r from-peGreen to-peGold"></div>
 
-            <h2 class="mt-6 text-3xl sm:text-5xl font-black text-peGreen leading-tight">
-              Connect with Prime Explorium for PESC 2026.
+            <h2 class="mt-6 text-3xl font-black leading-tight text-peGreen sm:text-5xl">
+              Connect through simple action buttons.
             </h2>
 
-            <p class="mt-5 text-slate-600 leading-8 text-base sm:text-lg">
-              For any official enquiry, please use the phone number, email, or WhatsApp option.
-              The team can guide you about registration, school participation, exam process, and demo details.
+            <p class="mt-5 text-base leading-8 text-slate-600 sm:text-lg">
+              For any official enquiry, use the call, email, WhatsApp, or enquiry form buttons. The team can guide you about registration, school participation, exam process, and demo details.
             </p>
 
-            <div class="mt-8 grid gap-4">
-              <a href="tel:+919441700214" class="bg-peSoft border border-peLine rounded-3xl p-5 soft-hover flex items-center gap-4">
-                <div class="h-12 w-12 rounded-2xl bg-peGreen text-white flex items-center justify-center">
-                  <i data-lucide="phone" class="w-6 h-6"></i>
+            <div class="mt-8 grid grid-cols-2 gap-4">
+              <a href="tel:+919441700214" class="group rounded-3xl border border-peLine bg-peSoft p-5 text-center shadow-soft transition hover:-translate-y-1.5 hover:border-peGold hover:bg-white hover:shadow-card">
+                <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-peGreen text-white">
+                  <i data-lucide="phone-call" class="h-7 w-7"></i>
                 </div>
-                <div>
-                  <h3 class="font-black text-peGreen">Phone</h3>
-                  <p class="text-slate-500 font-bold">+91 94417 00214</p>
-                </div>
+                <h3 class="mt-4 font-black text-peGreen">Phone</h3>
+                <span class="mt-3 inline-flex rounded-full bg-white px-4 py-2 text-xs font-black text-peGold group-hover:bg-peGold group-hover:text-white">Call Button</span>
               </a>
 
-              <a href="mailto:info@primeexplorium.org" class="bg-peSoft border border-peLine rounded-3xl p-5 soft-hover flex items-center gap-4">
-                <div class="h-12 w-12 rounded-2xl bg-peGold text-white flex items-center justify-center">
-                  <i data-lucide="mail" class="w-6 h-6"></i>
+              <a href="mailto:info@primeexplorium.org" class="group rounded-3xl border border-peLine bg-peSoft p-5 text-center shadow-soft transition hover:-translate-y-1.5 hover:border-peGold hover:bg-white hover:shadow-card">
+                <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-peGold text-white">
+                  <i data-lucide="mail" class="h-7 w-7"></i>
                 </div>
-                <div>
-                  <h3 class="font-black text-peGreen">Email</h3>
-                  <p class="text-slate-500 font-bold break-all">info@primeexplorium.org</p>
-                </div>
+                <h3 class="mt-4 font-black text-peGreen">Email</h3>
+                <span class="mt-3 inline-flex rounded-full bg-white px-4 py-2 text-xs font-black text-peGold group-hover:bg-peGold group-hover:text-white">Email Button</span>
               </a>
 
-              <div class="bg-peSoft border border-peLine rounded-3xl p-5 soft-hover flex items-center gap-4">
-                <div class="h-12 w-12 rounded-2xl bg-peNavy text-white flex items-center justify-center">
-                  <i data-lucide="globe" class="w-6 h-6"></i>
+              <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026." target="_blank" class="group rounded-3xl border border-peLine bg-peSoft p-5 text-center shadow-soft transition hover:-translate-y-1.5 hover:border-peGold hover:bg-white hover:shadow-card">
+                <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white">
+                  <i data-lucide="message-circle" class="h-7 w-7"></i>
                 </div>
-                <div>
-                  <h3 class="font-black text-peGreen">Website</h3>
-                  <p class="text-slate-500 font-bold">www.primeexplorium.org</p>
+                <h3 class="mt-4 font-black text-peGreen">WhatsApp</h3>
+                <span class="mt-3 inline-flex rounded-full bg-white px-4 py-2 text-xs font-black text-peGold group-hover:bg-peGold group-hover:text-white">Chat Button</span>
+              </a>
+
+              <a href="#contactFormSection" class="group rounded-3xl border border-peLine bg-peSoft p-5 text-center shadow-soft transition hover:-translate-y-1.5 hover:border-peGold hover:bg-white hover:shadow-card">
+                <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-peNavy text-white">
+                  <i data-lucide="send" class="h-7 w-7"></i>
                 </div>
-              </div>
+                <h3 class="mt-4 font-black text-peGreen">Form</h3>
+                <span class="mt-3 inline-flex rounded-full bg-white px-4 py-2 text-xs font-black text-peGold group-hover:bg-peGold group-hover:text-white">Enquiry Button</span>
+              </a>
             </div>
           </div>
 
-          <div class="fade-up">
-            <div class="relative bg-peSoft border border-peLine rounded-[2rem] p-6 sm:p-8 shadow-soft overflow-hidden">
-              <div class="absolute -top-24 -right-24 h-64 w-64 bg-peGold/10 rounded-full blur-3xl"></div>
-              <div class="absolute -bottom-24 -left-24 h-64 w-64 bg-peGreen/10 rounded-full blur-3xl"></div>
+          <div class="reveal opacity-0 translate-y-7 transition-all duration-700">
+            <div class="relative overflow-hidden rounded-[2rem] border border-peLine bg-peSoft p-6 shadow-soft sm:p-8">
+              <div class="absolute -right-24 -top-24 h-64 w-64 rounded-full bg-peGold/15 blur-3xl"></div>
+              <div class="absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-peGreen/15 blur-3xl"></div>
 
               <div class="relative">
-                <div class="h-16 w-16 rounded-2xl bg-peGreen text-white flex items-center justify-center">
-                  <i data-lucide="map-pin" class="w-8 h-8"></i>
+                <div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-peGreen text-white shadow-card">
+                  <i data-lucide="map-pin" class="h-8 w-8"></i>
                 </div>
 
-                <h3 class="mt-6 text-3xl font-black text-peGreen">
-                  Location Details
-                </h3>
+                <h3 class="mt-6 text-3xl font-black text-peGreen">Location Details</h3>
 
-                <p class="mt-4 text-slate-600 leading-8">
-                  Official office/location details can be updated here when confirmed.
-                  Until then, users can contact through phone, email, or WhatsApp.
+                <p class="mt-4 leading-8 text-slate-600">
+                  Official office/location details can be updated here when confirmed. Until then, users can contact through the action buttons.
                 </p>
 
-                <div class="mt-8 bg-white border border-peLine rounded-3xl p-6">
-                  <p class="text-xs text-peGold font-black tracking-[0.18em]">PRIMARY CONTACT</p>
-                  <h4 class="mt-2 text-2xl font-black text-peGreen">
-                    Prime Explorium
-                  </h4>
-                  <p class="mt-2 text-slate-500 leading-7">
-                    Prime Explorium Scholastic Challenge 2026
-                  </p>
+                <div class="mt-8 rounded-3xl border border-peLine bg-white p-6">
+                  <p class="text-xs font-black uppercase tracking-[0.18em] text-peGold">Primary Contact</p>
+                  <h4 class="mt-2 text-2xl font-black text-peGreen">Prime Explorium</h4>
+                  <p class="mt-2 leading-7 text-slate-500">Prime Explorium Scholastic Challenge 2026</p>
+
+                  <div class="mt-5 grid grid-cols-3 gap-3">
+                    <a href="tel:+919441700214" aria-label="Call Prime Explorium" class="flex h-12 items-center justify-center rounded-2xl bg-peGreen text-white transition hover:-translate-y-1 hover:bg-peGold">
+                      <i data-lucide="phone-call" class="h-5 w-5"></i>
+                    </a>
+                    <a href="mailto:info@primeexplorium.org" aria-label="Email Prime Explorium" class="flex h-12 items-center justify-center rounded-2xl bg-peGold text-white transition hover:-translate-y-1 hover:bg-peGreen">
+                      <i data-lucide="mail" class="h-5 w-5"></i>
+                    </a>
+                    <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026." target="_blank" aria-label="WhatsApp Prime Explorium" class="flex h-12 items-center justify-center rounded-2xl bg-[#25D366] text-white transition hover:-translate-y-1">
+                      <i data-lucide="message-circle" class="h-5 w-5"></i>
+                    </a>
+                  </div>
                 </div>
 
-                <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026."
-                   target="_blank"
-                   class="mt-6 inline-flex w-full items-center justify-center gap-2 px-7 py-4 rounded-full bg-peGreen text-white font-black hover:bg-peGold transition shadow-card">
-                  WhatsApp Enquiry
-                  <i data-lucide="message-circle" class="w-5 h-5"></i>
+                <a href="#contactFormSection" class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-peGreen px-7 py-4 font-black text-white shadow-card transition hover:bg-peGold">
+                  Send Enquiry Form
+                  <i data-lucide="send" class="h-5 w-5"></i>
                 </a>
               </div>
             </div>
@@ -773,27 +669,42 @@
     </section>
 
     <!-- Final CTA -->
-    <section class="py-16 lg:py-24 bg-peGreen text-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="fade-up text-center max-w-4xl mx-auto">
-          <p class="text-peGold2 font-black tracking-[0.18em] text-sm">READY TO CONNECT?</p>
-          <div class="section-title-line mt-3 mx-auto"></div>
+    <section class="relative overflow-hidden bg-[linear-gradient(180deg,#0B3D2E_0%,#05231B_100%)] py-16 text-white lg:py-24">
+      <div class="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-peGold/20 blur-3xl"></div>
+      <div class="absolute -bottom-24 right-0 h-72 w-72 rounded-full bg-white/10 blur-3xl"></div>
 
-          <h2 class="mt-6 text-3xl sm:text-5xl font-black leading-tight">
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="reveal mx-auto max-w-4xl text-center opacity-0 translate-y-7 transition-all duration-700">
+          <p class="text-sm font-black uppercase tracking-[0.18em] text-peGold2">Ready to connect?</p>
+          <div class="mx-auto mt-3 h-[3px] w-20 rounded-full bg-gradient-to-r from-white to-peGold2"></div>
+
+          <h2 class="mt-6 text-3xl font-black leading-tight sm:text-5xl">
             Start your PESC 2026 enquiry today.
           </h2>
 
-          <p class="mt-5 text-white/70 leading-8">
-            Contact the team for student interest, school participation, demo test details, and exam information.
+          <p class="mx-auto mt-5 max-w-2xl leading-8 text-white/70">
+            Choose registration, call, WhatsApp, email, or enquiry form. Everything is button-based and clean.
           </p>
 
-          <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="registration.html" class="w-full sm:w-auto px-8 py-4 rounded-full bg-peGold text-white font-black hover:bg-peGold2 transition shadow-gold">
-              Register Interest
+          <div class="mt-8 grid grid-cols-2 gap-4 sm:flex sm:flex-wrap sm:items-center sm:justify-center">
+            <a href="registration.html" class="inline-flex items-center justify-center gap-2 rounded-full bg-peGold px-6 py-4 font-black text-white shadow-gold transition hover:bg-peGold2">
+              <i data-lucide="edit-3" class="h-5 w-5"></i>
+              Register
             </a>
 
-            <a href="tel:+919441700214" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white/10 border border-white/20 text-white font-black hover:bg-white hover:text-peGreen transition">
-              Call Now
+            <a href="tel:+919441700214" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/10 px-6 py-4 font-black text-white transition hover:bg-white hover:text-peGreen">
+              <i data-lucide="phone-call" class="h-5 w-5"></i>
+              Call
+            </a>
+
+            <a href="mailto:info@primeexplorium.org" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/10 px-6 py-4 font-black text-white transition hover:bg-white hover:text-peGreen">
+              <i data-lucide="mail" class="h-5 w-5"></i>
+              Email
+            </a>
+
+            <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026." target="_blank" class="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-4 font-black text-white shadow-card transition hover:-translate-y-1">
+              <i data-lucide="message-circle" class="h-5 w-5"></i>
+              WhatsApp
             </a>
           </div>
         </div>
@@ -802,97 +713,135 @@
 
   </main>
 
-  <!-- Footer -->
-  <footer class="bg-peNavy text-white pt-14 pb-8">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="grid lg:grid-cols-4 gap-10">
+  <!-- Professional White Footer -->
+  <footer class="border-t border-peLine bg-white pt-14 pb-8 text-peNavy">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6">
+
+      <div class="grid gap-10 lg:grid-cols-4">
 
         <div class="lg:col-span-2">
           <div class="flex items-center gap-3">
-            <div class="h-14 w-16 rounded-2xl bg-white border border-white/10 flex items-center justify-center overflow-hidden">
-              <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-14 h-auto logo-img">
-            </div>
+            <span class="flex h-14 w-16 items-center justify-center overflow-hidden rounded-2xl border border-peLine bg-white shadow-gold">
+              <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-14 object-contain" />
+            </span>
 
             <div>
-              <h2 class="text-2xl font-black">PRIME EXPLORIUM</h2>
-              <p class="text-peGold2 text-xs font-black tracking-[0.18em] mt-1">
-                SCHOLASTIC CHALLENGE
-              </p>
+              <h2 class="text-2xl font-black text-peGreen">PRIME EXPLORIUM</h2>
+              <p class="mt-1 text-xs font-black tracking-[0.18em] text-peGold">SCHOLASTIC CHALLENGE</p>
             </div>
           </div>
 
-          <p class="mt-5 text-white/65 leading-8 max-w-xl">
-            PESC is a professional academic assessment initiative for Classes 1 to 10,
-            focused on conceptual understanding, application skills, analytical thinking,
-            and academic benchmarking.
+          <p class="mt-5 max-w-xl leading-8 text-slate-600">
+            PESC is a professional academic assessment initiative for Classes 1 to 10, focused on conceptual understanding, application skills, analytical thinking and academic benchmarking.
           </p>
-        </div>
 
-        <div>
-          <h3 class="font-black text-peGold2 text-lg">Quick Links</h3>
-          <div class="mt-5 grid gap-3 text-white/70 font-semibold">
-            <a href="about.html" class="hover:text-peGold2 transition">About PESC</a>
-            <a href="exam-details.html" class="hover:text-peGold2 transition">Exam Details</a>
-            <a href="syllabus.html" class="hover:text-peGold2 transition">Syllabus</a>
-            <a href="registration.html" class="hover:text-peGold2 transition">Registration</a>
-            <a href="contact.html" class="hover:text-peGold2 transition">Contact Us</a>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a href="#" target="_blank" aria-label="Twitter" class="flex h-11 w-11 items-center justify-center rounded-full border border-peLine bg-peSoft text-peGreen transition hover:-translate-y-1 hover:border-peGold hover:bg-white hover:text-peGold hover:shadow-md">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2H21.5l-7.11 8.13L22.75 22h-6.55l-5.13-6.7L5.2 22H1.94l7.6-8.69L1.5 2h6.72l4.64 6.14L18.244 2Zm-1.14 17.9h1.8L7.24 3.99H5.3L17.104 19.9Z"/>
+              </svg>
+            </a>
+
+            <a href="#" target="_blank" aria-label="Instagram" class="flex h-11 w-11 items-center justify-center rounded-full border border-peLine bg-peSoft text-peGreen transition hover:-translate-y-1 hover:border-peGold hover:bg-white hover:text-peGold hover:shadow-md">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </a>
+
+            <a href="#" target="_blank" aria-label="YouTube" class="flex h-11 w-11 items-center justify-center rounded-full border border-peLine bg-peSoft text-peGreen transition hover:-translate-y-1 hover:border-peGold hover:bg-white hover:text-peGold hover:shadow-md">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.2a3 3 0 0 0-2.12-2.12C19.5 3.58 12 3.58 12 3.58s-7.5 0-9.38.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.12 2.12c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3 3 0 0 0 2.12-2.12A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8ZM9.6 15.57V8.43L15.85 12 9.6 15.57Z"/>
+              </svg>
+            </a>
+
+            <a href="#" target="_blank" aria-label="Facebook" class="flex h-11 w-11 items-center justify-center rounded-full border border-peLine bg-peSoft text-peGreen transition hover:-translate-y-1 hover:border-peGold hover:bg-white hover:text-peGold hover:shadow-md">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12.06C22 6.48 17.52 2 11.94 2S2 6.48 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.45h-1.25c-1.24 0-1.63.77-1.63 1.56v1.9h2.77l-.44 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94Z"/>
+              </svg>
+            </a>
           </div>
         </div>
 
         <div>
-          <h3 class="font-black text-peGold2 text-lg">Contact</h3>
-          <div class="mt-5 grid gap-3 text-white/70 font-semibold">
-            <a href="tel:+919441700214" class="hover:text-peGold2 transition">+91 94417 00214</a>
-            <a href="mailto:info@primeexplorium.org" class="hover:text-peGold2 transition">info@primeexplorium.org</a>
-            <p>www.primeexplorium.org</p>
+          <h3 class="text-lg font-black text-peGreen">Quick Links</h3>
+          <div class="mt-5 grid gap-3 font-semibold text-slate-600">
+            <a href="about.html" class="transition hover:text-peGold">About PESC</a>
+            <a href="exam-details.html" class="transition hover:text-peGold">Exam Details</a>
+            <a href="syllabus.html" class="transition hover:text-peGold">Syllabus</a>
+            <a href="registration.html" class="transition hover:text-peGold">Registration</a>
+            <a href="contact.html" class="transition hover:text-peGold">Contact Us</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-black text-peGreen">Contact Actions</h3>
+          <div class="mt-5 grid gap-3">
+            <a href="tel:+919441700214" class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-5 py-3 text-sm font-black text-peGreen transition hover:-translate-y-1 hover:border-peGold hover:bg-white hover:text-peGold hover:shadow-md">
+              <i data-lucide="phone-call" class="h-4 w-4"></i>
+              Call Now
+            </a>
+
+            <a href="mailto:info@primeexplorium.org" class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-5 py-3 text-sm font-black text-peGreen transition hover:-translate-y-1 hover:border-peGold hover:bg-white hover:text-peGold hover:shadow-md">
+              <i data-lucide="mail" class="h-4 w-4"></i>
+              Email Us
+            </a>
+
+            <a href="https://www.primeexplorium.org" target="_blank" class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peGreen px-5 py-3 text-sm font-black text-white transition hover:-translate-y-1 hover:bg-peGold hover:shadow-md">
+              <i data-lucide="globe" class="h-4 w-4"></i>
+              Visit Website
+            </a>
           </div>
         </div>
 
       </div>
 
-      <div class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between text-sm text-white/55">
+      <div class="mt-10 flex flex-col gap-3 border-t border-peLine pt-6 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
         <p>© 2026 Prime Explorium. All rights reserved.</p>
-        <p>Explore • Excel • Achieve</p>
+        <p class="font-bold text-peGold">Explore • Excel • Achieve</p>
       </div>
+
     </div>
   </footer>
 
   <!-- Floating WhatsApp -->
   <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026."
      target="_blank"
-     class="fixed right-5 bottom-24 lg:bottom-6 z-50 h-14 w-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-card hover:scale-105 transition">
-    <i data-lucide="message-circle" class="w-7 h-7"></i>
+     aria-label="WhatsApp enquiry"
+     class="fixed bottom-24 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-card transition hover:scale-105 lg:bottom-6">
+    <i data-lucide="message-circle" class="h-7 w-7"></i>
   </a>
 
   <!-- Mobile Bottom Navigation -->
-  <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-50 mobile-safe-bottom">
-    <div class="mx-3 mb-3 bg-white border border-peLine shadow-soft rounded-[2rem] px-2 py-2">
+  <nav class="fixed bottom-0 left-0 right-0 z-50 lg:hidden">
+    <div class="mx-3 mb-3 rounded-[2rem] border border-peLine bg-white px-2 py-2 shadow-soft">
       <div class="grid grid-cols-5 gap-1 text-[10px] font-black text-slate-500">
 
-        <a href="index.html" class="flex flex-col items-center justify-center gap-1 py-2 rounded-2xl hover:bg-peSoft hover:text-peGreen transition">
-          <i data-lucide="home" class="w-5 h-5"></i>
+        <a href="index.html" class="flex flex-col items-center justify-center gap-1 rounded-2xl py-2 transition hover:bg-peSoft hover:text-peGreen">
+          <i data-lucide="home" class="h-5 w-5"></i>
           Home
         </a>
 
-        <a href="exam-details.html" class="flex flex-col items-center justify-center gap-1 py-2 rounded-2xl hover:bg-peSoft hover:text-peGreen transition">
-          <i data-lucide="clipboard-list" class="w-5 h-5"></i>
+        <a href="exam-details.html" class="flex flex-col items-center justify-center gap-1 rounded-2xl py-2 transition hover:bg-peSoft hover:text-peGreen">
+          <i data-lucide="clipboard-list" class="h-5 w-5"></i>
           Exam
         </a>
 
-        <a href="registration.html" class="relative flex flex-col items-center justify-center gap-1 py-2 rounded-2xl text-peGreen">
-          <span class="absolute -top-7 h-14 w-14 rounded-full bg-peGold text-white flex items-center justify-center shadow-gold border-4 border-white">
-            <i data-lucide="edit-3" class="w-6 h-6"></i>
+        <a href="registration.html" class="relative flex flex-col items-center justify-center gap-1 rounded-2xl py-2 text-peGreen">
+          <span class="absolute -top-7 flex h-14 w-14 items-center justify-center rounded-full border-4 border-white bg-peGold text-white shadow-gold">
+            <i data-lucide="edit-3" class="h-6 w-6"></i>
           </span>
           <span class="pt-7">Register</span>
         </a>
 
-        <a href="demo-test.html" class="flex flex-col items-center justify-center gap-1 py-2 rounded-2xl hover:bg-peSoft hover:text-peGreen transition">
-          <i data-lucide="file-question" class="w-5 h-5"></i>
+        <a href="demo-test.html" class="flex flex-col items-center justify-center gap-1 rounded-2xl py-2 transition hover:bg-peSoft hover:text-peGreen">
+          <i data-lucide="file-question" class="h-5 w-5"></i>
           Demo
         </a>
 
-        <a href="contact.html" class="flex flex-col items-center justify-center gap-1 py-2 rounded-2xl bg-peGreen text-white">
-          <i data-lucide="phone-call" class="w-5 h-5"></i>
+        <a href="contact.html" class="flex flex-col items-center justify-center gap-1 rounded-2xl bg-peGreen py-2 text-white">
+          <i data-lucide="phone-call" class="h-5 w-5"></i>
           Contact
         </a>
 
@@ -901,58 +850,45 @@
   </nav>
 
   <script>
-    lucide.createIcons();
-
-    window.addEventListener("load", () => {
-      const loader = document.getElementById("loader");
-
-      setTimeout(() => {
-        loader.style.opacity = "0";
-        loader.style.pointerEvents = "none";
-        loader.style.transition = "0.65s ease";
-        document.body.classList.remove("loading-active");
-      }, 1250);
-
-      setTimeout(() => {
-        loader.style.display = "none";
-      }, 2000);
-    });
+    if (window.lucide) {
+      lucide.createIcons();
+    }
 
     const openMenu = document.getElementById("openMenu");
     const closeMenu = document.getElementById("closeMenu");
     const mobileMenu = document.getElementById("mobileMenu");
     const menuOverlay = document.getElementById("menuOverlay");
 
-    openMenu.addEventListener("click", () => {
-      mobileMenu.classList.remove("hidden");
-      document.body.style.overflow = "hidden";
-    });
-
     function closeMobileMenu() {
+      if (!mobileMenu) return;
       mobileMenu.classList.add("hidden");
-      document.body.style.overflow = "";
+      document.body.classList.remove("overflow-hidden");
     }
 
-    closeMenu.addEventListener("click", closeMobileMenu);
-    menuOverlay.addEventListener("click", closeMobileMenu);
-
-    const fadeItems = document.querySelectorAll(".fade-up");
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("show");
-        }
-      });
-    }, {
-      threshold: 0.12
+    openMenu?.addEventListener("click", () => {
+      mobileMenu?.classList.remove("hidden");
+      document.body.classList.add("overflow-hidden");
     });
 
-    fadeItems.forEach((item) => observer.observe(item));
+    closeMenu?.addEventListener("click", closeMobileMenu);
+    menuOverlay?.addEventListener("click", closeMobileMenu);
+
+    const revealItems = document.querySelectorAll(".reveal");
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.remove("opacity-0", "translate-y-7");
+          entry.target.classList.add("opacity-100", "translate-y-0");
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealItems.forEach((item) => revealObserver.observe(item));
 
     const whatsappNumber = "919441700214";
 
-    document.getElementById("contactEnquiryForm").addEventListener("submit", function(event) {
+    document.getElementById("contactEnquiryForm")?.addEventListener("submit", function(event) {
       event.preventDefault();
 
       const form = event.target;

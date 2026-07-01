@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Syllabus | PESC 2026</title>
-
-  <meta name="description" content="PESC 2026 Syllabus - English, Mathematics, Science and Social Studies syllabus overview for Classes 1 to 10." />
-  <meta name="keywords" content="PESC Syllabus, Prime Explorium Syllabus, English Mathematics Science Social Studies, Classes 1 to 10" />
+  <title>Class-wise Syllabus | PESC 2026</title>
+  <meta name="description"
+    content="PESC 2026 Andhra Pradesh state-level class-wise syllabus for Classes 1 to 10: English, Mathematics, Science and Social Studies." />
+  <meta name="keywords"
+    content="PESC syllabus, AP state syllabus, AP SCERT syllabus, class wise syllabus, English, Mathematics, Science, Social Studies" />
+  <link rel="icon" type="image/png" href="prime_explorium_logo_enhanced_transparent.png" />
 
   <script src="https://cdn.tailwindcss.com"></script>
-   <link rel="icon" type="image/png" href="prime_explorium_logo_enhanced_transparent.png" />
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
-
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap"
+    rel="stylesheet">
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <script>
@@ -43,859 +43,1967 @@
           }
         }
       }
-    }
-  </script>
-
-  <style>
-    * {
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    body {
-      font-family: "Manrope", sans-serif;
-      background: #ffffff;
-      color: #102A43;
-      overflow-x: hidden;
-    }
-
-    body.loading-active {
-      overflow: hidden;
-    }
-
-    .logo-img {
-      object-fit: contain;
-    }
-
-    .logo-fallback {
-      background: linear-gradient(135deg, #0B3D2E 0%, #145A43 48%, #B8892D 100%);
-    }
-
-    .section-title-line {
-      width: 72px;
-      height: 3px;
-      background: linear-gradient(90deg, #0B3D2E, #B8892D);
-      border-radius: 999px;
-    }
-
-    .fade-up {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.8s ease, transform 0.8s ease;
-    }
-
-    .fade-up.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .soft-hover {
-      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-    }
-
-    .soft-hover:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 18px 45px rgba(11, 61, 46, 0.12);
-      border-color: rgba(184, 137, 45, 0.45);
-    }
-
-    .nav-link {
-      position: relative;
-    }
-
-    .nav-link::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: -6px;
-      width: 0;
-      height: 2px;
-      background: #B8892D;
-      transition: width 0.25s ease;
-    }
-
-    .nav-link:hover::after {
-      width: 100%;
-    }
-
-    .page-hero-bg {
-      background:
-        radial-gradient(circle at top left, rgba(184, 137, 45, 0.10), transparent 28%),
-        radial-gradient(circle at bottom right, rgba(11, 61, 46, 0.08), transparent 30%),
-        linear-gradient(180deg, #ffffff 0%, #FAF7EF 100%);
-    }
-
-    .hero-bg-pattern {
-      background-image:
-        linear-gradient(90deg, rgba(11, 61, 46, 0.035) 1px, transparent 1px),
-        linear-gradient(rgba(11, 61, 46, 0.035) 1px, transparent 1px);
-      background-size: 34px 34px;
-    }
-
-    .mobile-safe-bottom {
-      padding-bottom: env(safe-area-inset-bottom);
-    }
-
-    .loader-screen {
-      background:
-        radial-gradient(circle at 30% 20%, rgba(217, 170, 69, 0.18), transparent 32%),
-        radial-gradient(circle at 70% 80%, rgba(11, 61, 46, 0.15), transparent 35%),
-        linear-gradient(180deg, #ffffff 0%, #FAF7EF 100%);
-    }
-
-    .loader-logo-wrap {
-      animation: loaderLogoReveal 1.35s ease forwards;
-    }
-
-    .loader-logo-glow {
-      animation: loaderGlow 1.8s ease-in-out infinite;
-    }
-
-    .loader-shine {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(120deg, transparent 0%, transparent 35%, rgba(255,255,255,.75) 50%, transparent 65%, transparent 100%);
-      transform: translateX(-140%);
-      animation: loaderShine 1.6s ease-in-out infinite;
-    }
-
-    .loader-line-fill {
-      animation: loaderLine 1.3s ease forwards;
-    }
-
-    @keyframes loaderLogoReveal {
-      0% {
-        opacity: 0;
-        transform: scale(0.72) translateY(18px);
-        filter: blur(8px);
-      }
-
-      55% {
-        opacity: 1;
-        transform: scale(1.04) translateY(0);
-        filter: blur(0);
-      }
-
-      100% {
-        opacity: 1;
-        transform: scale(1) translateY(0);
-        filter: blur(0);
-      }
-    }
-
-    @keyframes loaderGlow {
-      0%, 100% {
-        box-shadow: 0 18px 45px rgba(184, 137, 45, 0.18);
-      }
-
-      50% {
-        box-shadow: 0 25px 70px rgba(11, 61, 46, 0.20);
-      }
-    }
-
-    @keyframes loaderShine {
-      0% {
-        transform: translateX(-140%);
-      }
-
-      70%, 100% {
-        transform: translateX(140%);
-      }
-    }
-
-    @keyframes loaderLine {
-      from {
-        width: 0%;
-      }
-
-      to {
-        width: 100%;
-      }
-    }
-
-    @media (max-width: 1023px) {
-      body {
-        padding-bottom: 82px;
-      }
-    }
-  </style>
+    };
+</script>
 </head>
 
-<body class="loading-active">
+<body id="top" class="bg-white font-manrope text-peNavy antialiased overflow-x-hidden pb-24 lg:pb-0">
 
-  <!-- Premium Logo Opening Loader -->
-  <div id="loader" class="loader-screen fixed inset-0 z-[9999] flex items-center justify-center">
-    <div class="text-center px-6">
-      <div class="loader-logo-wrap">
-        <div class="loader-logo-glow relative mx-auto h-32 w-44 sm:h-40 sm:w-56 rounded-[2rem] bg-white border border-peLine shadow-gold flex items-center justify-center overflow-hidden">
-          <div class="loader-shine"></div>
-
-          <img
-            src="prime_explorium_logo_enhanced_transparent.png"
-            alt="Prime Explorium Logo"
-            class="relative z-10 w-32 sm:w-44 h-auto logo-img"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-
-          <div class="hidden relative z-10 h-20 w-20 rounded-3xl logo-fallback items-center justify-center">
-            <span class="text-white text-2xl font-black">PE</span>
-          </div>
-        </div>
-
-        <h1 class="mt-6 text-peGreen text-xl sm:text-2xl font-black tracking-wide">
-          PRIME EXPLORIUM
-        </h1>
-
-        <p class="mt-2 text-peGold text-xs font-black tracking-[0.35em]">
-          SYLLABUS
-        </p>
-
-        <div class="mt-6 mx-auto w-56 h-1.5 rounded-full bg-peLine overflow-hidden">
-          <div class="loader-line-fill h-full bg-gradient-to-r from-peGreen via-peGold to-peGreen rounded-full"></div>
+  <!-- 2 Second Tailwind Loader -->
+  <div id="loader"
+    class="fixed inset-0 z-[9999] flex items-center justify-center bg-[radial-gradient(circle_at_30%_20%,rgba(217,170,69,0.18),transparent_32%),radial-gradient(circle_at_70%_80%,rgba(11,61,46,0.15),transparent_35%),linear-gradient(180deg,#ffffff_0%,#FAF7EF_100%)] transition-opacity duration-700">
+    <div class="px-6 text-center">
+      <div
+        class="mx-auto flex h-32 w-44 animate-pulse items-center justify-center overflow-hidden rounded-[2rem] border border-peLine bg-white shadow-gold sm:h-40 sm:w-56">
+        <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo"
+          class="w-32 object-contain sm:w-44" />
+      </div>
+      <h1 class="mt-6 text-xl font-black tracking-wide text-peGreen sm:text-2xl">PRIME EXPLORIUM</h1>
+      <p class="mt-2 text-xs font-black tracking-[0.35em] text-peGold">SYLLABUS</p>
+      <div class="mx-auto mt-6 h-1.5 w-56 overflow-hidden rounded-full bg-peLine">
+        <div id="loaderBar"
+          class="h-full w-0 rounded-full bg-gradient-to-r from-peGreen via-peGold to-peGreen transition-all duration-[1800ms]">
         </div>
       </div>
     </div>
   </div>
 
   <!-- Top Bar -->
-  <div class="hidden lg:block bg-peGreen text-white text-sm">
-    <div class="max-w-7xl mx-auto px-6 py-2 flex items-center justify-between">
+  <div class="hidden bg-peGreen text-sm text-white lg:block">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-2">
       <p class="font-semibold">Prime Explorium Scholastic Challenge 2026</p>
-
       <div class="flex items-center gap-6 text-white/85">
-        <a href="tel:+919441700214" class="flex items-center gap-2 hover:text-peGold2 transition">
-          <i data-lucide="phone" class="w-4 h-4"></i>
-          +91 94417 00214
-        </a>
-
-        <a href="mailto:info@primeexplorium.org" class="flex items-center gap-2 hover:text-peGold2 transition">
-          <i data-lucide="mail" class="w-4 h-4"></i>
-          info@primeexplorium.org
-        </a>
+        <a href="tel:+919441700214" class="flex items-center gap-2 transition hover:text-peGold2"><i data-lucide="phone"
+            class="h-4 w-4"></i>+91 94417 00214</a>
+        <a href="mailto:info@primeexplorium.org" class="flex items-center gap-2 transition hover:text-peGold2"><i
+            data-lucide="mail" class="h-4 w-4"></i>info@primeexplorium.org</a>
       </div>
     </div>
   </div>
 
   <!-- Desktop Header -->
-  <header class="hidden lg:block sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-peLine">
-    <div class="max-w-7xl mx-auto px-6">
-      <nav class="h-20 flex items-center justify-between">
-
+  <header class="sticky top-0 z-50 hidden border-b border-peLine bg-white/95 backdrop-blur-xl lg:block">
+    <div class="mx-auto max-w-7xl px-6">
+      <nav class="flex h-20 items-center justify-between">
         <a href="index.html" class="flex items-center gap-3">
-          <div class="h-14 w-16 rounded-2xl bg-white border border-peLine flex items-center justify-center shadow-gold overflow-hidden">
-            <img
-              src="prime_explorium_logo_enhanced_transparent.png"
-              alt="Prime Explorium Logo"
-              class="w-14 h-auto logo-img"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-            />
-            <div class="hidden h-11 w-11 rounded-2xl logo-fallback items-center justify-center">
-              <span class="text-white font-black">PE</span>
-            </div>
+          <div
+            class="flex h-14 w-16 items-center justify-center overflow-hidden rounded-2xl border border-peLine bg-white shadow-gold">
+            <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-14 object-contain" />
           </div>
-
           <div>
-            <h1 class="text-peGreen font-black leading-none text-lg">PRIME EXPLORIUM</h1>
-            <p class="text-[11px] text-peGold font-black tracking-[0.18em] mt-1">
-              SCHOLASTIC CHALLENGE
-            </p>
+            <h1 class="text-lg font-black leading-none text-peGreen">PRIME EXPLORIUM</h1>
+            <p class="mt-1 text-[11px] font-black tracking-[0.18em] text-peGold">SCHOLASTIC CHALLENGE</p>
           </div>
         </a>
-
         <div class="flex items-center gap-5 text-sm font-bold text-peNavy">
-          <a href="index.html" class="nav-link hover:text-peGold transition">Home</a>
-          <a href="about.html" class="nav-link hover:text-peGold transition">About</a>
-          <a href="exam-details.html" class="nav-link hover:text-peGold transition">Exam Details</a>
+          <a href="index.html" class="transition hover:text-peGold">Home</a>
+          <a href="about.html" class="transition hover:text-peGold">About</a>
+          <a href="exam-details.html" class="transition hover:text-peGold">Exam Details</a>
           <a href="syllabus.html" class="text-peGold">Syllabus</a>
-          <a href="registration.html" class="nav-link hover:text-peGold transition">Registration</a>
-          <a href="demo-test.html" class="nav-link hover:text-peGold transition">Demo Test</a>
-          <a href="results.html" class="nav-link hover:text-peGold transition">Results</a>
-          <a href="awards.html" class="nav-link hover:text-peGold transition">Awards</a>
-          <a href="faqs.html" class="nav-link hover:text-peGold transition">FAQs</a>
-          <a href="contact.html" class="nav-link hover:text-peGold transition">Contact</a>
+          <a href="registration.html" class="transition hover:text-peGold">Registration</a>
+          <a href="demo-test.html" class="transition hover:text-peGold">Demo Test</a>
+          <a href="results.html" class="transition hover:text-peGold">Results</a>
+          <a href="awards.html" class="transition hover:text-peGold">Awards</a>
+          <a href="faqs.html" class="transition hover:text-peGold">FAQs</a>
+          <a href="contact.html" class="transition hover:text-peGold">Contact</a>
         </div>
-
-        <a href="registration.html" class="px-6 py-3 rounded-full bg-peGreen text-white font-black hover:bg-peGold transition shadow-card">
-          Register Interest
-        </a>
+        <a href="registration.html"
+          class="rounded-full bg-peGreen px-6 py-3 font-black text-white shadow-card transition hover:bg-peGold">Register
+          Interest</a>
       </nav>
     </div>
   </header>
 
   <!-- Mobile Header -->
-  <header class="lg:hidden fixed top-0 left-0 right-0 z-50 px-4 pt-3">
-    <nav class="bg-white/95 backdrop-blur-xl border border-peLine rounded-3xl shadow-soft px-4 py-3 flex items-center justify-between">
+  <header class="fixed left-0 right-0 top-0 z-50 px-4 pt-3 lg:hidden">
+    <nav
+      class="flex items-center justify-between rounded-3xl border border-peLine bg-white/95 px-4 py-3 shadow-soft backdrop-blur-xl">
       <a href="index.html" class="flex items-center gap-3">
-        <div class="h-11 w-14 rounded-2xl bg-white border border-peLine flex items-center justify-center overflow-hidden">
-          <img
-            src="prime_explorium_logo_enhanced_transparent.png"
-            alt="Prime Explorium Logo"
-            class="w-12 h-auto logo-img"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-          <div class="hidden h-10 w-10 rounded-2xl logo-fallback items-center justify-center">
-            <span class="text-white font-black text-sm">PE</span>
-          </div>
+        <div class="flex h-11 w-14 items-center justify-center overflow-hidden rounded-2xl border border-peLine bg-white">
+          <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-12 object-contain" />
         </div>
-
         <div>
-          <h1 class="text-peGreen font-black text-sm leading-none">PRIME EXPLORIUM</h1>
-          <p class="text-[10px] text-peGold font-black tracking-[0.15em] mt-1">PESC 2026</p>
+          <h1 class="text-sm font-black leading-none text-peGreen">PRIME EXPLORIUM</h1>
+          <p class="mt-1 text-[10px] font-black tracking-[0.15em] text-peGold">PESC 2026</p>
         </div>
       </a>
-
-      <button id="openMenu" class="h-11 w-11 rounded-2xl bg-peSoft text-peGreen flex items-center justify-center">
-        <i data-lucide="menu" class="w-6 h-6"></i>
-      </button>
+      <button id="openMenu" class="flex h-11 w-11 items-center justify-center rounded-2xl bg-peSoft text-peGreen"><i
+          data-lucide="menu" class="h-6 w-6"></i></button>
     </nav>
   </header>
 
   <!-- Mobile Menu Drawer -->
   <div id="mobileMenu" class="fixed inset-0 z-[100] hidden">
-    <div id="menuOverlay" class="absolute inset-0 bg-peNavy/45"></div>
-
-    <div class="absolute right-0 top-0 bottom-0 w-[82%] max-w-sm bg-white shadow-soft p-5">
+    <button id="menuOverlay" class="absolute inset-0 bg-peNavy/45" aria-label="Close menu"></button>
+    <div class="absolute bottom-0 right-0 top-0 w-[82%] max-w-sm bg-white p-5 shadow-soft">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-3">
-          <div class="h-11 w-14 rounded-2xl bg-white border border-peLine flex items-center justify-center overflow-hidden">
-            <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-12 h-auto logo-img">
-          </div>
+          <div class="flex h-11 w-14 items-center justify-center overflow-hidden rounded-2xl border border-peLine bg-white"><img
+              src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-12 object-contain"></div>
           <div>
-            <h2 class="font-black text-peGreen leading-none">PESC 2026</h2>
-            <p class="text-xs text-peGold font-bold mt-1">Prime Explorium</p>
+            <h2 class="font-black leading-none text-peGreen">PESC 2026</h2>
+            <p class="mt-1 text-xs font-bold text-peGold">Prime Explorium</p>
           </div>
+          </div>
+        <button id="closeMenu" class="flex h-10 w-10 items-center justify-center rounded-xl bg-peSoft text-peGreen"><i
+            data-lucide="x" class="h-5 w-5"></i></button>
         </div>
-
-        <button id="closeMenu" class="h-10 w-10 rounded-xl bg-peSoft text-peGreen flex items-center justify-center">
-          <i data-lucide="x" class="w-5 h-5"></i>
-        </button>
-      </div>
-
-      <div class="mt-8 grid gap-3 text-peNavy font-bold">
-        <a href="index.html" class="p-4 rounded-2xl bg-peSoft">Home</a>
-        <a href="about.html" class="p-4 rounded-2xl bg-peSoft">About PESC</a>
-        <a href="exam-details.html" class="p-4 rounded-2xl bg-peSoft">Exam Details</a>
-        <a href="syllabus.html" class="p-4 rounded-2xl bg-peSoft text-peGold">Syllabus</a>
-        <a href="registration.html" class="p-4 rounded-2xl bg-peSoft">Registration</a>
-        <a href="demo-test.html" class="p-4 rounded-2xl bg-peSoft">Demo Test</a>
-        <a href="results.html" class="p-4 rounded-2xl bg-peSoft">Results</a>
-        <a href="awards.html" class="p-4 rounded-2xl bg-peSoft">Awards & Recognition</a>
-        <a href="faqs.html" class="p-4 rounded-2xl bg-peSoft">FAQs</a>
-        <a href="contact.html" class="p-4 rounded-2xl bg-peSoft">Contact Us</a>
-      </div>
-    </div>
-  </div>
+        <div class="mt-8 grid gap-3 font-bold text-peNavy">
+          <a href="index.html" class="rounded-2xl bg-peSoft p-4">Home</a>
+          <a href="about.html" class="rounded-2xl bg-peSoft p-4">About PESC</a>
+          <a href="exam-details.html" class="rounded-2xl bg-peSoft p-4">Exam Details</a>
+          <a href="syllabus.html" class="rounded-2xl bg-peSoft p-4 text-peGold">Syllabus</a>
+          <a href="registration.html" class="rounded-2xl bg-peSoft p-4">Registration</a>
+          <a href="demo-test.html" class="rounded-2xl bg-peSoft p-4">Demo Test</a>
+          <a href="results.html" class="rounded-2xl bg-peSoft p-4">Results</a>
+          <a href="awards.html" class="rounded-2xl bg-peSoft p-4">Awards & Recognition</a>
+          <a href="faqs.html" class="rounded-2xl bg-peSoft p-4">FAQs</a>
+          <a href="contact.html" class="rounded-2xl bg-peSoft p-4">Contact Us</a>
+        </div>
+        </div>
+        </div>
 
   <main>
-
-    <!-- Syllabus Hero -->
-    <section class="relative page-hero-bg pt-32 lg:pt-24 pb-16 lg:pb-20 overflow-hidden">
-      <div class="absolute inset-0 hero-bg-pattern opacity-50"></div>
-      <div class="absolute top-20 left-0 h-72 w-72 bg-peGold/10 rounded-full blur-3xl"></div>
-      <div class="absolute bottom-8 right-0 h-80 w-80 bg-peGreen/10 rounded-full blur-3xl"></div>
-
-      <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="grid lg:grid-cols-2 gap-12 items-center">
-
-          <div class="fade-up text-center lg:text-left">
-            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-peLine text-peGreen text-xs sm:text-sm font-black shadow-soft">
-              <i data-lucide="book-open" class="w-4 h-4 text-peGold"></i>
-              PESC Syllabus Overview
-            </div>
-
-            <h1 class="mt-7 text-4xl sm:text-6xl lg:text-7xl font-black text-peGreen leading-tight">
-              PESC
-              <span class="block text-peGold">Syllabus</span>
-            </h1>
-
-            <p class="mt-6 max-w-2xl mx-auto lg:mx-0 text-slate-600 text-base sm:text-lg leading-8">
-              PESC syllabus is aligned with school curriculum and focuses on understanding,
-              application, thinking skills, and academic performance across four major subjects.
-            </p>
-
-            <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-              <a href="registration.html" class="px-7 py-4 rounded-full bg-peGreen text-white font-black hover:bg-peGold transition shadow-card flex items-center justify-center gap-2">
-                Register Interest
-                <i data-lucide="arrow-right" class="w-5 h-5"></i>
-              </a>
-
-              <a href="exam-details.html" class="px-7 py-4 rounded-full bg-white border border-peLine text-peGreen font-black hover:border-peGold hover:text-peGold transition shadow-soft flex items-center justify-center gap-2">
-                View Exam Details
-                <i data-lucide="clipboard-list" class="w-5 h-5"></i>
-              </a>
+    <!-- Hero -->
+    <section
+      class="relative overflow-hidden bg-[radial-gradient(circle_at_top_left,rgba(184,137,45,0.10),transparent_28%),radial-gradient(circle_at_bottom_right,rgba(11,61,46,0.08),transparent_30%),linear-gradient(180deg,#ffffff_0%,#FAF7EF_100%)] pb-16 pt-32 lg:pb-20 lg:pt-24">
+      <div
+        class="absolute inset-0 bg-[linear-gradient(90deg,rgba(11,61,46,0.035)_1px,transparent_1px),linear-gradient(rgba(11,61,46,0.035)_1px,transparent_1px)] bg-[length:34px_34px] opacity-50">
+      </div>
+      <div class="absolute left-0 top-20 h-72 w-72 rounded-full bg-peGold/10 blur-3xl"></div>
+      <div class="absolute bottom-8 right-0 h-80 w-80 rounded-full bg-peGreen/10 blur-3xl"></div>
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="grid items-center gap-12 lg:grid-cols-2">
+          <div class="reveal text-center lg:text-left">
+            <div
+              class="inline-flex items-center gap-2 rounded-full border border-peLine bg-white px-4 py-2 text-xs font-black text-peGreen shadow-soft sm:text-sm">
+              <i data-lucide="book-open" class="h-4 w-4 text-peGold"></i>AP State-level Class-wise Syllabus</div>
+            <h1 class="mt-7 text-4xl font-black leading-tight text-peGreen sm:text-6xl lg:text-7xl">Class-wise <span
+                class="block text-peGold">Syllabus</span></h1>
+            <p class="mx-auto mt-6 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg lg:mx-0">Professional PESC
+              syllabus map for Classes 1 to 10, aligned with Andhra Pradesh state-level school curriculum and structured
+              across English, Mathematics, Science and Social Studies.</p>
+            <div class="mt-8 flex flex-col justify-center gap-4 sm:flex-row lg:justify-start">
+              <a href="#classSyllabus"
+                class="inline-flex items-center justify-center gap-2 rounded-full bg-peGreen px-7 py-4 font-black text-white shadow-card transition hover:bg-peGold">View
+                Class-wise Syllabus <i data-lucide="arrow-right" class="h-5 w-5"></i></a>
+              <a href="exam-details.html"
+                class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-white px-7 py-4 font-black text-peGreen shadow-soft transition hover:border-peGold hover:text-peGold">Exam
+                Details <i data-lucide="clipboard-list" class="h-5 w-5"></i></a>
             </div>
           </div>
-
-          <div class="fade-up">
-            <div class="bg-white border border-peLine rounded-[2rem] p-5 sm:p-7 shadow-soft">
+          <div class="reveal">
+            <div class="rounded-[2rem] border border-peLine bg-white p-5 shadow-soft sm:p-7">
               <div class="grid grid-cols-2 gap-4">
-
-                <div class="rounded-3xl bg-peSoft border border-peLine p-5 soft-hover">
-                  <i data-lucide="book-open-text" class="w-8 h-8 text-peGold"></i>
-                  <h3 class="mt-4 font-black text-peGreen text-lg">English</h3>
-                  <p class="mt-2 text-sm text-slate-500 leading-6">Reading, grammar, language skills.</p>
+                <div
+                  class="rounded-3xl border border-peLine bg-peSoft p-5 transition hover:-translate-y-1 hover:border-peGold hover:shadow-xl">
+                  <i data-lucide="book-open-text" class="h-8 w-8 text-peGold"></i>
+                  <h3 class="mt-4 text-lg font-black text-peGreen">English</h3>
+                  <p class="mt-2 text-sm leading-6 text-slate-500">Reading, grammar, vocabulary and writing.</p>
                 </div>
-
-                <div class="rounded-3xl bg-peSoft border border-peLine p-5 soft-hover">
-                  <i data-lucide="calculator" class="w-8 h-8 text-peGold"></i>
-                  <h3 class="mt-4 font-black text-peGreen text-lg">Mathematics</h3>
-                  <p class="mt-2 text-sm text-slate-500 leading-6">Numbers, logic, problem-solving.</p>
+                <div
+                  class="rounded-3xl border border-peLine bg-peSoft p-5 transition hover:-translate-y-1 hover:border-peGold hover:shadow-xl">
+                  <i data-lucide="calculator" class="h-8 w-8 text-peGold"></i>
+                  <h3 class="mt-4 text-lg font-black text-peGreen">Mathematics</h3>
+                  <p class="mt-2 text-sm leading-6 text-slate-500">Numbers, operations, geometry and reasoning.</p>
                 </div>
-
-                <div class="rounded-3xl bg-peSoft border border-peLine p-5 soft-hover">
-                  <i data-lucide="flask-conical" class="w-8 h-8 text-peGold"></i>
-                  <h3 class="mt-4 font-black text-peGreen text-lg">Science</h3>
-                  <p class="mt-2 text-sm text-slate-500 leading-6">Concepts, observation, application.</p>
+                <div
+                  class="rounded-3xl border border-peLine bg-peSoft p-5 transition hover:-translate-y-1 hover:border-peGold hover:shadow-xl">
+                  <i data-lucide="flask-conical" class="h-8 w-8 text-peGold"></i>
+                  <h3 class="mt-4 text-lg font-black text-peGreen">Science</h3>
+                  <p class="mt-2 text-sm leading-6 text-slate-500">Concepts, experiments and real-life science.</p>
                 </div>
-
-                <div class="rounded-3xl bg-peSoft border border-peLine p-5 soft-hover">
-                  <i data-lucide="globe-2" class="w-8 h-8 text-peGold"></i>
-                  <h3 class="mt-4 font-black text-peGreen text-lg">Social Studies</h3>
-                  <p class="mt-2 text-sm text-slate-500 leading-6">Society, history, geography.</p>
+                <div
+                  class="rounded-3xl border border-peLine bg-peSoft p-5 transition hover:-translate-y-1 hover:border-peGold hover:shadow-xl">
+                  <i data-lucide="globe-2" class="h-8 w-8 text-peGold"></i>
+                  <h3 class="mt-4 text-lg font-black text-peGreen">Social Studies</h3>
+                  <p class="mt-2 text-sm leading-6 text-slate-500">History, geography, civics and society.</p>
                 </div>
-
               </div>
-
-              <div class="mt-5 bg-peGreen rounded-3xl p-5 text-white">
-                <p class="text-peGold2 text-xs font-black tracking-[0.18em]">SYLLABUS BASIS</p>
-                <h3 class="mt-2 text-2xl font-black">Based on School Curriculum</h3>
+              <div class="mt-5 rounded-3xl bg-peGreen p-5 text-white">
+                <p class="text-xs font-black tracking-[0.18em] text-peGold2">SYLLABUS BASIS</p>
+                <h3 class="mt-2 text-2xl font-black">AP SCERT / State Board aligned</h3>
               </div>
             </div>
           </div>
+          </div>
+          </div>
+          </section>
 
-        </div>
-      </div>
-    </section>
-
-    <!-- Syllabus Note -->
-    <section class="py-16 lg:py-20 bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="fade-up bg-peSoft border border-peLine rounded-[2rem] p-6 sm:p-8 shadow-soft">
-          <div class="grid lg:grid-cols-4 gap-6 items-center">
+    <!-- Source Note -->
+    <section class="bg-white py-12 lg:py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="reveal rounded-[2rem] border border-peLine bg-peSoft p-6 shadow-soft sm:p-8">
+          <div class="grid items-center gap-6 lg:grid-cols-4">
             <div class="lg:col-span-1">
-              <div class="h-16 w-16 rounded-2xl bg-peGreen text-white flex items-center justify-center">
-                <i data-lucide="info" class="w-8 h-8"></i>
-              </div>
+              <div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-peGreen text-white"><i
+                  data-lucide="shield-check" class="h-8 w-8"></i></div>
             </div>
-
             <div class="lg:col-span-3">
-              <h2 class="text-2xl sm:text-3xl font-black text-peGreen">
-                Important Syllabus Note
-              </h2>
-
-              <p class="mt-3 text-slate-600 leading-8">
-                PESC syllabus follows the regular school curriculum for Classes 1 to 10.
-                The assessment is designed to check how clearly students understand concepts,
-                how they apply knowledge, and how they think through questions.
-              </p>
+              <p class="text-sm font-black uppercase tracking-[0.18em] text-peGold">Research-based syllabus note</p>
+              <h2 class="mt-3 text-2xl font-black text-peGreen sm:text-3xl">Built for PESC, aligned to AP State Board
+                learning flow.</h2>
+              <p class="mt-3 leading-8 text-slate-600">For Classes 1–5, Science and Social Studies are usually covered
+                through EVS/environmental studies. For PESC, they are separated into Science and Social Studies skill
+                strands so every class has all four assessment subjects.</p>
+              <div class="mt-5 grid gap-3 sm:grid-cols-3">
+                <a href="https://cse.ap.gov.in/textBooksDownloadingPageTEBilingual" target="_blank"
+                  class="rounded-2xl border border-peLine bg-white p-4 text-sm font-bold text-peGreen transition hover:border-peGold hover:text-peGold">Official
+                  AP CSE Textbooks</a>
+                <a href="https://www.apteachers.in/2021/01/apscert-new-text-books-2021-1-10th.html" target="_blank"
+                  class="rounded-2xl border border-peLine bg-white p-4 text-sm font-bold text-peGreen transition hover:border-peGold hover:text-peGold">AP
+                  SCERT Textbooks</a>
+                <a href="https://apboardsolutions.com/" target="_blank"
+                  class="rounded-2xl border border-peLine bg-white p-4 text-sm font-bold text-peGreen transition hover:border-peGold hover:text-peGold">AP
+                  Board Solutions</a>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+        </div>
+        </section>
 
-    <!-- Subject Syllabus -->
-    <section class="py-16 lg:py-24 bg-peSoft">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-
-        <div class="text-center max-w-3xl mx-auto fade-up">
-          <p class="text-peGold font-black tracking-[0.18em] text-sm">SUBJECT-WISE SYLLABUS</p>
-          <div class="section-title-line mt-3 mx-auto"></div>
-
-          <h2 class="mt-6 text-3xl sm:text-5xl font-black text-peGreen leading-tight">
-            Four major subjects covered in PESC.
+    <!-- Class Navigation -->
+    <section id="classSyllabus" class="bg-peSoft py-14 lg:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <p class="text-sm font-black uppercase tracking-[0.18em] text-peGold">Class-wise Syllabus</p>
+          <div class="mx-auto mt-3 h-[3px] w-20 rounded-full bg-gradient-to-r from-peGreen to-peGold"></div>
+          <h2 class="mt-6 text-3xl font-black leading-tight text-peGreen sm:text-5xl">Select class and view all 4 subjects.
           </h2>
-
-          <p class="mt-5 text-slate-600 leading-8">
-            Each subject is assessed with a balanced focus on basic knowledge,
-            concepts, application, thinking, and challenge questions.
-          </p>
+          <p class="mt-5 leading-8 text-slate-600">Every class section includes English, Mathematics, Science and Social
+            Studies syllabus focus points with icons and PESC-ready structure.</p>
         </div>
-
-        <div class="mt-12 grid lg:grid-cols-2 gap-6">
-
-          <!-- English -->
-          <div class="fade-up bg-white border border-peLine rounded-[2rem] p-6 sm:p-8 shadow-soft soft-hover">
-            <div class="flex items-start gap-4">
-              <div class="h-14 w-14 rounded-2xl bg-peGreen text-white flex items-center justify-center shrink-0">
-                <i data-lucide="book-open-text" class="w-7 h-7"></i>
-              </div>
-
-              <div>
-                <h3 class="text-2xl font-black text-peGreen">English</h3>
-                <p class="mt-2 text-slate-500 leading-7">
-                  Focuses on language understanding, reading skill, vocabulary, grammar,
-                  and basic communication clarity.
-                </p>
-              </div>
-            </div>
-
-            <div class="mt-6 grid sm:grid-cols-2 gap-3">
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Reading Comprehension</p>
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Grammar Basics</p>
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Vocabulary</p>
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Sentence Understanding</p>
-            </div>
-          </div>
-
-          <!-- Mathematics -->
-          <div class="fade-up bg-white border border-peLine rounded-[2rem] p-6 sm:p-8 shadow-soft soft-hover">
-            <div class="flex items-start gap-4">
-              <div class="h-14 w-14 rounded-2xl bg-peGold text-white flex items-center justify-center shrink-0">
-                <i data-lucide="calculator" class="w-7 h-7"></i>
-              </div>
-
-              <div>
-                <h3 class="text-2xl font-black text-peGreen">Mathematics</h3>
-                <p class="mt-2 text-slate-500 leading-7">
-                  Focuses on number sense, calculation, logical thinking, problem-solving,
-                  and mathematical application.
-                </p>
-              </div>
-            </div>
-
-            <div class="mt-6 grid sm:grid-cols-2 gap-3">
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Numbers & Operations</p>
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Logical Reasoning</p>
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Problem Solving</p>
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Application Questions</p>
-            </div>
-          </div>
-
-          <!-- Science -->
-          <div class="fade-up bg-white border border-peLine rounded-[2rem] p-6 sm:p-8 shadow-soft soft-hover">
-            <div class="flex items-start gap-4">
-              <div class="h-14 w-14 rounded-2xl bg-peGreen text-white flex items-center justify-center shrink-0">
-                <i data-lucide="flask-conical" class="w-7 h-7"></i>
-              </div>
-
-              <div>
-                <h3 class="text-2xl font-black text-peGreen">Science</h3>
-                <p class="mt-2 text-slate-500 leading-7">
-                  Focuses on concepts, observation, curiosity, real-life science,
-                  and application-based understanding.
-                </p>
-              </div>
-            </div>
-
-            <div class="mt-6 grid sm:grid-cols-2 gap-3">
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Basic Concepts</p>
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Observation Skills</p>
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Real-life Science</p>
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Concept Application</p>
-            </div>
-          </div>
-
-          <!-- Social Studies -->
-          <div class="fade-up bg-white border border-peLine rounded-[2rem] p-6 sm:p-8 shadow-soft soft-hover">
-            <div class="flex items-start gap-4">
-              <div class="h-14 w-14 rounded-2xl bg-peGold text-white flex items-center justify-center shrink-0">
-                <i data-lucide="globe-2" class="w-7 h-7"></i>
-              </div>
-
-              <div>
-                <h3 class="text-2xl font-black text-peGreen">Social Studies</h3>
-                <p class="mt-2 text-slate-500 leading-7">
-                  Focuses on society, history, geography, civics, general awareness,
-                  and real-world understanding.
-                </p>
-              </div>
-            </div>
-
-            <div class="mt-6 grid sm:grid-cols-2 gap-3">
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">History Basics</p>
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Geography Awareness</p>
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Civics & Society</p>
-              <p class="bg-peSoft border border-peLine rounded-2xl px-4 py-3 text-sm font-bold text-peNavy">Current Awareness</p>
-            </div>
-          </div>
-
+        <div id="classNav"
+          class="reveal sticky top-[92px] z-30 mt-10 flex max-h-[42vh] flex-wrap justify-center gap-2 overflow-y-auto rounded-[2rem] border border-peLine bg-white/90 p-3 shadow-soft backdrop-blur-xl lg:top-24 lg:max-h-none lg:overflow-visible">
+          <a href="#class-1"
+            class="rounded-full border border-peLine bg-white px-4 py-2 text-sm font-black text-peGreen shadow-sm transition hover:-translate-y-0.5 hover:border-peGold hover:text-peGold">Class
+            1</a><a href="#class-2"
+            class="rounded-full border border-peLine bg-white px-4 py-2 text-sm font-black text-peGreen shadow-sm transition hover:-translate-y-0.5 hover:border-peGold hover:text-peGold">Class
+            2</a><a href="#class-3"
+            class="rounded-full border border-peLine bg-white px-4 py-2 text-sm font-black text-peGreen shadow-sm transition hover:-translate-y-0.5 hover:border-peGold hover:text-peGold">Class
+            3</a><a href="#class-4"
+            class="rounded-full border border-peLine bg-white px-4 py-2 text-sm font-black text-peGreen shadow-sm transition hover:-translate-y-0.5 hover:border-peGold hover:text-peGold">Class
+            4</a><a href="#class-5"
+            class="rounded-full border border-peLine bg-white px-4 py-2 text-sm font-black text-peGreen shadow-sm transition hover:-translate-y-0.5 hover:border-peGold hover:text-peGold">Class
+            5</a><a href="#class-6"
+            class="rounded-full border border-peLine bg-white px-4 py-2 text-sm font-black text-peGreen shadow-sm transition hover:-translate-y-0.5 hover:border-peGold hover:text-peGold">Class
+            6</a><a href="#class-7"
+            class="rounded-full border border-peLine bg-white px-4 py-2 text-sm font-black text-peGreen shadow-sm transition hover:-translate-y-0.5 hover:border-peGold hover:text-peGold">Class
+            7</a><a href="#class-8"
+            class="rounded-full border border-peLine bg-white px-4 py-2 text-sm font-black text-peGreen shadow-sm transition hover:-translate-y-0.5 hover:border-peGold hover:text-peGold">Class
+            8</a><a href="#class-9"
+            class="rounded-full border border-peLine bg-white px-4 py-2 text-sm font-black text-peGreen shadow-sm transition hover:-translate-y-0.5 hover:border-peGold hover:text-peGold">Class
+            9</a><a href="#class-10"
+            class="rounded-full border border-peLine bg-white px-4 py-2 text-sm font-black text-peGreen shadow-sm transition hover:-translate-y-0.5 hover:border-peGold hover:text-peGold">Class
+            10</a>
         </div>
+        <div class="mt-10 grid gap-8">
+    <section id="class-1"
+      class="reveal scroll-mt-[260px] rounded-[2rem] lg:scroll-mt-28 border border-peLine bg-white p-5 shadow-soft transition duration-700 lg:p-7">
+      <div class="flex flex-col gap-5 border-b border-peLine pb-6 lg:flex-row lg:items-center lg:justify-between">
+        <div class="flex items-start gap-4">
+          <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-3xl bg-peGreen text-white shadow-card">
+            <i data-lucide="sprout" class="h-8 w-8"></i>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="text-2xl font-black text-peGreen sm:text-3xl">Class 1 Syllabus</h3>
+              <span class="rounded-full bg-peSoft px-3 py-1 text-xs font-black text-peGold">25 Questions</span>
+            </div>
+            <p class="mt-2 max-w-3xl text-sm leading-7 text-slate-600">Foundational Level syllabus coverage for English,
+              Mathematics, Science and Social Studies, structured for PESC concept, application, thinking and challenge
+              questions.</p>
+          </div>
+        </div>
+        <a href="#top"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-4 py-2 text-xs font-black text-peGreen transition hover:border-peGold hover:text-peGold">
+          Top <i data-lucide="arrow-up" class="h-4 w-4"></i>
+        </a>
       </div>
+      <div class="mt-6 grid gap-5 lg:grid-cols-2">
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen text-white shadow-md">
+              <i data-lucide="book-open-text" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">English</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Alphabet recognition, phonics and sound
+                practice</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Picture reading, simple words and sight words</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Listening and speaking through rhymes and
+                stories</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Simple sentence reading and vocabulary building</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Handwriting, tracing, copying and oral
+                expression</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGold text-white shadow-md">
+              <i data-lucide="calculator" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Mathematics</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Numbers 1–100, counting, comparison and ordering</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Basic addition and subtraction with objects</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Shapes, patterns, size, position and simple
+                grouping</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Time, money and measurement through daily-life
+                examples</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Mental maths using pictures and classroom
+                activities</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen2 text-white shadow-md">
+              <i data-lucide="leaf" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Science / EVS</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>My body, sense organs, food and cleanliness</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Plants, animals, birds and insects around us</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Water, air, weather and simple nature observation</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Healthy habits, safety and care for surroundings</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Living and non-living things through examples</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peNavy text-white shadow-md">
+              <i data-lucide="users-round" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Social Studies / EVS</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>My family, school, friends and neighbourhood</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Community helpers and basic civic habits</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Festivals, good manners and classroom discipline</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Safety at home, school and road</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Basic directions and places around us</span></li>
+          </ul>
+        </div>
+        </div>
+        </section>
+
+    <section id="class-2"
+      class="reveal scroll-mt-[260px] rounded-[2rem] lg:scroll-mt-28 border border-peLine bg-white p-5 shadow-soft transition duration-700 lg:p-7">
+      <div class="flex flex-col gap-5 border-b border-peLine pb-6 lg:flex-row lg:items-center lg:justify-between">
+        <div class="flex items-start gap-4">
+          <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-3xl bg-peGreen text-white shadow-card">
+            <i data-lucide="pencil-ruler" class="h-8 w-8"></i>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="text-2xl font-black text-peGreen sm:text-3xl">Class 2 Syllabus</h3>
+              <span class="rounded-full bg-peSoft px-3 py-1 text-xs font-black text-peGold">25 Questions</span>
+            </div>
+            <p class="mt-2 max-w-3xl text-sm leading-7 text-slate-600">Early Primary Level syllabus coverage for English,
+              Mathematics, Science and Social Studies, structured for PESC concept, application, thinking and challenge
+              questions.</p>
+          </div>
+        </div>
+        <a href="#top"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-4 py-2 text-xs font-black text-peGreen transition hover:border-peGold hover:text-peGold">
+          Top <i data-lucide="arrow-up" class="h-4 w-4"></i>
+        </a>
+      </div>
+      <div class="mt-6 grid gap-5 lg:grid-cols-2">
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen text-white shadow-md">
+              <i data-lucide="book-open-text" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">English</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Simple stories, poems and reading comprehension</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Nouns, pronouns, action words and describing
+                words</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Singular/plural, punctuation and sentence
+                formation</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Vocabulary, spelling and picture-based writing</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Listening, speaking and short paragraph practice</span>
+            </li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGold text-white shadow-md">
+              <i data-lucide="calculator" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Mathematics</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Numbers up to 999, place value and expanded form</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Addition, subtraction and multiplication
+                introduction</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Skip counting, patterns and basic division idea</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Measurement of length, weight, capacity, time and
+                money</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Shapes, data handling and daily-life word problems</span>
+            </li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen2 text-white shadow-md">
+              <i data-lucide="leaf" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Science / EVS</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Plants, animals, habitats and uses</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Food, water, air, shelter and clothing</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Human body, hygiene, health and safety</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Weather, seasons and natural surroundings</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Materials and simple observation-based learning</span>
+            </li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peNavy text-white shadow-md">
+              <i data-lucide="users-round" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Social Studies / EVS</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+            </div>
+            <ul class="mt-5 space-y-2">
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Family types, school, neighbourhood and public places</span>
+              </li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Transport, communication and community helpers</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Festivals, national symbols and social behaviour</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Local environment and keeping surroundings clean</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Basic map sense, directions and civic responsibility</span>
+              </li>
+            </ul>
+            </div>
+            </div>
+            </section>
+
+    <section id="class-3"
+      class="reveal scroll-mt-[260px] rounded-[2rem] lg:scroll-mt-28 border border-peLine bg-white p-5 shadow-soft transition duration-700 lg:p-7">
+      <div class="flex flex-col gap-5 border-b border-peLine pb-6 lg:flex-row lg:items-center lg:justify-between">
+        <div class="flex items-start gap-4">
+          <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-3xl bg-peGreen text-white shadow-card">
+            <i data-lucide="school" class="h-8 w-8"></i>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="text-2xl font-black text-peGreen sm:text-3xl">Class 3 Syllabus</h3>
+              <span class="rounded-full bg-peSoft px-3 py-1 text-xs font-black text-peGold">35 Questions</span>
+            </div>
+            <p class="mt-2 max-w-3xl text-sm leading-7 text-slate-600">Primary Concept Level syllabus coverage for English,
+              Mathematics, Science and Social Studies, structured for PESC concept, application, thinking and challenge
+              questions.</p>
+          </div>
+        </div>
+        <a href="#top"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-4 py-2 text-xs font-black text-peGreen transition hover:border-peGold hover:text-peGold">
+          Top <i data-lucide="arrow-up" class="h-4 w-4"></i>
+        </a>
+      </div>
+      <div class="mt-6 grid gap-5 lg:grid-cols-2">
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen text-white shadow-md">
+              <i data-lucide="book-open-text" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">English</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Prose, poems, stories and unseen passage
+                reading</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Parts of speech, punctuation and sentence
+                correction</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Vocabulary, spelling, synonyms and antonyms</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Short paragraph writing, picture composition and
+                dialogue</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Listening-speaking tasks and basic grammar
+                application</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGold text-white shadow-md">
+              <i data-lucide="calculator" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Mathematics</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Four-digit numbers, place value and number
+                operations</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Multiplication tables, division basics and word
+                problems</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Fractions introduction, money, time and calendar</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Lines, shapes, symmetry, measurement and data
+                handling</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Mental maths and application-based reasoning</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen2 text-white shadow-md">
+              <i data-lucide="flask-conical" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Science</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Living and non-living things, plants and animals</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Human body, food, health and hygiene</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Water, air, weather, soil and natural resources</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Materials, simple machines and observation skills</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Environmental awareness and conservation habits</span></li>
+          </ul>
+          </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peNavy text-white shadow-md">
+              <i data-lucide="globe-2" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Social Studies</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Family, community, occupations and public services</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Local geography, maps, directions and symbols</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Our state, festivals, culture and heritage basics</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Transport, communication and safety rules</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Good citizenship, environment and social
+                responsibility</span></li>
+          </ul>
+          </div>
+          </div>
     </section>
 
-    <!-- Class Group Syllabus -->
-    <section class="py-16 lg:py-24 bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="grid lg:grid-cols-2 gap-12 items-center">
-
-          <div class="fade-up">
-            <p class="text-peGold font-black tracking-[0.18em] text-sm">CLASS-WISE LEVEL</p>
-            <div class="section-title-line mt-3"></div>
-
-            <h2 class="mt-6 text-3xl sm:text-5xl font-black text-peGreen leading-tight">
-              Syllabus depth changes according to class level.
-            </h2>
-
-            <p class="mt-5 text-slate-600 leading-8 text-base sm:text-lg">
-              PESC keeps the syllabus school-curriculum based, but the difficulty level,
-              question depth, and thinking level increase from lower classes to higher classes.
+    <section id="class-4"
+      class="reveal scroll-mt-[260px] rounded-[2rem] lg:scroll-mt-28 border border-peLine bg-white p-5 shadow-soft transition duration-700 lg:p-7">
+      <div class="flex flex-col gap-5 border-b border-peLine pb-6 lg:flex-row lg:items-center lg:justify-between">
+        <div class="flex items-start gap-4">
+          <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-3xl bg-peGreen text-white shadow-card">
+            <i data-lucide="clipboard-check" class="h-8 w-8"></i>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="text-2xl font-black text-peGreen sm:text-3xl">Class 4 Syllabus</h3>
+              <span class="rounded-full bg-peSoft px-3 py-1 text-xs font-black text-peGold">35 Questions</span>
+            </div>
+            <p class="mt-2 max-w-3xl text-sm leading-7 text-slate-600">Primary Application Level syllabus coverage for English,
+              Mathematics, Science and Social Studies, structured for PESC concept, application, thinking and challenge questions.
             </p>
           </div>
-
-          <div class="fade-up space-y-4">
-
-            <div class="bg-peSoft border border-peLine rounded-3xl p-5 soft-hover">
-              <div class="flex items-center justify-between gap-4">
-                <div>
-                  <h3 class="text-xl font-black text-peGreen">Classes 1 – 2</h3>
-                  <p class="mt-1 text-slate-500">Foundation level understanding and basic learning clarity.</p>
-                </div>
-                <span class="text-peGold font-black text-xl">25 Q</span>
-              </div>
-            </div>
-
-            <div class="bg-peSoft border border-peLine rounded-3xl p-5 soft-hover">
-              <div class="flex items-center justify-between gap-4">
-                <div>
-                  <h3 class="text-xl font-black text-peGreen">Classes 3 – 5</h3>
-                  <p class="mt-1 text-slate-500">Concept clarity, basic reasoning, and simple application.</p>
-                </div>
-                <span class="text-peGold font-black text-xl">35 Q</span>
-              </div>
-            </div>
-
-            <div class="bg-peSoft border border-peLine rounded-3xl p-5 soft-hover">
-              <div class="flex items-center justify-between gap-4">
-                <div>
-                  <h3 class="text-xl font-black text-peGreen">Classes 6 – 10</h3>
-                  <p class="mt-1 text-slate-500">Higher understanding, analytical thinking, and challenge questions.</p>
-                </div>
-                <span class="text-peGold font-black text-xl">50 Q</span>
-              </div>
-            </div>
-
           </div>
-
+          <a href="#top"
+            class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-4 py-2 text-xs font-black text-peGreen transition hover:border-peGold hover:text-peGold">
+            Top <i data-lucide="arrow-up" class="h-4 w-4"></i>
+          </a>
+          </div>
+          <div class="mt-6 grid gap-5 lg:grid-cols-2">
+            <div
+              class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+              <div class="flex items-start gap-4">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen text-white shadow-md">
+                  <i data-lucide="book-open-text" class="h-6 w-6"></i>
+                </div>
+                <div>
+                  <h4 class="text-lg font-black text-peGreen">English</h4>
+                  <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+                </div>
+              </div>
+              <ul class="mt-5 space-y-2">
+                <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                    class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Prose and poetry comprehension with inference</span>
+                </li>
+                <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                    class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Grammar: tenses introduction, articles, prepositions and
+                    conjunctions</span></li>
+                <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                    class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Vocabulary building, word usage and sentence
+                    expansion</span></li>
+                <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                    class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Letter writing, description writing and guided
+                    composition</span></li>
+                <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                    class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Speaking confidence, reading fluency and listening
+                    tasks</span></li>
+              </ul>
         </div>
-      </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGold text-white shadow-md">
+              <i data-lucide="calculator" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Mathematics</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Large numbers, operations, factors and multiples</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Fractions, decimals introduction and simple
+                estimation</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Geometry: angles, shapes, perimeter and area basics</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Measurement, money, time, data and graphs</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Logical reasoning and multi-step word problems</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen2 text-white shadow-md">
+              <i data-lucide="flask-conical" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Science</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+            </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Plant life, animal life and adaptations</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Human body systems, food, digestion and health</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Matter, materials, force, work and simple machines</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Water cycle, air, soil, weather and environment</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Observation, classification and experiment-based
+                questions</span></li>
+          </ul>
+        </div>
+<div
+  class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+  <div class="flex items-start gap-4">
+    <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peNavy text-white shadow-md">
+      <i data-lucide="globe-2" class="h-6 w-6"></i>
+    </div>
+    <div>
+      <h4 class="text-lg font-black text-peGreen">Social Studies</h4>
+      <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+    </div>
+  </div>
+  <ul class="mt-5 space-y-2">
+    <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+        class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>India and Andhra Pradesh: basic physical features</span>
+    </li>
+    <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+        class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Maps, directions, symbols and local resources</span></li>
+    <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+        class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Community life, local government and public
+        institutions</span></li>
+    <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+        class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Heritage, culture, festivals and historical
+        awareness</span></li>
+    <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+        class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Transport, communication, safety and citizenship</span>
+    </li>
+  </ul>
+</div>
+</div>
     </section>
+
+    <section id="class-5"
+      class="reveal scroll-mt-[260px] rounded-[2rem] lg:scroll-mt-28 border border-peLine bg-white p-5 shadow-soft transition duration-700 lg:p-7">
+      <div class="flex flex-col gap-5 border-b border-peLine pb-6 lg:flex-row lg:items-center lg:justify-between">
+        <div class="flex items-start gap-4">
+          <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-3xl bg-peGreen text-white shadow-card">
+            <i data-lucide="graduation-cap" class="h-8 w-8"></i>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="text-2xl font-black text-peGreen sm:text-3xl">Class 5 Syllabus</h3>
+              <span class="rounded-full bg-peSoft px-3 py-1 text-xs font-black text-peGold">35 Questions</span>
+            </div>
+            <p class="mt-2 max-w-3xl text-sm leading-7 text-slate-600">Upper Primary Bridge Level syllabus coverage for
+              English, Mathematics, Science and Social Studies, structured for PESC concept, application, thinking and
+              challenge questions.</p>
+          </div>
+        </div>
+        <a href="#top"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-4 py-2 text-xs font-black text-peGreen transition hover:border-peGold hover:text-peGold">
+          Top <i data-lucide="arrow-up" class="h-4 w-4"></i>
+        </a>
+      </div>
+      <div class="mt-6 grid gap-5 lg:grid-cols-2">
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen text-white shadow-md">
+              <i data-lucide="book-open-text" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">English</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Detailed reading of prose, poems and stories</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Grammar: tenses, degrees, adverbs and sentence
+                transformation</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Vocabulary, idioms, comprehension and contextual
+                meaning</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Creative writing, letter writing, notices and short
+                essays</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Speaking, listening and presentation-based language
+                use</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGold text-white shadow-md">
+              <i data-lucide="calculator" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Mathematics</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Number system, operations, estimation and problem
+                solving</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Fractions, decimals, percentage introduction and ratio
+                basics</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Geometry, angles, perimeter, area and volume basics</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Measurement, time, money, data handling and graphs</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Reasoning, patterns and real-life application
+                questions</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen2 text-white shadow-md">
+              <i data-lucide="flask-conical" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Science</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Food, health, human body and organ systems</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Plants, animals, life cycles and adaptations</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Force, energy, light, sound and simple machines</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Water, air, soil, environment and conservation</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Scientific thinking, experiments and observation
+                skills</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peNavy text-white shadow-md">
+              <i data-lucide="globe-2" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Social Studies</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+            </div>
+            <ul class="mt-5 space-y-2">
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Indian geography, climate, resources and occupations</span>
+              </li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Freedom movement introduction and national leaders</span>
+              </li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Government, rights, duties and constitutional values</span>
+              </li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Maps, globe, continents and basic world awareness</span>
+              </li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Disaster awareness, environment and community
+                  responsibility</span></li>
+            </ul>
+            </div>
+            </div>
+            </section>
+
+    <section id="class-6"
+      class="reveal scroll-mt-[260px] rounded-[2rem] lg:scroll-mt-28 border border-peLine bg-white p-5 shadow-soft transition duration-700 lg:p-7">
+      <div class="flex flex-col gap-5 border-b border-peLine pb-6 lg:flex-row lg:items-center lg:justify-between">
+        <div class="flex items-start gap-4">
+          <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-3xl bg-peGreen text-white shadow-card">
+            <i data-lucide="layers-3" class="h-8 w-8"></i>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="text-2xl font-black text-peGreen sm:text-3xl">Class 6 Syllabus</h3>
+              <span class="rounded-full bg-peSoft px-3 py-1 text-xs font-black text-peGold">50 Questions</span>
+            </div>
+            <p class="mt-2 max-w-3xl text-sm leading-7 text-slate-600">Middle School Foundation syllabus coverage for
+              English, Mathematics, Science and Social Studies, structured for PESC concept, application, thinking and
+              challenge questions.</p>
+          </div>
+        </div>
+        <a href="#top"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-4 py-2 text-xs font-black text-peGreen transition hover:border-peGold hover:text-peGold">
+          Top <i data-lucide="arrow-up" class="h-4 w-4"></i>
+        </a>
+      </div>
+      <div class="mt-6 grid gap-5 lg:grid-cols-2">
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen text-white shadow-md">
+              <i data-lucide="book-open-text" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">English</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+              </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Prose, poetry, stories and theme-based comprehension</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Grammar: nouns, verbs, tenses, articles and
+                prepositions</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Vocabulary, word formation, synonyms and antonyms</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Paragraph writing, letter writing and guided
+                composition</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Listening, speaking and communication activities</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGold text-white shadow-md">
+              <i data-lucide="calculator" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Mathematics</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+            </div>
+            <ul class="mt-5 space-y-2">
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Whole numbers, integers, fractions and decimals</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Basic arithmetic, factors, multiples and divisibility</span>
+              </li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Algebra introduction, simple equations and patterns</span>
+              </li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Basic geometrical concepts, shapes, angles and
+                  symmetry</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Perimeter, area, data handling and applied word
+                  problems</span></li>
+            </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen2 text-white shadow-md">
+              <i data-lucide="flask-conical" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Science</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+            </div>
+            <ul class="mt-5 space-y-2">
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Food, components of food and separation of substances</span>
+              </li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Plants, animals, body movements and living organisms</span>
+              </li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Materials, changes around us and measurement of
+                  motion</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Light, shadows, electricity, water and air</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Environment, natural resources and simple
+                  investigations</span></li>
+            </ul>
+            </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peNavy text-white shadow-md">
+              <i data-lucide="globe-2" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Social Studies</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+              </div>
+              </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Early humans, ancient civilizations and historical
+                sources</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Earth, maps, globes, landforms and climate basics</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Diversity, community life and local government</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Livelihoods, agriculture and social institutions</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Constitutional values and responsible citizenship</span>
+            </li>
+          </ul>
+          </div>
+          </div>
+          </section>
+
+    <section id="class-7"
+      class="reveal scroll-mt-[260px] rounded-[2rem] lg:scroll-mt-28 border border-peLine bg-white p-5 shadow-soft transition duration-700 lg:p-7">
+      <div class="flex flex-col gap-5 border-b border-peLine pb-6 lg:flex-row lg:items-center lg:justify-between">
+        <div class="flex items-start gap-4">
+          <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-3xl bg-peGreen text-white shadow-card">
+            <i data-lucide="brain-circuit" class="h-8 w-8"></i>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="text-2xl font-black text-peGreen sm:text-3xl">Class 7 Syllabus</h3>
+              <span class="rounded-full bg-peSoft px-3 py-1 text-xs font-black text-peGold">50 Questions</span>
+            </div>
+            <p class="mt-2 max-w-3xl text-sm leading-7 text-slate-600">Middle School Development syllabus coverage for
+              English, Mathematics, Science and Social Studies, structured for PESC concept, application, thinking and
+              challenge questions.</p>
+          </div>
+        </div>
+        <a href="#top"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-4 py-2 text-xs font-black text-peGreen transition hover:border-peGold hover:text-peGold">
+          Top <i data-lucide="arrow-up" class="h-4 w-4"></i>
+        </a>
+      </div>
+      <div class="mt-6 grid gap-5 lg:grid-cols-2">
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen text-white shadow-md">
+              <i data-lucide="book-open-text" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">English</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Literature reading, character analysis and inference</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Grammar: tenses, clauses, modals and sentence
+                correction</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Vocabulary, idioms, phrases and contextual usage</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Formal/informal letter, paragraph and story writing</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Speaking, listening and presentation-based language
+                practice</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGold text-white shadow-md">
+              <i data-lucide="calculator" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Mathematics</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+            </div>
+            <ul class="mt-5 space-y-2">
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Integers, fractions, decimals and rational number
+                  basics</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Algebraic expressions, simple equations and comparing
+                  quantities</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Lines, angles, triangles, congruence and symmetry</span>
+              </li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Perimeter, area, mensuration and practical geometry</span>
+              </li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Data handling, probability introduction and reasoning</span>
+              </li>
+            </ul>
+            </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen2 text-white shadow-md">
+              <i data-lucide="flask-conical" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Science</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+              </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Nutrition in plants and animals, respiration and
+                transportation</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Acids, bases, salts and physical/chemical changes</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Heat, motion, time, electric current and light</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Reproduction in plants, forests, water and
+                environment</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Scientific enquiry, experiments and application
+                questions</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peNavy text-white shadow-md">
+              <i data-lucide="globe-2" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Social Studies</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Medieval history, kingdoms, culture and society</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Environment, natural vegetation, water and resources</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Continents, maps, weather and human settlements</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>State government, democracy and public institutions</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Markets, livelihoods, equality and social justice</span>
+            </li>
+          </ul>
+          </div>
+          </div>
+          </section>
+
+    <section id="class-8"
+      class="reveal scroll-mt-[260px] rounded-[2rem] lg:scroll-mt-28 border border-peLine bg-white p-5 shadow-soft transition duration-700 lg:p-7">
+      <div class="flex flex-col gap-5 border-b border-peLine pb-6 lg:flex-row lg:items-center lg:justify-between">
+        <div class="flex items-start gap-4">
+          <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-3xl bg-peGreen text-white shadow-card">
+            <i data-lucide="atom" class="h-8 w-8"></i>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="text-2xl font-black text-peGreen sm:text-3xl">Class 8 Syllabus</h3>
+              <span class="rounded-full bg-peSoft px-3 py-1 text-xs font-black text-peGold">50 Questions</span>
+            </div>
+            <p class="mt-2 max-w-3xl text-sm leading-7 text-slate-600">Middle School Advanced syllabus coverage for English,
+              Mathematics, Science and Social Studies, structured for PESC concept, application, thinking and challenge
+              questions.</p>
+          </div>
+        </div>
+        <a href="#top"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-4 py-2 text-xs font-black text-peGreen transition hover:border-peGold hover:text-peGold">
+          Top <i data-lucide="arrow-up" class="h-4 w-4"></i>
+        </a>
+      </div>
+      <div class="mt-6 grid gap-5 lg:grid-cols-2">
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen text-white shadow-md">
+              <i data-lucide="book-open-text" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">English</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+            </div>
+            <ul class="mt-5 space-y-2">
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Advanced prose, poetry, plays and comprehension</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Grammar: active/passive voice, direct/indirect speech and
+                  clauses</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Vocabulary, figurative language and contextual
+                  grammar</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Essay, report, email and formal writing practice</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Critical reading, speaking and discussion activities</span>
+              </li>
+            </ul>
+            </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGold text-white shadow-md">
+              <i data-lucide="calculator" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Mathematics</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+              </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Rational numbers, exponents, squares and cubes</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Linear equations, algebraic expressions and
+                factorisation</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Quadrilaterals, practical geometry, mensuration and
+                graphs</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Data handling, probability and coordinate concepts</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Application problems, logical reasoning and HOTS
+                questions</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen2 text-white shadow-md">
+              <i data-lucide="flask-conical" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Science</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+            </div>
+            <ul class="mt-5 space-y-2">
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Crop production, microorganisms and conservation of
+                  plants/animals</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Materials: metals, non-metals, coal, petroleum and
+                  combustion</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Force, friction, sound, light and electricity
+                  concepts</span></li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Cell structure, reproduction and adolescence basics</span>
+              </li>
+              <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                  class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Pollution, environment and sustainable resource use</span>
+              </li>
+            </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peNavy text-white shadow-md">
+              <i data-lucide="globe-2" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Social Studies</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+            </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Modern Indian history, colonialism and social change</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Resources, agriculture, industries and human
+                development</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Constitution, parliament, judiciary and secularism</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Human rights, social justice and public facilities</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Disaster management, environment and economic
+                activities</span></li>
+          </ul>
+          </div>
+          </div>
+    </section>
+
+    <section id="class-9"
+      class="reveal scroll-mt-[260px] rounded-[2rem] lg:scroll-mt-28 border border-peLine bg-white p-5 shadow-soft transition duration-700 lg:p-7">
+      <div class="flex flex-col gap-5 border-b border-peLine pb-6 lg:flex-row lg:items-center lg:justify-between">
+        <div class="flex items-start gap-4">
+          <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-3xl bg-peGreen text-white shadow-card">
+            <i data-lucide="microscope" class="h-8 w-8"></i>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="text-2xl font-black text-peGreen sm:text-3xl">Class 9 Syllabus</h3>
+              <span class="rounded-full bg-peSoft px-3 py-1 text-xs font-black text-peGold">50 Questions</span>
+            </div>
+            <p class="mt-2 max-w-3xl text-sm leading-7 text-slate-600">High School Concept Level syllabus coverage for
+              English, Mathematics, Science and Social Studies, structured for PESC concept, application, thinking and
+              challenge questions.</p>
+          </div>
+        </div>
+        <a href="#top"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-4 py-2 text-xs font-black text-peGreen transition hover:border-peGold hover:text-peGold">
+          Top <i data-lucide="arrow-up" class="h-4 w-4"></i>
+        </a>
+      </div>
+      <div class="mt-6 grid gap-5 lg:grid-cols-2">
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen text-white shadow-md">
+              <i data-lucide="book-open-text" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">English</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+              </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Prose, poetry, drama and non-fiction comprehension</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Grammar: complex sentences, voice, speech and editing</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Vocabulary, functional grammar and reading strategies</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Discursive writing, letters, reports and essays</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Critical appreciation, listening and speaking tasks</span>
+            </li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGold text-white shadow-md">
+              <i data-lucide="calculator" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Mathematics</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+              </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Number systems, polynomials and linear equations</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Coordinate geometry, lines, angles, triangles and
+                quadrilaterals</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Circles, constructions, areas and surface area/volume</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Statistics, probability and data interpretation</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Proof-based questions, application and analytical
+                reasoning</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen2 text-white shadow-md">
+              <i data-lucide="flask-conical" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Science</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+              </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Matter, atoms, molecules and structure of atom</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Cell, tissues, diversity in living organisms and natural
+                resources</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Motion, force, laws of motion, gravitation, work and
+                energy</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Sound, health, environment and scientific
+                investigations</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Conceptual, numerical and application-based science
+                questions</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peNavy text-white shadow-md">
+              <i data-lucide="globe-2" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Social Studies</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+            </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>World history, revolutions, democracy and nationalism
+                basics</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>India physical features, drainage, climate, natural
+                vegetation and population</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Democratic politics, elections, institutions and
+                rights</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Economics: poverty, food security, people as resource and
+                development</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Maps, case studies, civic reasoning and current
+                awareness</span></li>
+          </ul>
+          </div>
+          </div>
+    </section>
+
+    <section id="class-10"
+      class="reveal scroll-mt-[260px] rounded-[2rem] lg:scroll-mt-28 border border-peLine bg-white p-5 shadow-soft transition duration-700 lg:p-7">
+      <div class="flex flex-col gap-5 border-b border-peLine pb-6 lg:flex-row lg:items-center lg:justify-between">
+        <div class="flex items-start gap-4">
+          <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-3xl bg-peGreen text-white shadow-card">
+            <i data-lucide="award" class="h-8 w-8"></i>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="text-2xl font-black text-peGreen sm:text-3xl">Class 10 Syllabus</h3>
+              <span class="rounded-full bg-peSoft px-3 py-1 text-xs font-black text-peGold">50 Questions</span>
+            </div>
+            <p class="mt-2 max-w-3xl text-sm leading-7 text-slate-600">SSC Board Level syllabus coverage for English,
+              Mathematics, Science and Social Studies, structured for PESC concept, application, thinking and challenge
+              questions.</p>
+          </div>
+        </div>
+        <a href="#top"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-4 py-2 text-xs font-black text-peGreen transition hover:border-peGold hover:text-peGold">
+          Top <i data-lucide="arrow-up" class="h-4 w-4"></i>
+        </a>
+      </div>
+      <div class="mt-6 grid gap-5 lg:grid-cols-2">
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen text-white shadow-md">
+              <i data-lucide="book-open-text" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">English</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>SSC-level prose, poetry, drama and reading
+                comprehension</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Grammar: editing, sentence transformation, voice,
+                speech and tenses</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Vocabulary, contextual usage, idioms and writing
+                skills</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Essay, report, letter, notice, message and creative
+                writing</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Critical reading, inference and communication-based
+                questions</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGold text-white shadow-md">
+              <i data-lucide="calculator" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Mathematics</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Real numbers, polynomials and pair of linear
+                equations</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Quadratic equations, arithmetic progressions and
+                coordinate geometry</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Triangles, circles, trigonometry and applications of
+                trigonometry</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Areas related to circles, surface areas and volumes</span>
+            </li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Statistics, probability, numerical reasoning and
+                application problems</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peGreen2 text-white shadow-md">
+              <i data-lucide="flask-conical" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Science</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Chemical reactions, acids-bases-salts, metals and
+                non-metals, carbon compounds</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Light, human eye, electricity, magnetic effects and energy
+                concepts</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Life processes, control and coordination, reproduction and
+                heredity</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Environment, natural resources and sustainable
+                development</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Conceptual, diagram-based, experimental and numerical
+                questions</span></li>
+          </ul>
+        </div>
+
+        <div
+          class="group rounded-[1.6rem] border border-peLine bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-peGold/60 hover:shadow-xl">
+          <div class="flex items-start gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-peNavy text-white shadow-md">
+              <i data-lucide="globe-2" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <h4 class="text-lg font-black text-peGreen">Social Studies</h4>
+              <p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-peGold">State syllabus focus</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-2">
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Contemporary India: resources, climate, agriculture, economy
+                and development</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>History: nationalism, world events, freedom movement and
+                social change</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Political science: constitution, democracy, elections and
+                governance</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Economics: production, employment, money, globalisation and
+                public issues</span></li>
+            <li class="flex gap-2 text-sm leading-6 text-slate-600"><i data-lucide="check-circle-2"
+                class="mt-0.5 h-4 w-4 shrink-0 text-peGold"></i><span>Map work, case studies, civic analysis and current social
+                awareness</span></li>
+          </ul>
+          </div>
+          </div>
+          </section>
+          </div>
+          </div>
+          </section>
 
     <!-- Assessment Focus -->
-    <section class="py-16 lg:py-24 bg-peSoft">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-
-        <div class="text-center max-w-3xl mx-auto fade-up">
-          <p class="text-peGold font-black tracking-[0.18em] text-sm">ASSESSMENT FOCUS</p>
-          <div class="section-title-line mt-3 mx-auto"></div>
-
-          <h2 class="mt-6 text-3xl sm:text-5xl font-black text-peGreen leading-tight">
-            PESC checks five learning areas.
-          </h2>
+    <section class="bg-white py-16 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <p class="text-sm font-black uppercase tracking-[0.18em] text-peGold">PESC Assessment Focus</p>
+          <div class="mx-auto mt-3 h-[3px] w-20 rounded-full bg-gradient-to-r from-peGreen to-peGold"></div>
+          <h2 class="mt-6 text-3xl font-black leading-tight text-peGreen sm:text-5xl">Syllabus is mapped to five learning
+            skills.</h2>
         </div>
-
-        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
-
-          <div class="fade-up bg-white border border-peLine rounded-3xl p-6 shadow-soft soft-hover">
+        <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          <div
+            class="reveal rounded-3xl border border-peLine bg-white p-6 shadow-soft transition hover:-translate-y-1 hover:border-peGold">
             <span class="text-3xl font-black text-peGold">25%</span>
             <h3 class="mt-4 text-xl font-black text-peGreen">Basic</h3>
-            <p class="mt-3 text-slate-500 leading-7">Direct knowledge and recall.</p>
+            <p class="mt-3 leading-7 text-slate-500">Direct knowledge and recall.</p>
           </div>
-
-          <div class="fade-up bg-white border border-peLine rounded-3xl p-6 shadow-soft soft-hover">
+          <div
+            class="reveal rounded-3xl border border-peLine bg-white p-6 shadow-soft transition hover:-translate-y-1 hover:border-peGold">
             <span class="text-3xl font-black text-peGold">20%</span>
             <h3 class="mt-4 text-xl font-black text-peGreen">Concept</h3>
-            <p class="mt-3 text-slate-500 leading-7">Understanding of concepts.</p>
+            <p class="mt-3 leading-7 text-slate-500">Clear understanding of topics.</p>
           </div>
-
-          <div class="fade-up bg-white border border-peLine rounded-3xl p-6 shadow-soft soft-hover">
+          <div
+            class="reveal rounded-3xl border border-peLine bg-white p-6 shadow-soft transition hover:-translate-y-1 hover:border-peGold">
             <span class="text-3xl font-black text-peGold">20%</span>
             <h3 class="mt-4 text-xl font-black text-peGreen">Application</h3>
-            <p class="mt-3 text-slate-500 leading-7">Real-life usage of knowledge.</p>
+            <p class="mt-3 leading-7 text-slate-500">Real-life usage of learning.</p>
           </div>
-
-          <div class="fade-up bg-white border border-peLine rounded-3xl p-6 shadow-soft soft-hover">
+          <div
+            class="reveal rounded-3xl border border-peLine bg-white p-6 shadow-soft transition hover:-translate-y-1 hover:border-peGold">
             <span class="text-3xl font-black text-peGold">20%</span>
             <h3 class="mt-4 text-xl font-black text-peGreen">Thinking</h3>
-            <p class="mt-3 text-slate-500 leading-7">Reasoning and analysis.</p>
+            <p class="mt-3 leading-7 text-slate-500">Logic and analytical reasoning.</p>
           </div>
-
-          <div class="fade-up bg-white border border-peLine rounded-3xl p-6 shadow-soft soft-hover">
+          <div
+            class="reveal rounded-3xl border border-peLine bg-white p-6 shadow-soft transition hover:-translate-y-1 hover:border-peGold">
             <span class="text-3xl font-black text-peGold">15%</span>
             <h3 class="mt-4 text-xl font-black text-peGreen">Challenge</h3>
-            <p class="mt-3 text-slate-500 leading-7">Higher-order questions.</p>
+            <p class="mt-3 leading-7 text-slate-500">Higher-order questions.</p>
           </div>
-
         </div>
       </div>
     </section>
 
     <!-- CTA -->
-    <section class="py-16 lg:py-24 bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="fade-up bg-peSoft border border-peLine rounded-[2rem] p-6 sm:p-10 lg:p-14 text-center shadow-soft">
-          <p class="text-peGold font-black tracking-[0.18em] text-sm">NEXT STEP</p>
-
-          <h2 class="mt-5 text-3xl sm:text-5xl font-black text-peGreen leading-tight">
-            Ready to register interest for PESC?
+    <section class="bg-peSoft py-16 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="reveal rounded-[2rem] border border-peLine bg-white p-6 text-center shadow-soft sm:p-10 lg:p-14">
+          <p class="text-sm font-black uppercase tracking-[0.18em] text-peGold">Next Step</p>
+          <h2 class="mt-5 text-3xl font-black leading-tight text-peGreen sm:text-5xl">Ready to register interest for PESC?
           </h2>
-
-          <p class="mt-5 max-w-2xl mx-auto text-slate-600 leading-8">
-            Students, parents, and schools can submit their interest and connect with Prime Explorium for more details.
-          </p>
-
-          <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="registration.html" class="w-full sm:w-auto px-8 py-4 rounded-full bg-peGreen text-white font-black hover:bg-peGold transition shadow-card">
-              Register Interest
-            </a>
-
-            <a href="demo-test.html" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white border border-peLine text-peGreen font-black hover:border-peGold hover:text-peGold transition">
-              Demo Test
-            </a>
+          <p class="mx-auto mt-5 max-w-2xl leading-8 text-slate-600">Students, parents and schools can submit interest and
+            connect with Prime Explorium for complete exam details.</p>
+          <div class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <a href="registration.html"
+              class="w-full rounded-full bg-peGreen px-8 py-4 font-black text-white shadow-card transition hover:bg-peGold sm:w-auto">Register
+              Interest</a>
+            <a href="demo-test.html"
+              class="w-full rounded-full border border-peLine bg-white px-8 py-4 font-black text-peGreen transition hover:border-peGold hover:text-peGold sm:w-auto">Demo
+              Test</a>
           </div>
         </div>
       </div>
     </section>
-
   </main>
+<!-- Professional White Footer -->
+<footer class="border-t border-peLine bg-white pt-14 pb-8 text-peNavy">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
 
-  <!-- Footer -->
-  <footer class="bg-peNavy text-white pt-14 pb-8">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="grid lg:grid-cols-4 gap-10">
+    <div class="grid gap-10 lg:grid-cols-4">
 
-        <div class="lg:col-span-2">
-          <div class="flex items-center gap-3">
-            <div class="h-14 w-16 rounded-2xl bg-white border border-white/10 flex items-center justify-center overflow-hidden">
-              <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-14 h-auto logo-img">
-            </div>
-
-            <div>
-              <h2 class="text-2xl font-black">PRIME EXPLORIUM</h2>
-              <p class="text-peGold2 text-xs font-black tracking-[0.18em] mt-1">
-                SCHOLASTIC CHALLENGE
-              </p>
-            </div>
+      <!-- Brand -->
+      <div class="lg:col-span-2">
+        <div class="flex items-center gap-3">
+          <div
+            class="flex h-14 w-16 items-center justify-center overflow-hidden rounded-2xl border border-peLine bg-white shadow-gold">
+            <img src="prime_explorium_logo_enhanced_transparent.png" alt="Prime Explorium Logo" class="w-14 object-contain" />
           </div>
 
-          <p class="mt-5 text-white/65 leading-8 max-w-xl">
-            PESC is a professional academic assessment initiative for Classes 1 to 10,
-            focused on conceptual understanding, application skills, analytical thinking,
-            and academic benchmarking.
+          <div>
+            <h2 class="text-2xl font-black text-peGreen">
+              PRIME EXPLORIUM
+            </h2>
+            <p class="mt-1 text-xs font-black tracking-[0.18em] text-peGold">
+              SCHOLASTIC CHALLENGE
+            </p>
+            </div>
+            </div>
+
+        <p class="mt-5 max-w-xl leading-8 text-slate-600">
+          PESC is a professional academic assessment initiative for Classes 1 to 10,
+          focused on conceptual understanding, application skills, analytical thinking
+          and academic benchmarking.
           </p>
-        </div>
+<!-- Social Icons -->
+<!-- Social Icons - SVG Based, No Numbers -->
+<div class="mt-6 flex flex-wrap items-center gap-3">
 
-        <div>
-          <h3 class="font-black text-peGold2 text-lg">Quick Links</h3>
-          <div class="mt-5 grid gap-3 text-white/70 font-semibold">
-            <a href="about.html" class="hover:text-peGold2 transition">About PESC</a>
-            <a href="exam-details.html" class="hover:text-peGold2 transition">Exam Details</a>
-            <a href="syllabus.html" class="hover:text-peGold2 transition">Syllabus</a>
-            <a href="registration.html" class="hover:text-peGold2 transition">Registration</a>
-            <a href="contact.html" class="hover:text-peGold2 transition">Contact Us</a>
-          </div>
-        </div>
-
-        <div>
-          <h3 class="font-black text-peGold2 text-lg">Contact</h3>
-          <div class="mt-5 grid gap-3 text-white/70 font-semibold">
-            <a href="tel:+919441700214" class="hover:text-peGold2 transition">+91 94417 00214</a>
-            <a href="mailto:info@primeexplorium.org" class="hover:text-peGold2 transition">info@primeexplorium.org</a>
-            <p>www.primeexplorium.org</p>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between text-sm text-white/55">
-        <p>© 2026 Prime Explorium. All rights reserved.</p>
-        <p>Explore • Excel • Achieve</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Floating WhatsApp -->
-  <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026."
-     target="_blank"
-     class="fixed right-5 bottom-24 lg:bottom-6 z-50 h-14 w-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-card hover:scale-105 transition">
-    <i data-lucide="message-circle" class="w-7 h-7"></i>
+  <!-- Twitter / X -->
+  <a href="#" target="_blank" aria-label="Twitter"
+    class="flex h-11 w-11 items-center justify-center rounded-full border border-peLine bg-peSoft text-peGreen transition hover:-translate-y-1 hover:border-peGold hover:bg-white hover:text-peGold hover:shadow-md">
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M18.244 2H21.5l-7.11 8.13L22.75 22h-6.55l-5.13-6.7L5.2 22H1.94l7.6-8.69L1.5 2h6.72l4.64 6.14L18.244 2Zm-1.14 17.9h1.8L7.24 3.99H5.3L17.104 19.9Z" />
+    </svg>
   </a>
 
-  <!-- Mobile Bottom Navigation -->
-  <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-50 mobile-safe-bottom">
-    <div class="mx-3 mb-3 bg-white border border-peLine shadow-soft rounded-[2rem] px-2 py-2">
-      <div class="grid grid-cols-5 gap-1 text-[10px] font-black text-slate-500">
+  <!-- Instagram -->
+  <a href="#" target="_blank" aria-label="Instagram"
+    class="flex h-11 w-11 items-center justify-center rounded-full border border-peLine bg-peSoft text-peGreen transition hover:-translate-y-1 hover:border-peGold hover:bg-white hover:text-peGold hover:shadow-md">
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+      <circle cx="12" cy="12" r="4"></circle>
+      <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle>
+    </svg>
+  </a>
 
-        <a href="index.html" class="flex flex-col items-center justify-center gap-1 py-2 rounded-2xl hover:bg-peSoft hover:text-peGreen transition">
-          <i data-lucide="home" class="w-5 h-5"></i>
-          Home
-        </a>
+  <!-- YouTube -->
+  <a href="#" target="_blank" aria-label="YouTube"
+    class="flex h-11 w-11 items-center justify-center rounded-full border border-peLine bg-peSoft text-peGreen transition hover:-translate-y-1 hover:border-peGold hover:bg-white hover:text-peGold hover:shadow-md">
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M23.5 6.2a3 3 0 0 0-2.12-2.12C19.5 3.58 12 3.58 12 3.58s-7.5 0-9.38.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.12 2.12c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3 3 0 0 0 2.12-2.12A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8ZM9.6 15.57V8.43L15.85 12 9.6 15.57Z" />
+    </svg>
+  </a>
 
-        <a href="exam-details.html" class="flex flex-col items-center justify-center gap-1 py-2 rounded-2xl hover:bg-peSoft hover:text-peGreen transition">
-          <i data-lucide="clipboard-list" class="w-5 h-5"></i>
-          Exam
-        </a>
+  <!-- Facebook -->
+  <a href="#" target="_blank" aria-label="Facebook"
+    class="flex h-11 w-11 items-center justify-center rounded-full border border-peLine bg-peSoft text-peGreen transition hover:-translate-y-1 hover:border-peGold hover:bg-white hover:text-peGold hover:shadow-md">
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M22 12.06C22 6.48 17.52 2 11.94 2S2 6.48 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.45h-1.25c-1.24 0-1.63.77-1.63 1.56v1.9h2.77l-.44 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94Z" />
+    </svg>
+  </a>
 
-        <a href="registration.html" class="relative flex flex-col items-center justify-center gap-1 py-2 rounded-2xl text-peGreen">
-          <span class="absolute -top-7 h-14 w-14 rounded-full bg-peGold text-white flex items-center justify-center shadow-gold border-4 border-white">
-            <i data-lucide="edit-3" class="w-6 h-6"></i>
-          </span>
-          <span class="pt-7">Register</span>
-        </a>
-
-        <a href="demo-test.html" class="flex flex-col items-center justify-center gap-1 py-2 rounded-2xl hover:bg-peSoft hover:text-peGreen transition">
-          <i data-lucide="file-question" class="w-5 h-5"></i>
-          Demo
-        </a>
-
-        <a href="contact.html" class="flex flex-col items-center justify-center gap-1 py-2 rounded-2xl hover:bg-peSoft hover:text-peGreen transition">
-          <i data-lucide="phone-call" class="w-5 h-5"></i>
-          Contact
-        </a>
-
+</div>
       </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-lg font-black text-peGreen">
+          Quick Links
+        </h3>
+        
+        <div class="mt-5 grid gap-3 font-semibold text-slate-600">
+          <a href="about.html" class="transition hover:text-peGold">About PESC</a>
+          <a href="exam-details.html" class="transition hover:text-peGold">Exam Details</a>
+          <a href="syllabus.html" class="transition hover:text-peGold">Syllabus</a>
+          <a href="registration.html" class="transition hover:text-peGold">Registration</a>
+          <a href="contact.html" class="transition hover:text-peGold">Contact Us</a>
+        </div>
+        </div>
+
+      <!-- Contact Buttons -->
+      <div>
+        <h3 class="text-lg font-black text-peGreen">
+          Contact
+        </h3>
+        
+        <div class="mt-5 grid gap-3">
+          <a href="tel:+919441700214"
+            class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-5 py-3 text-sm font-black text-peGreen transition hover:-translate-y-1 hover:border-peGold hover:bg-white hover:text-peGold hover:shadow-md">
+            <i data-lucide="phone-call" class="h-4 w-4"></i>
+            Call Now
+          </a>
+        
+          <a href="mailto:info@primeexplorium.org"
+            class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peSoft px-5 py-3 text-sm font-black text-peGreen transition hover:-translate-y-1 hover:border-peGold hover:bg-white hover:text-peGold hover:shadow-md">
+            <i data-lucide="mail" class="h-4 w-4"></i>
+            Email Us
+          </a>
+        
+          <a href="index.html" target="_blank"
+            class="inline-flex items-center justify-center gap-2 rounded-full border border-peLine bg-peGreen px-5 py-3 text-sm font-black text-white transition hover:-translate-y-1 hover:bg-peGold hover:shadow-md">
+            <i data-lucide="globe" class="h-4 w-4"></i>
+            Visit Website
+          </a>
+        </div>
+        </div>
+
     </div>
-  </nav>
+
+    <!-- Bottom -->
+    <div
+      class="mt-10 flex flex-col gap-3 border-t border-peLine pt-6 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+      <p>© 2026 Prime Explorium. All rights reserved.</p>
+      <p class="font-bold text-peGold">Explore • Excel • Achieve</p>
+      </div>
+
+  </div>
+  </footer>
+
+  <a href="https://wa.me/919441700214?text=Hello%20Prime%20Explorium%2C%20I%20want%20to%20know%20more%20about%20PESC%202026."
+    target="_blank"
+    class="fixed bottom-24 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-card transition hover:scale-105 lg:bottom-6"><i
+      data-lucide="message-circle" class="h-7 w-7"></i></a>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="fixed bottom-0 left-0 right-0 z-50 lg:hidden">
+    <div class="mx-3 mb-3 rounded-[2rem] border border-peLine bg-white px-2 py-2 shadow-soft">
+      <div class="grid grid-cols-5 gap-1 text-[10px] font-black text-slate-500">
+        <a href="index.html"
+          class="flex flex-col items-center justify-center gap-1 rounded-2xl py-2 transition hover:bg-peSoft hover:text-peGreen"><i
+            data-lucide="home" class="h-5 w-5"></i>Home</a>
+        <a href="exam-details.html"
+          class="flex flex-col items-center justify-center gap-1 rounded-2xl py-2 transition hover:bg-peSoft hover:text-peGreen"><i
+            data-lucide="clipboard-list" class="h-5 w-5"></i>Exam</a>
+        <a href="registration.html"
+          class="relative flex flex-col items-center justify-center gap-1 rounded-2xl py-2 text-peGreen"><span
+            class="absolute -top-7 flex h-14 w-14 items-center justify-center rounded-full border-4 border-white bg-peGold text-white shadow-gold"><i
+              data-lucide="edit-3" class="h-6 w-6"></i></span><span class="pt-7">Register</span></a>
+        <a href="demo-test.html"
+          class="flex flex-col items-center justify-center gap-1 rounded-2xl py-2 transition hover:bg-peSoft hover:text-peGreen"><i
+            data-lucide="file-question" class="h-5 w-5"></i>Demo</a>
+        <a href="contact.html"
+          class="flex flex-col items-center justify-center gap-1 rounded-2xl py-2 transition hover:bg-peSoft hover:text-peGreen"><i
+            data-lucide="phone-call" class="h-5 w-5"></i>Contact</a>
+        </div>
+        </div>
+        </nav>
 
   <script>
-    lucide.createIcons();
+    const safeIcons = () => { if (window.lucide) window.lucide.createIcons(); };
+    safeIcons();
 
-    window.addEventListener("load", () => {
-      const loader = document.getElementById("loader");
+      const loader = document.getElementById('loader');
+      const loaderBar = document.getElementById('loaderBar');
+      const hideLoader = () => {
+        if (!loader) return;
+        loader.classList.add('opacity-0', 'pointer-events-none');
+        document.body.classList.remove('overflow-hidden');
+        setTimeout(() => loader.remove(), 750);
+      };
+      document.body.classList.add('overflow-hidden');
+      setTimeout(() => loaderBar && loaderBar.classList.add('w-full'), 80);
+      setTimeout(hideLoader, 2000);
+      window.addEventListener('load', () => setTimeout(hideLoader, 200));
 
-      setTimeout(() => {
-        loader.style.opacity = "0";
-        loader.style.pointerEvents = "none";
-        loader.style.transition = "0.65s ease";
-        document.body.classList.remove("loading-active");
-      }, 1250);
+      const openMenu = document.getElementById('openMenu');
+      const closeMenu = document.getElementById('closeMenu');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuOverlay = document.getElementById('menuOverlay');
+      const closeMobileMenu = () => { mobileMenu?.classList.add('hidden'); document.body.classList.remove('overflow-hidden'); };
+      openMenu?.addEventListener('click', () => { mobileMenu?.classList.remove('hidden'); document.body.classList.add('overflow-hidden'); });
+      closeMenu?.addEventListener('click', closeMobileMenu);
+      menuOverlay?.addEventListener('click', closeMobileMenu);
 
-      setTimeout(() => {
-        loader.style.display = "none";
-      }, 2000);
-    });
 
-    const openMenu = document.getElementById("openMenu");
-    const closeMenu = document.getElementById("closeMenu");
-    const mobileMenu = document.getElementById("mobileMenu");
-    const menuOverlay = document.getElementById("menuOverlay");
+      // Mobile class navigation exact scroll fix
+      // Desktop default anchor behavior is kept unchanged.
+      const isMobileViewport = () => window.matchMedia('(max-width: 1023px)').matches;
+      const classNav = document.getElementById('classNav');
 
-    openMenu.addEventListener("click", () => {
-      mobileMenu.classList.remove("hidden");
-      document.body.style.overflow = "hidden";
-    });
+      function getMobileClassOffset() {
+        const stickyTop = 92; // same value as top-[92px] on mobile sticky class nav
+        const navHeight = classNav ? classNav.offsetHeight : 0;
+        return stickyTop + navHeight + 18;
+      }
 
-    function closeMobileMenu() {
-      mobileMenu.classList.add("hidden");
-      document.body.style.overflow = "";
+      function scrollToClassTop(hash) {
+        const target = document.querySelector(hash);
+        if (!target) return;
+
+      target.classList.remove('opacity-0', 'translate-y-7');
+      target.classList.add('opacity-100', 'translate-y-0');
+
+      const offset = hash === '#top' ? 0 : getMobileClassOffset();
+      const targetTop = target.getBoundingClientRect().top + window.pageYOffset - offset;
+
+      window.scrollTo({
+        top: Math.max(targetTop, 0),
+        behavior: 'smooth'
+      });
+
+      history.pushState(null, '', hash);
     }
 
-    closeMenu.addEventListener("click", closeMobileMenu);
-    menuOverlay.addEventListener("click", closeMobileMenu);
+      document.querySelectorAll('#classNav a[href^="#class-"], a[href="#top"]').forEach((link) => {
+        link.addEventListener('click', (event) => {
+          if (!isMobileViewport()) return;
 
-    const fadeItems = document.querySelectorAll(".fade-up");
+          const hash = link.getAttribute('href');
+          if (!hash || !hash.startsWith('#')) return;
 
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("show");
-        }
+        event.preventDefault();
+        scrollToClassTop(hash);
       });
-    }, {
-      threshold: 0.12
     });
 
-    fadeItems.forEach((item) => observer.observe(item));
-  </script>
-
+      const revealItems = document.querySelectorAll('.reveal');
+      revealItems.forEach(item => item.classList.add('opacity-0', 'translate-y-7', 'transition-all', 'duration-700'));
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.remove('opacity-0', 'translate-y-7');
+          entry.target.classList.add('opacity-100', 'translate-y-0');
+        }
+      });
+    }, { threshold: 0.12 });
+      revealItems.forEach(item => observer.observe(item));
+</script>
 </body>
 </html>
